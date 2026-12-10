@@ -1,0 +1,26 @@
+GPS tracks data\geolife_tracks.txt: 1200 slots, 3 m per normalized unit; test 100, fine-tuning 40, validation 24 instances (n 10, d 2, 12 rows per node)
+  mean displacement per slot in normalized units over the test tracks: 10% 0.618, median 22.813, 90% 49.665; mu 0.314, certified eta 0.0162
+  tuned on the fine-tuning set: PED-C theta 1.000 (synthetic problems: 0.208), PED-H (0.80, 0.00)
+
+dynamic regret per test instance relative to PED-C tuned on the fine-tuning tracks (mean of the per-instance ratios)
+  method                                regret       se      wins  track err    theta
+  GT (best step per instance)        10223.9003 2511.7898     2/100 10049.5830    0.000
+  ED (best step per instance)        3566.7084 1070.0731     5/100  3410.2261    0.000
+  GTAdam (best step per instance)       3.1114   0.4558    41/100     3.1426    0.000
+  PED-C (tuned on these tracks)         1.0000   0.0000     0/100     1.0000    1.000
+  PED-C (constant of synthetic set)    18.0557   0.6570     4/100    18.0281    0.208
+  PED-C (best constant per instance)    0.9596   0.0154    10/100     0.9591    0.951
+  PED-H (tuned on these tracks)         0.9625   0.0130    22/100     0.9622    0.911
+  L-PED zero-shot (certified)           1.2347   0.0358     7/100     1.2351    0.734
+  L-PED-free zero-shot                  1.0081   0.0182     7/100     1.0073    0.816
+  L-PED fine-tuned on these tracks      0.9535   0.0160    24/100     0.9531    0.901
+  L-PED zero-shot (certified)        vs PED-C (best constant per instance)   1.2743 +- 0.0297, 3/100
+  L-PED zero-shot (certified)        vs PED-H (tuned on these tracks)        1.2647 +- 0.0332, 4/100
+  L-PED fine-tuned on these tracks   vs PED-C (best constant per instance)   0.9936 +- 0.0037, 22/100
+  L-PED fine-tuned on these tracks   vs PED-H (tuned on these tracks)        0.9784 +- 0.0102, 71/100
+hindsight step tables on the test tracks (upper estimates of the gain of any adaptation), same reference:
+  one constant per instance                     0.9597
+  one constant per 240 slots                    0.9527
+  one constant per 60 slots                     0.9453
+  one constant per 15 slots                     0.9400
+  one constant per 60 slots and coordinate      0.9423

@@ -1,0 +1,53 @@
+2026/12/08 周二 14:10:18.89 cond start 
+2026/12/08 周二 14:10:43.23 cond done 0 
+2026/12/08 周二 14:15:47.71 nq start  
+2026/12/08 周二 14:26:32.66 azure seed 2 start 
+2026/12/08 周二 14:26:32.66 azure seed 3 start 
+2026/12/08 周二 14:26:32.66 azure seed 4 start 
+2026/12/08 周二 14:26:32.66 azure seed 5 start 
+2026/12/08 周二 14:31:41.69 azure seeds done 
+2026/12/08 周二 14:15:47.71 nq done 
+2026/12/08 周二 14:57:14.81 box done 0 
+2026/12/08 周二 14:57:24.08 factor start  
+2026/12/08 周二 15:16:38.95 oracle start 
+2026/12/08 周二 15:17:11.62 box rerun done 
+2026/12/08 周二 15:30:25.17 oracle azure done 
+2026/12/08 周二 15:40:21.38 oracle synth done 
+2026/12/08 周二 14:57:24.08 factor done 
+2026/12/08 周二 15:43:54.28 factor training finished, re-evaluation starts 
+2026/12/08 周二 15:44:47.75 factor re-evaluation done 
+2026/12/08 周二 15:45:08.89 late done 
+2026/12/08 周二 16:26:48.80 seeds6 done 0 
+2026/12/08 周二 16:47:56.74 seeds8 done 0 
+2026/12/08 周二 21:38:42.10 factorseeds start 
+2026/12/08 周二 21:38:47.13 recheck eval start 
+2026/12/08 周二 21:39:28.78 recheck eval done 
+2026/12/08 周二 21:41:59.45 recheck gen done 
+2026/12/08 周二 21:52:15.05 azure 10s start 
+2026/12/08 周二 21:52:30.07 tool regression: fc errorlevel 0 
+2026/12/08 周二 21:52:44.60 10s site file written 
+2026/12/08 周二 21:54:26.06 azure 10s main done 
+2026/12/08 周二 22:00:45.48 azure 10s oracle done 
+2026/12/08 周二 23:08:33.95 factorseeds done 0 
+2026/12/08 周二 23:10:26.74 factorseeds re-evaluation start 
+2026/12/08 周二 23:10:56.49 factorseeds re-evaluation done 0 
+2026/12/08 周二 23:11:45.72 factorseeds re-evaluation start 
+2026/12/08 周二 23:12:15.36 factorseeds re-evaluation done 0 
+2026/12/09 周三 17:08:35.19 coarse-slot oracle start 
+2026/12/09 周三 17:08:45.51 coarse-slot oracle 5 and 15 min done 
+2026/12/09 周三 17:09:16.37 coarse-slot oracle regression done 
+2026/12/09 周三 21:09:05.42 air start 
+2026/12/09 周三 21:09:46.30 air oracle block 1 done 
+2026/12/09 周三 21:09:57.77 air comparison block 1 done 
+2026/12/09 周三 21:10:09.52 air comparison block 2 done 
+2026/12/09 周三 21:10:21.27 air comparison block 3 done 
+2026/12/09 周三 21:10:32.59 air comparison block 4 done 
+2026/12/09 周三 21:23:40.79 air oracle (all blocks) start 
+2026/12/09 周三 21:26:18.78 air oracle (all blocks) done 
+2026/12/10 周四 13:37:50.74 gps start 
+2026/12/10 周四 13:38:56.35 gps S=10 done 0 
+2026/12/10 周四 13:39:59.63 gps S=3 done 0 
+2026/12/10 周四 13:41:02.99 gps S=30 done 0 
+2026/12/10 周四 13:41:38.91 gps re-evaluation start 
+2026/12/10 周四 13:42:18.28 gps re-evaluation done 
+2026/12/10 周四 13:44:28.59 gps post-hoc scales done 

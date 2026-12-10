@@ -1,0 +1,11 @@
+synthetic family: 16 test instances, T 3000; mean per-instance regret ratio to PED-C (constant 0.208 from the training set)
+  hindsight, one constant per instance                     0.8113
+  hindsight, one constant per instance and coordinate      0.7721
+  hindsight, one constant per 240 slots                    0.6859
+  hindsight, one constant per 60 slots                     0.5746
+  hindsight, one constant per 15 slots                     0.5084
+  hindsight, one constant per 240 slots and coordinate     0.5585
+  hindsight, one constant per 60 slots and coordinate      0.4399
+  L-PED (certified)                                        0.7057
+  L-PED-free                                               0.6686
+  two-level step that knows the bursts (no limit)          0.5931

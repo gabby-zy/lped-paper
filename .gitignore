@@ -1,0 +1,17 @@
+# Not uploaded: re-downloadable inputs and re-buildable outputs (how to get them: 复现说明.md).
+# Azure traces: https://github.com/Azure/AzurePublicDataset (dataset-llm-2024, AzureLLMInferenceTrace_{code,conv}_1week.csv)
+/data/raw/
+/build/tools/
+
+/build/*.exe
+/build/*.obj
+/build/*.csv
+/build/out/
+/build/png/
+/build/docx/
+/build/text/
+
+# Journal web-site cache (third-party code and author e-mail addresses)
+/build/lit/site/
+/build/lit/seu_app.js
+/build/lit/*.bin

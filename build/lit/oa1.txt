@@ -1,0 +1,37 @@
+﻿=== O1 :: "learning to optimize" "online" "decentralized" ===
+count=2
+2026-01-01 | W7202280622 | c1 | QuikDel: A Scalable Hierarchical Multi-Agent System for Urban Delivery Using Q-Learning | IEEE Access | 10.1109/access.2026.3723240
+2023-10-27 | W4388032368 | c8 | LOOP-MAC: Learning-Based Multi-Agent Coordination with Guaranteed Local Feasibility in a Virtual Power Plant | arXiv | 10.48550/arxiv.2310.17882
+=== O2 :: "learning to optimize" "distributed online" ===
+count=1
+2024-01-09 | W4390771201 | c0 | The Pandemic Impacts on Surgery Residents Undergoing Plastic Surgery Rotation During the High and Low Waves of COVID-19 in Yogyakarta, Indonesia: A Cross-Sectional Study | Research Square | 10.21203/rs.3.rs-3836557/v1
+=== O3 :: "learning to optimize" "online convex optimization" ===
+count=1
+2022-05-26 | W4224874070 | c14 | Expert-Calibrated Learning for Online Optimization with Switching Costs | Proceedings of the ACM on Measurement and Analysis of Computing Systems | 10.1145/3530894
+=== O4 :: "learned optimizer" "distributed" "online" ===
+count=3
+2026-05-30 | W7162456121 | c4 | Learned Query Optimizer in Alibaba MaxCompute: Challenges, Analysis, and Solutions | ACM SIGMOD International Conference on Management of Data (SIGMOD) | 10.1145/3788853.3803074
+2026-02-13 | W7128774399 | c0 | Combinatorial Optimization for Robust AI Resource Allocation and Safe Model Deployment |  | 10.54985/peeref.2602p8809895
+2024-07-16 | W4400678947 | c26 | Online Optimization of DNN Inference Network Utility in Collaborative Edge Computing | IEEE/ACM Transactions on Networking | 10.1109/tnet.2024.3421356
+=== O5 :: "unrolling" "distributed online optimization" ===
+count=0
+=== O6 :: "unfolding" "distributed online"  optimization ===
+count=0
+=== O7 :: "meta-learning" "distributed online convex optimization" ===
+count=0
+=== O8 :: "learning to optimize" "time-varying" "distributed optimization" ===
+count=0
+=== O9 :: "learning to optimize" "dynamic regret" ===
+count=0
+=== O10 :: "learning to optimize" "switching cost" ===
+count=0
+=== O11 :: "learning-augmented" "distributed online" ===
+count=0
+=== O12 :: "learned" "gradient tracking" "online" "dynamic regret" ===
+count=0
+=== O13 :: "L2O" "online optimization" ===
+count=2
+2024-08-20 | W4401836113 | c0 | Application of Machine Learning for Enhanced Optimal Power Flow in Power Systems: A Review | TechRxiv | 10.36227/techrxiv.172418079.92152838/v1
+2022-05-26 | W4224874070 | c14 | Expert-Calibrated Learning for Online Optimization with Switching Costs | Proceedings of the ACM on Measurement and Analysis of Computing Systems | 10.1145/3530894
+=== O14 :: "data-driven" "distributed online optimization" "neural network" ===
+count=0

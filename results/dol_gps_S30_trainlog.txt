@@ -1,0 +1,36 @@
+GPS tracks data\geolife_tracks.txt: 1200 slots, 30 m per normalized unit; test 100, fine-tuning 40, validation 24 instances (n 10, d 2, 12 rows per node)
+  mean displacement per slot in normalized units over the test tracks: 10% 0.062, median 2.281, 90% 4.966; mu 0.314, certified eta 0.0162
+  tuned on the fine-tuning set: PED-C theta 1.000 (synthetic problems: 0.208), PED-H (0.80, 0.10)
+[GPS tracks, fine-tuned] generation 0: validation ratio 1.1887 (starting rule)
+[GPS tracks, fine-tuned] generation 20: train best 0.8413, validation mean-point 0.9415 best-point 0.9430, sigma 0.162
+[GPS tracks, fine-tuned] generation 40: train best 0.8394, validation mean-point 0.9383 best-point 0.9381, sigma 0.226
+[GPS tracks, fine-tuned] generation 60: train best 0.8383, validation mean-point 0.9377 best-point 0.9377, sigma 0.217
+[GPS tracks, fine-tuned] generation 80: train best 0.8379, validation mean-point 0.9383 best-point 0.9377, sigma 0.192
+[GPS tracks, fine-tuned] generation 100: train best 0.8379, validation mean-point 0.9382 best-point 0.9377, sigma 0.183
+[GPS tracks, fine-tuned] generation 120: train best 0.8379, validation mean-point 0.9375 best-point 0.9377, sigma 0.171
+[GPS tracks, fine-tuned] generation 140: train best 0.8371, validation mean-point 0.9368 best-point 0.9365, sigma 0.152
+[GPS tracks, fine-tuned] generation 150: train best 0.8371, validation mean-point 0.9367 best-point 0.9365, sigma 0.138
+[GPS tracks, fine-tuned] selected validation ratio 0.9365
+
+dynamic regret per test instance relative to PED-C tuned on the fine-tuning tracks (mean of the per-instance ratios)
+  method                                regret       se      wins  track err    theta
+  GT (best step per instance)        8962.2385 2253.3531    12/100  8853.3443    0.000
+  ED (best step per instance)        2931.1266 836.2311    17/100  2815.5964    0.000
+  GTAdam (best step per instance)       2.1207   0.3521    56/100     2.1320    0.000
+  PED-C (tuned on these tracks)         1.0000   0.0000     0/100     1.0000    1.000
+  PED-C (constant of synthetic set)    14.1429   0.8491    13/100    14.1350    0.208
+  PED-C (best constant per instance)    0.8519   0.0303    30/100     0.8519    0.842
+  PED-H (tuned on these tracks)         0.8437   0.0281    49/100     0.8439    0.757
+  L-PED zero-shot (certified)           1.0459   0.0434    24/100     1.0476    0.577
+  L-PED-free zero-shot                  0.8609   0.0337    31/100     0.8612    0.621
+  L-PED fine-tuned on these tracks      0.8154   0.0308    72/100     0.8152    0.746
+  L-PED zero-shot (certified)        vs PED-C (best constant per instance)   1.2833 +- 0.0642, 9/100
+  L-PED zero-shot (certified)        vs PED-H (tuned on these tracks)        1.1532 +- 0.0335, 13/100
+  L-PED fine-tuned on these tracks   vs PED-C (best constant per instance)   1.1687 +- 0.1138, 58/100
+  L-PED fine-tuned on these tracks   vs PED-H (tuned on these tracks)        0.9197 +- 0.0157, 98/100
+hindsight step tables on the test tracks (upper estimates of the gain of any adaptation), same reference:
+  one constant per instance                     0.8523
+  one constant per 240 slots                    0.8213
+  one constant per 60 slots                     0.8074
+  one constant per 15 slots                     0.7952
+  one constant per 60 slots and coordinate      0.7913

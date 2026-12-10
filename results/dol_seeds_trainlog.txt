@@ -1,0 +1,62 @@
+seeds: L-PED        seed 7001 (loaded): test ratio to PED-C 0.7423 +- 0.0059, wins 200/200
+seeds: L-PED-free   seed 7002 (loaded): test ratio to PED-C 0.6963 +- 0.0066, wins 198/200
+seeds: L-PED-6feat  seed 7001 (loaded): test ratio to PED-C 0.7740 +- 0.0061, wins 198/200
+seeds: L-PED        seed 7101 (loaded): test ratio to PED-C 0.7306 +- 0.0059, wins 200/200
+seeds: L-PED-free   seed 7102 (loaded): test ratio to PED-C 0.7040 +- 0.0066, wins 198/200
+seeds: L-PED-6feat  seed 7103 (loaded): test ratio to PED-C 0.7752 +- 0.0061, wins 198/200
+seeds: L-PED        seed 7201 (loaded): test ratio to PED-C 0.7294 +- 0.0059, wins 200/200
+seeds: L-PED-free   seed 7202 (loaded): test ratio to PED-C 0.6955 +- 0.0065, wins 198/200
+seeds: L-PED-6feat  seed 7203 (loaded): test ratio to PED-C 0.7748 +- 0.0061, wins 198/200
+[L-PED, seed 7301] generation 0: validation ratio 0.2017 (constant step)
+[L-PED, seed 7301] generation 20: train best 0.1695, validation mean-point 0.1626 best-point 0.1613, sigma 0.258
+[L-PED, seed 7301] generation 40: train best 0.1652, validation mean-point 0.1561 best-point 0.1567, sigma 0.227
+[L-PED, seed 7301] generation 60: train best 0.1623, validation mean-point 0.1568 best-point 0.1533, sigma 0.230
+[L-PED, seed 7301] generation 80: train best 0.1612, validation mean-point 0.1535 best-point 0.1525, sigma 0.196
+[L-PED, seed 7301] generation 100: train best 0.1594, validation mean-point 0.1518 best-point 0.1510, sigma 0.213
+[L-PED, seed 7301] generation 120: train best 0.1594, validation mean-point 0.1536 best-point 0.1510, sigma 0.202
+[L-PED, seed 7301] generation 140: train best 0.1594, validation mean-point 0.1520 best-point 0.1510, sigma 0.175
+[L-PED, seed 7301] generation 160: train best 0.1588, validation mean-point 0.1510 best-point 0.1506, sigma 0.141
+[L-PED, seed 7301] generation 180: train best 0.1586, validation mean-point 0.1504 best-point 0.1502, sigma 0.144
+[L-PED, seed 7301] generation 200: train best 0.1585, validation mean-point 0.1512 best-point 0.1500, sigma 0.131
+[L-PED, seed 7301] generation 220: train best 0.1583, validation mean-point 0.1503 best-point 0.1502, sigma 0.117
+[L-PED, seed 7301] generation 240: train best 0.1581, validation mean-point 0.1501 best-point 0.1498, sigma 0.102
+[L-PED, seed 7301] generation 260: train best 0.1579, validation mean-point 0.1495 best-point 0.1498, sigma 0.084
+[L-PED, seed 7301] generation 280: train best 0.1575, validation mean-point 0.1490 best-point 0.1489, sigma 0.081
+[L-PED, seed 7301] generation 300: train best 0.1573, validation mean-point 0.1491 best-point 0.1491, sigma 0.087
+[L-PED, seed 7301] generation 320: train best 0.1570, validation mean-point 0.1487 best-point 0.1488, sigma 0.088
+[L-PED, seed 7301] generation 340: train best 0.1567, validation mean-point 0.1484 best-point 0.1486, sigma 0.081
+[L-PED, seed 7301] generation 360: train best 0.1563, validation mean-point 0.1488 best-point 0.1479, sigma 0.073
+[L-PED, seed 7301] generation 380: train best 0.1563, validation mean-point 0.1484 best-point 0.1479, sigma 0.078
+[L-PED, seed 7301] generation 400: train best 0.1562, validation mean-point 0.1483 best-point 0.1486, sigma 0.076
+[L-PED, seed 7301] selected validation ratio 0.1479
+seeds: L-PED        seed 7301 (trained now): test ratio to PED-C 0.7435 +- 0.0060, wins 198/200
+[L-PED, seed 7401] generation 0: validation ratio 0.2017 (constant step)
+[L-PED, seed 7401] generation 20: train best 0.1684, validation mean-point 0.1621 best-point 0.1589, sigma 0.281
+[L-PED, seed 7401] generation 40: train best 0.1636, validation mean-point 0.1562 best-point 0.1545, sigma 0.315
+[L-PED, seed 7401] generation 60: train best 0.1602, validation mean-point 0.1523 best-point 0.1514, sigma 0.309
+[L-PED, seed 7401] generation 80: train best 0.1587, validation mean-point 0.1513 best-point 0.1502, sigma 0.255
+[L-PED, seed 7401] generation 100: train best 0.1586, validation mean-point 0.1512 best-point 0.1503, sigma 0.235
+[L-PED, seed 7401] generation 120: train best 0.1578, validation mean-point 0.1501 best-point 0.1502, sigma 0.215
+[L-PED, seed 7401] generation 140: train best 0.1572, validation mean-point 0.1496 best-point 0.1487, sigma 0.201
+[L-PED, seed 7401] generation 160: train best 0.1571, validation mean-point 0.1484 best-point 0.1488, sigma 0.198
+[L-PED, seed 7401] generation 180: train best 0.1563, validation mean-point 0.1506 best-point 0.1489, sigma 0.177
+[L-PED, seed 7401] generation 200: train best 0.1563, validation mean-point 0.1490 best-point 0.1489, sigma 0.184
+[L-PED, seed 7401] generation 220: train best 0.1563, validation mean-point 0.1487 best-point 0.1489, sigma 0.187
+[L-PED, seed 7401] generation 240: train best 0.1558, validation mean-point 0.1482 best-point 0.1479, sigma 0.168
+[L-PED, seed 7401] generation 260: train best 0.1558, validation mean-point 0.1485 best-point 0.1479, sigma 0.144
+[L-PED, seed 7401] generation 280: train best 0.1558, validation mean-point 0.1483 best-point 0.1479, sigma 0.122
+[L-PED, seed 7401] generation 300: train best 0.1558, validation mean-point 0.1482 best-point 0.1479, sigma 0.128
+[L-PED, seed 7401] generation 320: train best 0.1558, validation mean-point 0.1482 best-point 0.1479, sigma 0.112
+[L-PED, seed 7401] generation 340: train best 0.1558, validation mean-point 0.1479 best-point 0.1479, sigma 0.097
+[L-PED, seed 7401] generation 360: train best 0.1556, validation mean-point 0.1474 best-point 0.1475, sigma 0.103
+[L-PED, seed 7401] generation 380: train best 0.1556, validation mean-point 0.1479 best-point 0.1475, sigma 0.095
+[L-PED, seed 7401] generation 400: train best 0.1556, validation mean-point 0.1474 best-point 0.1475, sigma 0.080
+[L-PED, seed 7401] selected validation ratio 0.1474
+seeds: L-PED        seed 7401 (trained now): test ratio to PED-C 0.7371 +- 0.0060, wins 200/200
+
+test ratio to PED-C over the training runs (200 test instances, T 3000)
+  L-PED        5 runs: mean 0.7366, standard deviation 0.0065, range 0.7294..0.7435
+  L-PED-free   3 runs: mean 0.6986, standard deviation 0.0047, range 0.6955..0.7040
+  L-PED-6feat  3 runs: mean 0.7747, standard deviation 0.0006, range 0.7740..0.7752
+  L-PED relative to L-PED-free  : mean per-instance ratio 1.0573 over 15 pairs of runs (range 1.0388..1.0718)
+  L-PED relative to L-PED-6feat : mean per-instance ratio 0.9506 over 15 pairs of runs (range 0.9407..0.9605)

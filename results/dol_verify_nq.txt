@@ -1,0 +1,6 @@
+non-quadratic costs: instances 300, slots per instance 400, steps checked 120000
+rhoBar^2 range over instances: 0.97501 .. 0.99998, largest release limit eta 0.0747
+(S) one-step inequality:   violations 0, worst (lhs-rhs)/rhs -5.266e-04
+(C) contraction of V:      violations 0, worst V_{t+1}/(rhoBar^2 V_t) 0.999310
+(T) tracking recursion:    violations 0, mean lhs/rhs 0.8282
+largest |sum_i y_i| seen (conservation law): 1.787e-14

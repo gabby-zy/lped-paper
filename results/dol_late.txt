@@ -1,0 +1,11 @@
+main test set (200 instances, T 3000): the first 500 slots carry 17.9% of the regret of PED-C (mean over the instances)
+regret of the slots from 500 on, per-instance ratio to PED-C (constant 0.208 from the training set):
+  method                                regret       se      wins  track err    theta
+  PED-C (constant from training)        1.0000   0.0000     0/200     1.0000    0.208
+  PED-C (best constant per instance)    0.8598   0.0107   200/200     0.8609    0.179
+  PED-H (hand-designed, certified)      0.8846   0.0111   153/200     0.8859    0.137
+  L-PED (certified)                     0.7317   0.0065   198/200     0.7311    0.139
+  L-PED-free (no release limit)         0.6868   0.0071   198/200     0.6863    0.116
+  Oracle two-level (certified)          0.6759   0.0073   198/200     0.6747    0.149
+  Oracle two-level (no limit)           0.5992   0.0084   197/200     0.5987    0.116
+common constant re-tuned on these slots: 0.201; ratio of the mean normalized regrets to it: PED-C 1.001, L-PED 0.736, L-PED-free 0.693

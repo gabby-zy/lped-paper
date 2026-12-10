@@ -1,0 +1,61 @@
+mean normalized regret divided by that of PED-C* (constant re-tuned on the test set of the family); rules trained per family, box 0.05
+
+bursts, heterogeneous (main family): best common constant theta* 0.217; best constant of the single instances 0.063..0.432
+  PED-C, best constant per instance   0.864
+  L-PED trained on this family        0.747   wins 60/60
+
+no bursts, heterogeneous: best common constant theta* 0.086; best constant of the single instances 0.026..0.163
+  PED-C, best constant per instance   0.899
+  L-PED trained on this family        0.840   wins 56/60
+[factor: bursts, homogeneous] generation 0: validation ratio 0.1490 (constant step)
+[factor: bursts, homogeneous] generation 20: train best 0.1534, validation mean-point 0.1312 best-point 0.1295, sigma 0.277
+[factor: bursts, homogeneous] generation 40: train best 0.1459, validation mean-point 0.1270 best-point 0.1240, sigma 0.293
+[factor: bursts, homogeneous] generation 60: train best 0.1439, validation mean-point 0.1239 best-point 0.1229, sigma 0.246
+[factor: bursts, homogeneous] generation 80: train best 0.1422, validation mean-point 0.1215 best-point 0.1200, sigma 0.230
+[factor: bursts, homogeneous] generation 100: train best 0.1403, validation mean-point 0.1203 best-point 0.1190, sigma 0.201
+[factor: bursts, homogeneous] generation 120: train best 0.1403, validation mean-point 0.1189 best-point 0.1190, sigma 0.174
+[factor: bursts, homogeneous] generation 140: train best 0.1402, validation mean-point 0.1190 best-point 0.1194, sigma 0.180
+[factor: bursts, homogeneous] generation 160: train best 0.1397, validation mean-point 0.1180 best-point 0.1182, sigma 0.145
+[factor: bursts, homogeneous] generation 180: train best 0.1394, validation mean-point 0.1184 best-point 0.1179, sigma 0.146
+[factor: bursts, homogeneous] generation 200: train best 0.1394, validation mean-point 0.1185 best-point 0.1179, sigma 0.132
+[factor: bursts, homogeneous] generation 220: train best 0.1390, validation mean-point 0.1176 best-point 0.1177, sigma 0.131
+[factor: bursts, homogeneous] generation 240: train best 0.1389, validation mean-point 0.1178 best-point 0.1171, sigma 0.142
+[factor: bursts, homogeneous] generation 260: train best 0.1387, validation mean-point 0.1175 best-point 0.1179, sigma 0.115
+[factor: bursts, homogeneous] generation 280: train best 0.1385, validation mean-point 0.1178 best-point 0.1179, sigma 0.112
+[factor: bursts, homogeneous] generation 300: train best 0.1382, validation mean-point 0.1173 best-point 0.1183, sigma 0.104
+[factor: bursts, homogeneous] generation 320: train best 0.1379, validation mean-point 0.1167 best-point 0.1169, sigma 0.099
+[factor: bursts, homogeneous] generation 340: train best 0.1377, validation mean-point 0.1172 best-point 0.1172, sigma 0.094
+[factor: bursts, homogeneous] generation 360: train best 0.1376, validation mean-point 0.1170 best-point 0.1170, sigma 0.078
+[factor: bursts, homogeneous] generation 380: train best 0.1373, validation mean-point 0.1168 best-point 0.1171, sigma 0.070
+[factor: bursts, homogeneous] generation 400: train best 0.1373, validation mean-point 0.1166 best-point 0.1171, sigma 0.064
+[factor: bursts, homogeneous] selected validation ratio 0.1166
+
+bursts, homogeneous: best common constant theta* 0.180; best constant of the single instances 0.084..0.315
+  PED-C, best constant per instance   0.939
+  L-PED trained on this family        0.767   wins 60/60
+[factor: no bursts, homogeneous] generation 0: validation ratio 0.0425 (constant step)
+[factor: no bursts, homogeneous] generation 20: train best 0.0332, validation mean-point 0.0330 best-point 0.0327, sigma 0.264
+[factor: no bursts, homogeneous] generation 40: train best 0.0329, validation mean-point 0.0326 best-point 0.0324, sigma 0.295
+[factor: no bursts, homogeneous] generation 60: train best 0.0325, validation mean-point 0.0320 best-point 0.0320, sigma 0.341
+[factor: no bursts, homogeneous] generation 80: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.392
+[factor: no bursts, homogeneous] generation 100: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.426
+[factor: no bursts, homogeneous] generation 120: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.440
+[factor: no bursts, homogeneous] generation 140: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.499
+[factor: no bursts, homogeneous] generation 160: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.559
+[factor: no bursts, homogeneous] generation 180: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.578
+[factor: no bursts, homogeneous] generation 200: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.604
+[factor: no bursts, homogeneous] generation 220: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.732
+[factor: no bursts, homogeneous] generation 240: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.791
+[factor: no bursts, homogeneous] generation 260: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.776
+[factor: no bursts, homogeneous] generation 280: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.644
+[factor: no bursts, homogeneous] generation 300: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.606
+[factor: no bursts, homogeneous] generation 320: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.586
+[factor: no bursts, homogeneous] generation 340: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.610
+[factor: no bursts, homogeneous] generation 360: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.573
+[factor: no bursts, homogeneous] generation 380: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.517
+[factor: no bursts, homogeneous] generation 400: train best 0.0324, validation mean-point 0.0320 best-point 0.0320, sigma 0.440
+[factor: no bursts, homogeneous] selected validation ratio 0.0320
+
+no bursts, homogeneous: best common constant theta* 0.055; best constant of the single instances 0.042..0.070
+  PED-C, best constant per instance   0.991
+  L-PED trained on this family        0.841   wins 60/60

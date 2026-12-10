@@ -1,0 +1,173 @@
+﻿=== A1 :: abs:"learning to optimize" AND abs:online AND (abs:decentralized OR abs:distributed) ===
+total=
+2026-11-18 | 2611.24676v1 | Can Bandits Learn to Share a Channel? Distributed Multi-Armed Bandits for Slotted ALOHA | Kamil Szczech, Maksymilian Wojnar, Krzysztof Rusek +2
+2026-10-19 | 2610.26123v1 | Optimal Multi-Kernel Combination for Online Multi-Label Classification | Tingting Zhai, Wei Liu, Renjian Yu
+2026-09-25 | 2609.30723v1 | Concurrent Parameter Learning and Current Control for Large-scale Grid-following Inverter-based Resources | Satish Vedula
+2026-09-07 | 2609.06896v1 | Distributed Secure Learning Control for Large-scale Multirobots under Stealthy Actuator Attacks | Xinglong Zhang, Qingwen Ma, Cong Li +5
+2026-08-31 | 2608.30159v1 | Projection-Free Bandit Online Optimization for Multi-Agent Systems with Dynamic Regret | Xia Jiang, Lu Liu, Gang Feng
+2026-07-12 | 2607.10694v1 | Learning to Fine-tune Foundation Models under Resource Limitations | Thomas Tsouparopoulos, Iordanis Koutsopoulos
+2026-06-30 | 2606.31958v1 | Adapting Generalist Robot Policies with Semantic Reinforcement Learning | Jagdeep Singh Bhatia, Andrew Wagenmaker, William Chen +1
+2026-06-24 | 2606.25362v1 | Learning Optimization Proxies for Sequential Contextual Stochastic Programs: An Order Fulfillment Application | Tinghan Ye, Shuaicheng Tong, Changkun Guan +2
+2026-05-14 | 2605.14497v1 | ROAD: Adaptive Data Mixing for Offline-to-Online Reinforcement Learning via Bi-Level Optimization | Letian Yang, Xu Liu, Yiqiang Lu +3
+2026-02-12 | 2602.12049v1 | Improving HPC Code Generation Capability of LLMs via Online Reinforcement Learning with Real-Machine Benchmark Rewards | Ryo Mikasa, Shun-ichiro Hayashi, Daichi Mukunoki +2
+2026-02-07 | 2602.07336v1 | Learned Query Optimizer in Alibaba MaxCompute: Challenges, Analysis, and Solutions | Lianggui Weng, Dandan Liu, Wenzhuang Zhu +5
+2026-02-05 | 2602.05681v1 | A Stronger Benchmark for Online Bilateral Trade: From Fixed Prices to Distributions | Anna Lunghi, Mattia Piccinato, Matteo Castiglioni +1
+2025-12-29 | 2512.23870v1 | Max-Entropy Reinforcement Learning with Flow Matching and A Case Study on LQR | Yuyang Zhang, Yang Hu, Bo Dai +1
+2025-10-04 | 2510.03830v1 | HOFLON: Hybrid Offline Learning and Online Optimization for Process Start-Up and Grade-Transition Control | Alex Durkin, Jasper Stolte, Mehmet Mercangöz
+2025-09-05 | 2509.05292v1 | Deep Reinforcement Learning for Ranking Utility Tuning in the Ad Recommender System at Pinterest | Xiao Yang, Mehdi Ben Ayed, Longyu Zhao +8
+2025-05-07 | 2505.04339v1 | Adaptive and Robust DBSCAN with Multi-agent Reinforcement Learning | Hao Peng, Xiang Huang, Shuo Sun +2
+2025-04-08 | 2504.06439v2 | Graph Neural Network-Based Distributed Optimal Control for Linear Networked Systems: An Online Distributed Training Approach | Zihao Song, Shirantha Welikala, Panos J. Antsaklis +1
+2025-04-02 | 2504.01292v1 | SOLAR: Scalable Distributed Spatial Joins through Learning-based Optimization | Yongyi Liu, Ahmed Mahmood, Amr Magdy +1
+2025-02-27 | 2502.20548v2 | $Q\sharp$: Provably Optimal Distributional RL for LLM Post-Training | Jin Peng Zhou, Kaiwen Wang, Jonathan Chang +5
+2025-02-01 | 2502.00361v4 | Efficient Online Reinforcement Learning for Diffusion Policy | Haitong Ma, Tianyi Chen, Kai Wang +2
+2025-01-24 | 2501.14474v1 | The Pseudo-Dimension of Contracts | Paul Duetting, Michal Feldman, Tomasz Ponitka +1
+2025-01-06 | 2501.02926v1 | Offline-to-online hyperparameter transfer for stochastic bandits | Dravyansh Sharma, Arun Sai Suggala
+2024-12-22 | 2412.16901v1 | Learning to Generate Gradients for Test-Time Adaptation via Test-Time Training Layers | Qi Deng, Shuaicheng Niu, Ronghao Zhang +4
+2024-07-30 | 2407.20679v2 | Online Prediction-Assisted Safe Reinforcement Learning for Electric Vehicle Charging Station Recommendation in Dynamically Coupled Transportation-Power Systems | Qionghua Liao, Guilong Li, Jiajie Yu +2
+2024-06-20 | 2406.14054v1 | Urban-Focused Multi-Task Offline Reinforcement Learning with Contrastive Data Sharing | Xinbo Zhao, Yingxue Zhang, Xin Zhang +4
+2024-05-08 | 2405.05468v1 | Model-Free Robust $φ$-Divergence Reinforcement Learning Using Both Offline and Online Data | Kishan Panaganti, Adam Wierman, Eric Mazumdar
+2024-02-27 | 2402.17666v1 | Multi-Agent Deep Reinforcement Learning for Distributed Satellite Routing | Federico Lozano-Cuadra, Beatriz Soret
+2024-02-11 | 2402.07198v1 | More Benefits of Being Distributional: Second-Order Bounds for Reinforcement Learning | Kaiwen Wang, Owen Oertell, Alekh Agarwal +2
+2023-10-27 | 2310.17882v3 | LOOP-MAC: Learning-Based Multi-Agent Coordination with Guaranteed Local Feasibility in a Virtual Power Plant | Meiyi Li, Lucas Ruda, Javad Mohammadi
+2023-10-07 | 2310.04706v4 | Offline Imitation Learning with Variational Counterfactual Reasoning | Bowei He, Zexu Sun, Jinxin Liu +3
+=== A2 :: abs:"learning to optimize" AND (abs:"time-varying" OR abs:"regret" OR abs:"switching cost" OR abs:"competitive ratio" OR abs:"streaming") ===
+total=
+2026-12-01 | 2612.01049v1 | Convergence Rates of GP-UCB with Estimated Covariance Parameters | Wang Haowei
+2026-11-26 | 2611.35987v1 | Quantile-Based Sequential Learning and Optimization | Nele Bertling, Kevin Tierney, Michael Römer
+2026-11-06 | 2611.09644v1 | A Separation Principle for Cooperative Multi-Agent Reinforcement Learning | Lucia Pezzetti, Nicolas Lanzetti, Antonio Terpin +2
+2026-10-19 | 2610.26123v1 | Optimal Multi-Kernel Combination for Online Multi-Label Classification | Tingting Zhai, Wei Liu, Renjian Yu
+2026-10-07 | 2610.10167v1 | Policy Learning with Weak Signals | Benedikt Koch, Winston Chou, Aurélien Bibaut +1
+2026-10-06 | 2610.08735v1 | Optimal and Efficient Online Inverse Optimization | Anupam Gupta, Guru Guruganesh, Honghao Lin +3
+2026-10-04 | 2610.05285v1 | Quality-Aware Cross-Model Computation Reuse | Jin Cheng, Xiangxiang Dai, Maoli Liu +3
+2026-09-28 | 2609.36390v1 | Finite-Sample Theory for Fitted Q-Iteration When Actions Are Functions | Gefei Lin, Rui Miao, Xiaoke Zhang
+2026-09-28 | 2609.35622v1 | Elicitation and Decision Geometry in Single-Index Bandits | Sakshi Arya, Cheng Soon Ong
+2026-09-23 | 2609.28698v1 | Safe Receding Horizon Mixed-Integer Differentiable Predictive Control for Degradation-Aware Battery Dispatch | Eshagh Safarzadeh Ravajiri, Jan Drgona, Benjamin F. Hobbs
+2026-09-03 | 2609.03870v1 | Data-Driven Brownian Reflection Control | Guodong Pang, Dacheng Yao, Hao Yin
+2026-08-31 | 2609.00193v1 | Provably Efficient Federated Reinforcement Learning with Linear Function Approximation and Logarithmic Communication Cost | Zihang Liang, Haochen Zhang, Lingzhou Xue
+2026-08-31 | 2608.30159v1 | Projection-Free Bandit Online Optimization for Multi-Agent Systems with Dynamic Regret | Xia Jiang, Lu Liu, Gang Feng
+2026-08-17 | 2609.10563v1 | Supply Chain Analytics: A Data-Driven Approach | Elioth Sanabria
+2026-08-15 | 2608.15124v1 | Decision-Driven Regularization: A Blended Model for Learning and Optimization | Gar Goei Loke, Qinshen Tang, Yangge Xiao +1
+2026-08-13 | 2608.12687v1 | Finding the Needle in a Haystack: Test-Time Analog Circuit Representation Adaptation for Bayesian Optimization | Fin Amin, Sounak Dutta, Paul D. Franzon
+2026-08-01 | 2608.00635v2 | FlowPilot: Real-Time World-Action Modeling for Agile UAV Navigation | Runqing Wang, Ding Yu, Pengyuan Min +6
+2026-07-28 | 2607.25207v1 | A Unified Algorithmic Framework for Hybrid Reinforcement Learning in Tabular MDPs with Shifted Transition Dynamics | Zheshun Wu, Renjie Zheng, Jinhang Zuo +2
+2026-07-24 | 2607.21876v1 | Variance-Reduced Q-Learning over Static and Time-Varying Networks | Sreejeet Maity, Feng Zhu, Aritra Mitra +1
+2026-07-23 | 2607.20822v2 | Robust Asynchronous Q-Learning under Reward and State Corruption via Batching | Sreejeet Maity, Aritra Mitra
+2026-07-15 | 2607.13591v3 | Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents | Eric Hanchen Jiang, Zhi Zhang, Yuchen Wu +11
+2026-06-04 | 2606.06125v1 | Regret Minimization in Single-Dimensional Contract-Design with Binary Actions | Riccardo Poiani, Martino Bernasconi, Andrea Celli
+2026-05-27 | 2605.28133v1 | Learning to Bid in Repeated Second-Price Auctions with Dynamic Values and Aggregated Feedback | Benjamin Heymann, Otmane Sakhi
+2026-04-30 | 2605.00193v1 | OTSS: Output-Targeted Soft Segmentation for Contextual Decision-Weight Learning | Renjun Hu, Hyun-Soo Ahn
+2026-04-13 | 2604.11165v2 | Cost-optimal Sequential Testing via Doubly Robust Q-learning | Doudou Zhou, Yiran Zhang, Dian Jin +3
+2026-03-27 | 2603.26339v2 | Curvature-aware Expected Free Energy as an Acquisition Function for Bayesian Optimization | Ajith Anil Meera, Wouter Kouw
+2026-03-13 | 2603.13048v3 | Convergence Rate of a Functional Learning Method for Conditional Stochastic Optimization | Noel Smith, Andrzej Ruszczynski
+2026-03-02 | 2603.02356v2 | Learning Optimal Search Strategies | Stefan Ankirchner, Maximilian Philipp Thiel
+2026-02-23 | 2602.20297v2 | Understanding Gap-Dependent Regret for Optimism-Based Reinforcement Learning with Linear Function Approximation | Haochen Zhang, Zhong Zheng, Lingzhou Xue
+2026-02-05 | 2602.06104v3 | Pragmatic Curiosity: A Unified Framework for Hybrid Learning and Optimization via Active Inference | Yingke Li, Anjali Parashar, Enlu Zhou +1
+=== A3 :: (abs:unrolled OR abs:unrolling OR abs:unfolding OR abs:unfolded) AND abs:online AND (abs:decentralized OR abs:distributed) AND abs:optimization ===
+total=
+2026-12-02 | 2612.03897v2 | Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models | Xuan Dong, Tianhao Niu, Zhe Han +2
+2026-11-13 | 2611.17825v1 | Beyond Endpoints: Bézier Paths for Vision Foundation Model Adaptation | Chenzhi Zheng, Xi Xiao, Chih-Ting Liao +5
+2026-10-08 | 2610.11359v1 | Unrolled Time-Varying Graph Signal Restoration under Spatiotemporal Smoothness Priors | Hayate Kojima, Hikari Noguchi, Koki Yamada +1
+2026-09-16 | 2609.18540v1 | SVMemAgent: A Streaming Video Memory Agent for Query-Agnostic Online Frame Selection | Dohwan Ko, Ji Soo Lee, Pierce Chuang +7
+2026-05-09 | 2605.08733v2 | Generative Actor-Critic with Soft Bridge Policies | Ke He, Le He, Shunpu Tang +2
+2025-06-11 | 2506.09887v2 | Learning single-index models via harmonic decomposition | Nirmit Joshi, Hugo Koubbi, Theodor Misiakiewicz +1
+2024-09-10 | 2409.09079v1 | D3-GNN: Dynamic Distributed Dataflow for Streaming Graph Neural Networks | Rustam Guliyev, Aparajita Haldar, Hakan Ferhatosmanoglu
+2023-04-05 | 2304.02350v2 | Unfolded Self-Reconstruction LSH: Towards Machine Unlearning in Approximate Nearest Neighbour Search | Kim Yong Tan, Yueming Lyu, Yew Soon Ong +1
+2004-02-18 | physics/0402093v1 | A Neural Bayesian Estimator for Conditional Probability Densities | Michael Feindt
+=== A4 :: (abs:learned OR abs:"neural network" OR abs:"data-driven" OR abs:"meta-learning") AND (abs:"distributed online optimization" OR abs:"decentralized online optimization" OR abs:"distributed online convex optimization" OR abs:"decentralized online convex optimization") ===
+total=
+2026-11-09 | 2611.11827v1 | KKT-Perturbation-Aware Communication for Fully Distributed Online Convex Optimization with Nonseparable Coupling | Zhaoye Pan, Tao Li, Yunjie Guo +1
+2026-10-21 | 2610.29261v1 | Group Distributionally Robust Optimization over Decentralized Networks | Haomin Bai, Junyan Sun, Quan Cheng +2
+2026-08-31 | 2608.30159v1 | Projection-Free Bandit Online Optimization for Multi-Agent Systems with Dynamic Regret | Xia Jiang, Lu Liu, Gang Feng
+2026-05-27 | 2605.27831v1 | Decentralized Parameter-Free Online Learning with Compressed Gossip | Tomas Ortega, Hamid Jafarkhani
+2026-02-11 | 2602.10452v2 | Distributed Online Convex Optimization with Nonseparable Costs and Constraints | Zhaoye Pan, Haozhe Lei, Fan Zuo +2
+2026-02-10 | 2602.09502v1 | Improved Approximate Regret for Decentralized Online Continuous Submodular Maximization via Reductions | Yuanyu Wan, Yu Shen, Dingzhi Yu +2
+2026-01-12 | 2601.07901v1 | Decentralized Online Convex Optimization with Unknown Feedback Delays | Hao Qiu, Mengxiao Zhang, Juliette Achddou
+2024-11-25 | 2411.16477v1 | Distributed Online Optimization with Stochastic Agent Availability | Juliette Achddou, Nicolò Cesa-Bianchi, Hao Qiu
+2023-06-25 | 2306.14094v3 | Locally Differentially Private Distributed Online Learning with Guaranteed Optimality | Ziqin Chen, Yongqiang Wang
+2023-06-16 | 2306.10158v3 | Learning-Augmented Decentralized Online Convex Optimization in Networks | Pengfei Li, Jianyi Yang, Adam Wierman +1
+2022-09-21 | 2209.10105v1 | Distributed Online Non-convex Optimization with Composite Regret | Zhanhong Jiang, Aditya Balu, Xian Yeow Lee +3
+2022-05-01 | 2205.00473v2 | A Survey on Distributed Online Optimization and Game | Xiuxian Li, Lihua Xie, Na Li
+2021-03-24 | 2103.13470v2 | Time-Varying Optimization of Networked Systems with Human Preferences | Ana M. Ospina, Andrea Simonetto, Emiliano Dall'Anese
+=== A5 :: (abs:learned OR abs:learning) AND abs:"gradient tracking" AND (abs:"step size" OR abs:"step sizes" OR abs:stepsize OR abs:stepsizes OR abs:preconditioner) ===
+total=
+2026-03-08 | 2603.07682v1 | Heterogeneous Stochastic Momentum ADMM for Distributed Nonconvex Composite Optimization | Yangming Zhang, Yongyang Xiong, Jinming Xu +2
+2025-11-16 | 2511.12836v2 | DIGing--SGLD: Decentralized and Scalable Langevin Sampling over Time--Varying Networks | Waheed U. Bajwa, Mert Gurbuzbalaban, Mustafa Ali Kutbay +2
+2025-10-09 | 2510.08806v2 | CoNeT-GIANT: A compressed Newton-type fully distributed optimization algorithm | Souvik Das, Subhrakanti Dey
+2024-09-25 | 2409.17189v1 | Decentralized Federated Learning with Gradient Tracking over Time-Varying Directed Networks | Duong Thuy Anh Nguyen, Su Wang, Duong Tung Nguyen +2
+2023-12-07 | 2312.04728v3 | Taming Subnet-Drift in D2D-Enabled Fog Learning: A Hierarchical Gradient Tracking Approach | Evan Chen, Shiqiang Wang, Christopher G. Brinton
+2023-11-14 | 2311.07939v2 | Discretized Distributed Optimization over Dynamic Digraphs | Mohammadreza Doostmohammadian, Wei Jiang, Muwahida Liaquat +2
+2023-04-13 | 2304.06667v1 | D-SVM over Networked Systems with Non-Ideal Linking Conditions | Mohammadreza Doostmohammadian, Alireza Aghasi, Houman Zarrabi
+2022-06-02 | 2206.01132v2 | A Communication-efficient Algorithm with Linear Convergence for Federated Minimax Learning | Zhenyu Sun, Ermin Wei
+=== A6 :: (abs:"learned optimizer" OR abs:"learned optimizers" OR abs:L2O) AND (abs:online OR abs:"time-varying" OR abs:streaming OR abs:nonstationary OR abs:"non-stationary") ===
+total=
+2026-11-23 | 2611.30304v2 | PinGround: Pinning Queries to Points for Parallel Grounding in Vision-Language Models | Shuxuan Li, Jialiang Kang, Yanghao Zhou +3
+2026-11-12 | 2611.17007v2 | Skill Adapter: Personalized Modification and Online Routing of General-Purpose Skills | Qijia Zhuang, Yanyin Gou, Wenbin Ma +1
+2026-11-04 | 2611.06501v1 | CRESiST: Self-Enhancing Explorative Policy Learning for Simultaneous Speech Translation | Chenyang Le, Pei Zhang, Yuxiang Chen +4
+2026-10-31 | 2611.00988v1 | Pulse: Long-Horizon Tasks Need Streaming Personalization | Qijia Zhuang, Jialiang Liang, Yuxiang Ren
+2026-10-19 | 2610.26469v1 | VeriCUA: Learning Proactive Verification for Reliable GUI Agent Rewards | Zhizhou Wang, Yaxi Lu, Zhong Zhang +4
+2026-09-28 | 2609.34681v1 | SOLAR: A State-Driven Online Learning Rate Scheduler for LLM Pretraining | Qiulin Shang, Binyu Wang, Yongqi Qiao +3
+2026-09-25 | 2609.30945v1 | Coupled Meta-Adaptive Filtering for Active Noise Control Under Time-Varying Acoustic Paths | Boxiang Wang, Zhengding Luo, Ziyi Yang +3
+2026-09-18 | 2609.21519v1 | Learning-to-Optimize as the Missing Architectural Layer of AI-Native Networks | Giambattista Amati, Federica Mangiatordi, Pierpaolo Salvo +2
+2026-08-27 | 2608.26779v1 | Instruction Quality Matters: Refining Instructions for Effective Preference Learning | Seohyeong Lee, Hwaran Lee, Buru Chang
+2026-08-25 | 2608.24174v1 | Task-Adaptive Rubrics for GUI Reward Modeling | Tao Xiong, Xavier Hu, Wenkai Wang +6
+2026-08-10 | 2608.09015v1 | Personalized Lower-limb Exoskeleton Assistance via Preference-based Bayesian Optimization | Xiao-Yin Liu, Guotao Li, Weiqun Wang +1
+2026-08-10 | 2608.08979v2 | Direct Search Methods for Online Nonconvex Optimization Under Inexact Bandit Feedback | Gaspar Robert, Gianluca Bianchin
+2026-07-02 | 2607.01741v2 | Full Bayesian Reinforcement Learning via LF-IBIS | Stefano Masini, Cecilia Viscardi, Michela Baccini
+2026-07-01 | 2607.00644v1 | A Data-Enabled Primal-Dual Approach for Policy Learning with SDP Formulations | Han Wang, Feiran Zhao, Florian Dorfler
+2026-06-08 | 2606.09175v1 | CANS: Accelerating Multiuser Collaborative Edge Inference via Cooperative Autodidactic NeuroSurgeon | Zheshun Wu, Ziyang Zhang, Changyao Lin +2
+2026-06-03 | 2606.04840v1 | Reinforcement Learning-Enabled Agent for Transmitter Optimization in Digital-Analog Radio-over-Fiber Fronthaul | Junhao Zhao, Huayuan Qin, Ouhan Huang +14
+2026-06-03 | 2606.09880v1 | Hyperparameter Learning for Latent Factorization of Tensors for Representation Learning to Large-scale Dynamic Weighted Directed Network | Yaqian Zhan, Jialan He, Tianzhu Chen
+2026-05-23 | 2605.24570v1 | PILOT: Policy-Informed Learned Optimization for Adaptive Deep Network Training | Sattam Altuuaim, Lama Ayash, Muhammad Mubashar +1
+2026-05-12 | 2605.12481v2 | ToolCUA: Towards Optimal GUI-Tool Path Orchestration for Computer Use Agents | Xuhao Hu, Xi Zhang, Haiyang Xu +6
+2026-05-08 | 2605.16350v1 | Federated Nested Learning: Collaborative Training of Self-Referential Memories for Test-Time Adaptation | Hong Chen, Pengcheng Wu, Yuanguo Lin +4
+2026-03-31 | 2603.29594v1 | Adaptive Mitigation of Insider Threats via Off-Policy Learning | Gehui Xu, Kaiwen Chen, Zhong-Ping Jiang +2
+2026-03-06 | 2603.06120v1 | Dynamic Momentum Recalibration in Online Gradient Learning | Zhipeng Yao, Rui Yu, Guisong Chang +3
+2026-03-04 | 2603.04247v1 | Online Learning for Multi-Layer Hierarchical Inference under Partial and Policy-Dependent Feedback | Haoran Zhang, Seohyeon Cha, Hasan Burhan Beytur +3
+2026-02-07 | 2602.07336v1 | Learned Query Optimizer in Alibaba MaxCompute: Challenges, Analysis, and Solutions | Lianggui Weng, Dandan Liu, Wenzhuang Zhu +5
+2026-01-12 | 2601.07901v1 | Decentralized Online Convex Optimization with Unknown Feedback Delays | Hao Qiu, Mengxiao Zhang, Juliette Achddou
+2026-01-07 | 2601.04270v1 | Predictable Gradient Manifolds in Deep Learning: Temporal Path-Length and Intrinsic Rank as a Complexity Regime | Anherutowa Calvo
+2025-12-30 | 2512.24445v2 | Adaptive Learning Guided by Bias-Noise-Alignment Diagnostics | Akash Samanta, Sheldon Williamson
+2025-12-04 | 2512.04388v5 | Learning to Orchestrate Agents in Natural Language with the Conductor | Stefan Nielsen, Edoardo Cetin, Peter Schwendeman +3
+2025-11-13 | 2511.10843v3 | Behaviour Policy Optimization: Provably Lower Variance Return Estimates for Off-Policy Reinforcement Learning | Alexander W. Goodall, Edwin Hamel-De le Court, Francesco Belardinelli
+2025-10-23 | 2510.20451v1 | On Multiple Robustness of Proximal Dynamic Treatment Regimes | Yuanshan Gao, Yang Bai, Yifan Cui
+=== A7 :: abs:"switching cost" AND (abs:unrolling OR abs:unrolled OR abs:"learned" OR abs:"learning-augmented") AND (abs:decentralized OR abs:distributed OR abs:"multi-agent") ===
+total=
+2026-11-20 | 2611.27659v1 | Hierarchical Agentic Mid-Band Agility for Reliable Low-Latency Space-Air-Ground Integrated V2X Networks | Liu Cao, Zisheng Gong, Lyutianyang Zhang +3
+2026-06-17 | 2606.18778v2 | Online Distributional Prediction via Latent Cluster Geometry Under Drift and Corruption | Navyansh Mahla, Prateek Chanda, Ganesh Ramakrishnan
+2026-01-14 | 2601.09042v1 | SCaLE: Switching Cost aware Learning and Exploration | Neelkamal Bhuyan, Debankur Mukherjee, Adam Wierman
+2025-07-14 | 2507.10259v2 | Temporal-Aware GPU Resource Allocation for Distributed LLM Inference via Reinforcement Learning | Chengze Du, Zhiwei Yu, Heng Xu +3
+2025-02-05 | 2502.02859v2 | Gap-Dependent Bounds for Federated $Q$-learning | Haochen Zhang, Zhong Zheng, Lingzhou Xue
+2024-10-02 | 2410.01857v1 | Learning the Optimal Path and DNN Partition for Collaborative Edge Inference | Yin Huang, Letian Zhang, Jie Xu
+2023-12-08 | 2312.05003v1 | On the Regret of Online Coded Caching | Anupam Nayak, Sheel Shah, Nikhil Karamchandani
+2023-02-08 | 2302.04374v1 | Near-Optimal Adversarial Reinforcement Learning with Switching Costs | Ming Shi, Yingbin Liang, Ness Shroff
+2022-10-19 | 2210.10278v2 | A Reinforcement Learning Approach in Multi-Phase Second-Price Auction Design | Rui Ai, Boxiang Lyu, Zhaoran Wang +2
+2022-05-08 | 2205.03948v2 | Dynamic demand for differentiated products with fixed-effects unobserved heterogeneity | Victor Aguirregabiria
+2017-12-08 | 1712.03038v3 | Shrewd Selection Speeds Surfing: Use Smart EXP3! | Anuja Meetoo Appavoo, Seth Gilbert, Kian-Lee Tan
+2012-10-19 | 1210.5544v1 | Online Learning in Decentralized Multiuser Resource Sharing Problems | Cem Tekin, Mingyan Liu
+=== A8 :: abs:"time-varying optimization" AND (abs:learned OR abs:learning OR abs:"neural") ===
+total=
+2026-10-02 | 2610.04113v2 | Multimodal Physiological Decoding Reveals Individualized Arousal Dynamics in Closed-Loop Neurofeedback | Anirudh Natarajan, Paul Sajda
+2026-08-10 | 2608.08979v2 | Direct Search Methods for Online Nonconvex Optimization Under Inexact Bandit Feedback | Gaspar Robert, Gianluca Bianchin
+2026-06-23 | 2606.24062v1 | RAVEN: A Regime-Aware Variable-context Expert Network for Financial Time Series Forecasting | Cheng He, Zhenyu Guan, Xijie Liang +6
+2025-10-15 | 2510.13052v1 | Time-Varying Optimization for Streaming Data Via Temporal Weighting | Muhammad Faraz Ul Abrar, Nicolò Michelusi, Erik G. Larsson
+2025-07-01 | 2507.00387v1 | A Review on Zeroing Neural Networks | Chengze Jiang, Jie Gui, Long Jin +1
+2025-02-11 | 2502.07211v1 | Improve the Training Efficiency of DRL for Wireless Communication Resource Allocation: The Role of Generative Diffusion Models | Xinren Zhang, Jiadong Yu
+2024-09-16 | 2409.10664v2 | Proximal Gradient Dynamics: Monotonicity, Exponential Convergence, and Applications | Anand Gokhale, Alexander Davydov, Francesco Bullo
+2024-06-20 | 2406.14059v3 | Tracking solutions of time-varying variational inequalities | Hédi Hadiji, Sarah Sachs, Cristóbal Guzmán
+2023-10-11 | 2310.07497v2 | Energy-Efficient and Real-Time Sensing for Federated Continual Learning via Sample-Driven Control | Minh Ngoc Luu, Minh-Duong Nguyen, Ebrahim Bedeer +4
+2023-02-22 | 2302.11190v1 | A Hitting Time Analysis for Stochastic Time-Varying Functions with Applications to Adversarial Attacks on Computation of Markov Decision Processes | Ali Yekkehkhany, Han Feng, Donghao Ying +1
+2021-10-21 | 2110.11017v2 | Learning Time-Varying Graphs from Online Data | Alberto Natali, Elvin Isufi, Mario Coutino +1
+2021-04-19 | 2104.09652v2 | Singular Perturbation-based Reinforcement Learning of Two-Point Boundary Optimal Control Systems | Vasanth Reddy, Hoda Eldardiry, Almuatazbellah Boker
+2021-03-24 | 2103.13470v2 | Time-Varying Optimization of Networked Systems with Human Preferences | Ana M. Ospina, Andrea Simonetto, Emiliano Dall'Anese
+2021-03-05 | 2103.03762v1 | Online Graph Learning under Smoothness Priors | Seyed Saman Saboksayr, Gonzalo Mateos, Mujdat Cetin
+2020-10-22 | 2010.11634v2 | Online Time-Varying Topology Identification via Prediction-Correction Algorithms | Alberto Natali, Mario Coutino, Elvin Isufi +1
+2020-06-15 | 2006.08500v1 | Time-Varying Convex Optimization: Time-Structured Algorithms and Applications | Andrea Simonetto, Emiliano Dall'Anese, Santiago Paternain +2
+2020-05-05 | 2005.01976v1 | Distributed Adaptive Reinforcement Learning: A Method for Optimal Routing | Salar Rahili, Benjamin Riviere, Soon-Jo Chung
+2020-04-24 | 2004.11709v4 | Extrapolation-based Prediction-Correction Methods for Time-varying Convex Optimization | Nicola Bastianello, Ruggero Carli, Andrea Simonetto
+2020-01-31 | 2001.11939v1 | Centralized and distributed online learning for sparse time-varying optimization | Sophie M. Fosson
+2019-10-17 | 1910.08123v2 | Optimization and Learning with Information Streams: Time-varying Algorithms and Applications | Emiliano Dall'Anese, Andrea Simonetto, Stephen Becker +1
+2019-05-02 | 1905.00775v3 | Personalized Optimization with User's Feedback | Andrea Simonetto, Emiliano Dall'Anese, Julien Monteil +1
+2017-10-14 | 1710.05133v2 | Tracking Moving Agents via Inexact Online Gradient Descent Algorithm | Amrit Singh Bedi, Paban Sarma, Ketan Rajawat
+2017-04-16 | 1704.04760v1 | In-Datacenter Performance Analysis of a Tensor Processing Unit | Norman P. Jouppi, Cliff Young, Nishant Patil +72
+2015-09-07 | 1509.01912v2 | Iterative Learning and Extremum Seeking for Repetitive Time-Varying Mappings | Zhixing Cao, Hans-Bernd Dürr, Christian Ebenbauer +2
+2014-12-09 | 1412.3038v1 | Model-based Path Integral Stochastic Control: A Bayesian Nonparametric Approach | Yunpeng Pan, Evangelos A. Theodorou, Michail Kontitsis

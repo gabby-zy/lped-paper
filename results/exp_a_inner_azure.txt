@@ -1,0 +1,75 @@
+﻿== service 'code', 20 pools, beta = 1, lambda*: inner loop limited to K exchanges per slot; cost / hindsight optimum on 3 test days
+K      | previous actions | + over-relax (best) | extrapolated actions | local proposals first  | proposals + over-relax (best)
+1      | 1.221            | 1.221              | 1.406                | 1.223                  | 1.223
+2      | 1.114            | 1.095              | 1.229                | 1.165                  | 1.134
+3      | 1.088            | 1.087              | 1.158                | 1.148                  | 1.138
+5      | 1.093            | 1.106              | 1.118                | 1.138                  | 1.134
+10     | 1.124            | 1.130              | 1.126                | 1.134                  | 1.133
+20     | 1.133            | 1.133              | 1.133                | 1.133                  | 1.133
+50     | 1.133            | 1.133              | 1.133                | 1.133                  | 1.133
+exact  | 1.133
+-- budget of K exchanges per slot, parameters fitted on the 4 tuning days
+K   | lambda* | tuned lambda  | tuned lambda, omega, extrapolation       | proposals first: lambda, omega | factor per exchange    | proposals + factor per exchange
+1   | 1.221   | 1.197 ( 0.00) | 1.197 (lambda= 0.00, omega=1.00, ex=0.00) | 1.102 (lambda= 1.53, omega=1.00) | 1.197                  | 1.102
+2   | 1.114   | 1.107 ( 0.21) | 1.091 (lambda= 1.13, omega=1.98, ex=0.00) | 1.076 (lambda= 1.26, omega=1.98) | 1.084                  | 1.074
+3   | 1.088   | 1.088 ( 0.68) | 1.078 (lambda= 1.17, omega=1.98, ex=0.00) | 1.078 (lambda= 1.29, omega=1.56) | 1.077                  | 1.078
+5   | 1.093   | 1.079 ( 1.08) | 1.077 (lambda= 1.26, omega=1.98, ex=0.00) | 1.077 (lambda= 1.28, omega=1.54) | 1.074                  | 1.077
+10  | 1.124   | 1.077 ( 1.26) | 1.077 (lambda= 1.30, omega=1.90, ex=5.92) | 1.077 (lambda= 1.27, omega=1.98) | 1.077                  | 1.076
+exact inner solve: lambda* 1.133, one tuned lambda 1.077 (lambda=1.32)
+== service 'code', 20 pools, beta = 10, lambda*: inner loop limited to K exchanges per slot; cost / hindsight optimum on 3 test days
+K      | previous actions | + over-relax (best) | extrapolated actions | local proposals first  | proposals + over-relax (best)
+1      | 2.280            | 2.280              | 1.619                | 1.972                  | 1.972
+2      | 1.546            | 1.368              | 1.536                | 1.440                  | 1.267
+3      | 1.361            | 1.235              | 1.429                | 1.276                  | 1.162
+5      | 1.230            | 1.141              | 1.339                | 1.163                  | 1.105
+10     | 1.124            | 1.066              | 1.218                | 1.099                  | 1.078
+20     | 1.061            | 1.046              | 1.117                | 1.077                  | 1.070
+50     | 1.050            | 1.057              | 1.061                | 1.069                  | 1.068
+exact  | 1.068
+-- budget of K exchanges per slot, parameters fitted on the 4 tuning days
+K   | lambda* | tuned lambda  | tuned lambda, omega, extrapolation       | proposals first: lambda, omega | factor per exchange    | proposals + factor per exchange
+1   | 2.280   | 2.255 ( 0.00) | 1.374 (lambda= 3.94, omega=1.00, ex=0.92) | 1.218 (lambda= 4.83, omega=1.00) | 1.374                  | 1.218
+2   | 1.546   | 1.533 ( 0.00) | 1.259 (lambda= 0.00, omega=1.98, ex=0.50) | 1.105 (lambda= 2.20, omega=1.98) | 1.230                  | 1.105
+3   | 1.361   | 1.351 ( 0.00) | 1.194 (lambda= 0.00, omega=1.98, ex=0.50) | 1.075 (lambda= 1.71, omega=1.95) | 1.129                  | 1.075
+5   | 1.230   | 1.221 ( 0.00) | 1.123 (lambda= 0.00, omega=1.98, ex=0.20) | 1.056 (lambda= 1.41, omega=1.94) | 1.084                  | 1.056
+10  | 1.124   | 1.112 ( 0.00) | 1.054 (lambda= 0.00, omega=1.98, ex=0.00) | 1.047 (lambda= 1.25, omega=1.96) | 1.050                  | 1.047
+exact inner solve: lambda* 1.068, one tuned lambda 1.044 (lambda=1.11)
+
+== service 'conversation', 20 pools, beta = 1, lambda*: inner loop limited to K exchanges per slot; cost / hindsight optimum on 3 test days
+K      | previous actions | + over-relax (best) | extrapolated actions | local proposals first  | proposals + over-relax (best)
+1      | 1.168            | 1.168              | 1.329                | 1.216                  | 1.216
+2      | 1.089            | 1.079              | 1.186                | 1.155                  | 1.123
+3      | 1.072            | 1.074              | 1.131                | 1.137                  | 1.128
+5      | 1.083            | 1.096              | 1.102                | 1.127                  | 1.123
+10     | 1.113            | 1.119              | 1.114                | 1.122                  | 1.122
+20     | 1.122            | 1.122              | 1.122                | 1.122                  | 1.122
+50     | 1.122            | 1.122              | 1.122                | 1.122                  | 1.122
+exact  | 1.122
+-- budget of K exchanges per slot, parameters fitted on the 4 tuning days
+K   | lambda* | tuned lambda  | tuned lambda, omega, extrapolation       | proposals first: lambda, omega | factor per exchange    | proposals + factor per exchange
+1   | 1.168   | 1.152 ( 0.00) | 1.152 (lambda= 0.00, omega=1.00, ex=0.00) | 1.087 (lambda= 1.60, omega=1.00) | 1.152                  | 1.087
+2   | 1.089   | 1.086 ( 0.31) | 1.074 (lambda= 1.22, omega=1.98, ex=0.00) | 1.062 (lambda= 1.30, omega=1.98) | 1.068                  | 1.061
+3   | 1.072   | 1.071 ( 0.76) | 1.064 (lambda= 1.22, omega=1.98, ex=0.00) | 1.064 (lambda= 1.33, omega=1.56) | 1.064                  | 1.064
+5   | 1.083   | 1.065 ( 1.13) | 1.063 (lambda= 1.30, omega=1.98, ex=0.00) | 1.063 (lambda= 1.32, omega=1.54) | 1.063                  | 1.063
+10  | 1.113   | 1.063 ( 1.30) | 1.063 (lambda= 1.30, omega=1.90, ex=5.71) | 1.063 (lambda= 1.31, omega=1.98) | 1.063                  | 1.063
+exact inner solve: lambda* 1.122, one tuned lambda 1.063 (lambda=1.32)
+== service 'conversation', 20 pools, beta = 10, lambda*: inner loop limited to K exchanges per slot; cost / hindsight optimum on 3 test days
+K      | previous actions | + over-relax (best) | extrapolated actions | local proposals first  | proposals + over-relax (best)
+1      | 1.412            | 1.412              | 1.524                | 1.996                  | 1.996
+2      | 1.262            | 1.207              | 1.375                | 1.441                  | 1.261
+3      | 1.205            | 1.150              | 1.308                | 1.271                  | 1.153
+5      | 1.147            | 1.095              | 1.245                | 1.154                  | 1.094
+10     | 1.084            | 1.045              | 1.154                | 1.088                  | 1.066
+20     | 1.042            | 1.034              | 1.084                | 1.065                  | 1.058
+50     | 1.040            | 1.046              | 1.047                | 1.057                  | 1.056
+exact  | 1.056
+-- budget of K exchanges per slot, parameters fitted on the 4 tuning days
+K   | lambda* | tuned lambda  | tuned lambda, omega, extrapolation       | proposals first: lambda, omega | factor per exchange    | proposals + factor per exchange
+1   | 1.412   | 1.407 ( 0.00) | 1.263 (lambda= 1.48, omega=1.00, ex=0.83) | 1.171 (lambda= 5.80, omega=1.00) | 1.263                  | 1.171
+2   | 1.262   | 1.258 ( 0.00) | 1.179 (lambda= 0.00, omega=1.98, ex=0.50) | 1.084 (lambda= 2.47, omega=1.97) | 1.161                  | 1.084
+3   | 1.205   | 1.201 ( 0.00) | 1.136 (lambda= 0.00, omega=1.98, ex=0.30) | 1.059 (lambda= 1.87, omega=1.94) | 1.091                  | 1.059
+5   | 1.147   | 1.142 ( 0.00) | 1.085 (lambda= 0.00, omega=1.98, ex=0.00) | 1.043 (lambda= 1.50, omega=1.94) | 1.043                  | 1.043
+10  | 1.084   | 1.076 ( 0.00) | 1.038 (lambda= 0.00, omega=1.98, ex=0.00) | 1.035 (lambda= 1.31, omega=1.96) | 1.036                  | 1.035
+exact inner solve: lambda* 1.056, one tuned lambda 1.033 (lambda=1.32)
+
+elapsed 54.0 s

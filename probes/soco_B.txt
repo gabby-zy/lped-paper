@@ -1,0 +1,14 @@
+﻿== mu = 1: worst-case-optimal lambda* = 0.618, optimal CR = 1.618
+noisy walk             cost/OPT: lambda* 1.382 (worst 1.38) | best fixed lambda=1.352: 1.175 (worst 1.20, certified CR 3.18), gain 14.9% | adaptive p0=1.095 p1=-3: 1.156 (worst 1.20), gain 16.3%, lambda range [1.095,7.193], ineq violations 0/100, max (ratio/bound) 0.012
+smooth trend           cost/OPT: lambda* 1.382 (worst 1.38) | best fixed lambda=0.097: 1.063 (worst 1.07, certified CR 10.30), gain 23.1% | adaptive p0=0.582 p1=2: 1.061 (worst 1.07), gain 23.2%, lambda range [0.079,0.582], ineq violations 0/100, max (ratio/bound) 0.087
+level jumps            cost/OPT: lambda* 1.379 (worst 1.38) | best fixed lambda=0.718: 1.376 (worst 1.40, certified CR 1.72), gain 0.3% | adaptive p0=0.887 p1=1: 1.367 (worst 1.38), gain 0.9%, lambda range [0.461,0.887], ineq violations 0/100, max (ratio/bound) 0.400
+iid uniform            cost/OPT: lambda* 1.382 (worst 1.38) | best fixed lambda=1.352: 1.175 (worst 1.20, certified CR 3.18), gain 15.0% | adaptive p0=1.095 p1=-3: 1.157 (worst 1.20), gain 16.2%, lambda range [1.095,7.533], ineq violations 0/100, max (ratio/bound) 0.009
+ramps+noisy plateaus   cost/OPT: lambda* 1.381 (worst 1.38) | best fixed lambda=1.216: 1.229 (worst 1.29, certified CR 2.70), gain 11.0% | adaptive p0=1.352 p1=0.5: 1.210 (worst 1.26), gain 12.4%, lambda range [0.821,1.352], ineq violations 0/100, max (ratio/bound) 0.267
+== mu = 0.2: worst-case-optimal lambda* = 0.358, optimal CR = 2.791
+noisy walk             cost/OPT: lambda* 1.641 (worst 1.64) | best fixed lambda=1.352: 1.156 (worst 1.20, certified CR 10.49), gain 29.6% | adaptive p0=1.095 p1=-2: 1.148 (worst 1.20), gain 30.0%, lambda range [1.095,3.226], ineq violations 0/100, max (ratio/bound) 0.006
+smooth trend           cost/OPT: lambda* 1.640 (worst 1.64) | best fixed lambda=0.057: 1.082 (worst 1.09, certified CR 17.44), gain 34.1% | adaptive p0=0.133 p1=1: 1.081 (worst 1.09), gain 34.1%, lambda range [0.049,0.133], ineq violations 0/100, max (ratio/bound) 0.054
+level jumps            cost/OPT: lambda* 1.636 (worst 1.64) | best fixed lambda=0.382: 1.632 (worst 1.65, certified CR 2.91), gain 0.2% | adaptive p0=0.471 p1=0.5: 1.626 (worst 1.65), gain 0.6%, lambda range [0.311,0.471], ineq violations 0/100, max (ratio/bound) 0.236
+iid uniform            cost/OPT: lambda* 1.641 (worst 1.64) | best fixed lambda=1.352: 1.153 (worst 1.20, certified CR 10.49), gain 29.8% | adaptive p0=1.095 p1=-2: 1.142 (worst 1.19), gain 30.4%, lambda range [1.095,3.009], ineq violations 0/100, max (ratio/bound) 0.006
+ramps+noisy plateaus   cost/OPT: lambda* 1.641 (worst 1.64) | best fixed lambda=0.582: 1.459 (worst 1.62, certified CR 3.91), gain 11.1% | adaptive p0=3.139 p1=3: 1.209 (worst 1.27), gain 26.3%, lambda range [0.157,3.138], ineq violations 0/100, max (ratio/bound) 0.001
+stress test of the time-varying-lambda inequality: violations 0/6000; max (cost ratio / bound) vs OPT = 0.046
+

@@ -1,0 +1,25 @@
+mean normalized regret divided by that of PED-C* (constant re-tuned on the test set of the family); rules trained per family, box 0.05
+
+bursts, heterogeneous (main family): best common constant theta* 0.217; best constant of the single instances 0.063..0.432
+  PED-C, best constant per instance   0.864
+  L-PED trained on this family        0.747   wins 60/60
+  slots from 500 on: theta* 0.217; best constant per instance 0.854; L-PED 0.735   wins 60/60
+  share of the first 500 slots in the regret of PED-C*: 18.1%
+
+no bursts, heterogeneous: best common constant theta* 0.086; best constant of the single instances 0.026..0.163
+  PED-C, best constant per instance   0.899
+  L-PED trained on this family        0.840   wins 56/60
+  slots from 500 on: theta* 0.079; best constant per instance 0.844; L-PED 0.865   wins 52/60
+  share of the first 500 slots in the regret of PED-C*: 29.3%
+
+bursts, homogeneous: best common constant theta* 0.180; best constant of the single instances 0.084..0.315
+  PED-C, best constant per instance   0.939
+  L-PED trained on this family        0.767   wins 60/60
+  slots from 500 on: theta* 0.177; best constant per instance 0.938; L-PED 0.761   wins 60/60
+  share of the first 500 slots in the regret of PED-C*: 19.3%
+
+no bursts, homogeneous: best common constant theta* 0.055; best constant of the single instances 0.042..0.070
+  PED-C, best constant per instance   0.991
+  L-PED trained on this family        0.841   wins 60/60
+  slots from 500 on: theta* 0.042; best constant per instance 0.995; L-PED 1.023   wins 5/60
+  share of the first 500 slots in the regret of PED-C*: 40.5%

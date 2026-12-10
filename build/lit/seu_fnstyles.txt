@@ -1,0 +1,2 @@
+﻿<w:style w:type="paragraph" w:styleId="5"><w:name w:val="footnote text"/><w:basedOn w:val="1"/><w:link w:val="20"/><w:semiHidden/><w:unhideWhenUsed/><w:qFormat/><w:uiPriority w:val="99"/><w:pPr><w:snapToGrid w:val="0"/><w:jc w:val="left"/></w:pPr><w:rPr><w:sz w:val="18"/><w:szCs w:val="18"/></w:rPr></w:style>
+<w:style w:type="character" w:styleId="12"><w:name w:val="footnote reference"/><w:basedOn w:val="9"/><w:semiHidden/><w:unhideWhenUsed/><w:qFormat/><w:uiPriority w:val="99"/><w:rPr><w:vertAlign w:val="superscript"/></w:rPr></w:style>

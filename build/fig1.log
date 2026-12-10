@@ -1,0 +1,24 @@
+﻿note: Running TeX ...
+tectonic.exe : Fontconfig error: Cannot load default config file: No such file:
+ (null)
+所在位置 行:1 字符: 138
++ ... in 'fig1','fig2') { & $tt --outdir ..\build\out "$f.tex" 2>&1 | Out-F ...
++                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Fontconfig erro...ch file: (null) 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+warning: accessing absolute path `C:/WINDOWS/fonts\timesi.ttf`; build may not b
+e reproducible in other environments
+warning: accessing absolute path `C:/WINDOWS/fonts\timesbd.ttf`; build may not 
+be reproducible in other environments
+warning: accessing absolute path `C:/WINDOWS/fonts\times.ttf`; build may not be
+ reproducible in other environments
+warning: accessing absolute path `C:/WINDOWS/fonts\timesbi.ttf`; build may not 
+be reproducible in other environments
+warning: accessing absolute path `C:/WINDOWS/fonts\simsun.ttc`; build may not b
+e reproducible in other environments
+note: Rerunning TeX because "fig1.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `..\build\out\fig1.pdf` (45.41015625 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)

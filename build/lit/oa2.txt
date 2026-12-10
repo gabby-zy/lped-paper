@@ -1,0 +1,102 @@
+﻿=== P1 :: "distributed online optimization" "learning-based" ===
+count=1
+2026-06-23 | W7169097527 | c0 | Learning-Based Online Cooperative Control over Time-Varying Directed Networks | Mediterranean Conference on Control and Automation (MED) | 10.1109/med70602.2026.11598080
+=== P2 :: "distributed online optimization" "neural" ===
+count=3
+2026-06-23 | W7169097527 | c0 | Learning-Based Online Cooperative Control over Time-Varying Directed Networks | Mediterranean Conference on Control and Automation (MED) | 10.1109/med70602.2026.11598080
+2025-12-05 | W7135234102 | c0 | Distributed Optimization Method for Power Grids Based on Multi-Agent Deep Reinforcement Learning | IEEE Conference on Energy Internet and Energy System Integration (EI2) | 10.1109/ei268505.2025.11425234
+2024-10-17 | W4403511095 | c11 | Locally Differentially Private Distributed Online Learning With Guaranteed Optimality | IEEE Transactions on Automatic Control | 10.1109/tac.2024.3482977
+=== P3 :: "distributed online convex optimization" "neural network" ===
+count=0
+=== P4 :: "decentralized online" "learned" "step size" ===
+count=0
+=== P5 :: "online distributed optimization" "reinforcement learning" "step size" ===
+count=0
+=== P6 :: "time-varying" "distributed optimization" "unrolling" ===
+count=0
+=== P7 :: "time-varying" "distributed optimization" "learned" ===
+count=1
+2025-01-01 | W7116852822 | c0 | Online learning and control in multi-agent systems | Digital Repository Service (Northeastern University) | 10.17760/d20741547
+=== P8 :: "meta-learning" "decentralized online" ===
+count=2
+2025-05-21 | W4410515568 | c0 | Edge-Edge Collaboration via Decentralized Online Meta-Learning | Synthesis lectures on learning, networks, and algorithms | 10.1007/978-3-031-84363-1_8
+2024-10-28 | W4405103443 | c1 | Personalized Online Federated Learning With Differential Privacy in Constrained Environments: A Meta-Learning Approach | IEEE Military Communications Conference (MILCOM) | 10.1109/milcom61039.2024.10773867
+=== P9 :: "meta-learning" "diffusion" "adaptive filter" "network" ===
+count=0
+=== P10 :: "learning to optimize" "streaming" ===
+count=32
+2026-09-18 | W7213559748 | c0 | A Hybrid 2D-3D Deep Learning Framework with Size-Aware Attention for Multi-Task Pulmonary Nodule Detection and Segmentation in CT Images | CRC Press eBooks | 10.1201/9781042037759-60
+2026-09-10 | W7212167988 | c0 | Additive Manufacturing and the Rise of Digital Inventory | Wiley eBooks | 10.1002/9781394389582.ch31
+2026-07-01 | W7167907830 | c0 | Scaling sustainable protein production: Integrating farmer knowledge with AI to optimize black soldier fly larvae cultivation | Journal of Cleaner Production | 10.1016/j.jclepro.2026.148874
+2026-05-01 | W7202289760 | c1 | Spatiotemporal Sketch Disaggregation: Streaming Analytics with Heterogeneous Resources | IEEE International Conference on Data Engineering (ICDE) | 10.1109/icde65706.2026.00027
+2026-04-27 | W7155685562 | c0 | Editorial: Revolutionizing sports science: biomechanical models, wearable tech, and AI | Frontiers in Sports and Active Living | 10.3389/fspor.2026.1849247
+2026-04-25 | W7155616701 | c0 | Sample Efficient In-Context Learning and Fine-Tuning of Transformer-Based Language Models | Libra | 10.18130/xac6-yh38
+2026-04-13 | W7154036533 | c0 | Autonomic reconfigurable 5G network slicing enabling immersive VR applications in 5G&B softwarized networks | Computer Networks | 10.1016/j.comnet.2026.112275
+2026-04-07 | W7151540402 | c1 | CoEDMTVideo: Collaborative Edge Computing and Optimal Ensemble Deep Q-Learning Network for Distributed Model Training in IoT Video Stream Environments | International Journal of Fuzzy Systems | 10.1007/s40815-025-02197-5
+2026-03-18 | W7139095787 | c0 | Financial Data Science with Machine Learning: From Fraud Prevention to Stock Forecasting |  | 10.71443/9789349552463-08
+2025-12-01 | W7131221251 | c0 | Learning to Optimize Low-Latency Live Streaming from Expertise: An Offline Meta-Reinforcement Learning Approach | IEEE International Conference on Visual Communications and Image Processing (VCIP) | 10.1109/vcip67698.2025.11396796
+2025-11-28 | W7140814594 | c0 | Multi-Task Pulmonary Nodule Detection and Segmentation in CT Scans Using Hybrid 2D-3D Deep Learning with Size-Aware Attention | IEEE International Conference on Smart Innovations in Systems, Infrastructure, Mechanical, Power, AI and Computing Technologies (SISIMPACT) | 10.1109/sisimpact67725.2025.11439728
+2025-10-26 | W4416381682 | c0 | Optimizing Traffic Systems with AI-Based Statistical Models | BENTHAM SCIENCE PUBLISHERS eBooks | 10.2174/9798898811112125010009
+2025-10-21 | W4415389717 | c1 | Empirical and Data Driven Approaches for Optimizing Water and Oil Separation in Offshore Desalting Systems in Early-Stage Production Fields | OTC Brasil | 10.4043/36126-ms
+2025-08-06 | W4413007085 | c23 | Integrating GIS, Remote Sensing, and Machine Learning to Optimize Sustainable Groundwater Recharge in Arid Mediterranean Landscapes: A Case Study from the Middle Draa Valley, Morocco | Water | 10.3390/w17152336
+2025-06-13 | W4412731699 | c4 | Real-Time Emergency Response System Using Geolocation, Data Analytics, and Machine Learning | International Journal of Innovative Research in Advanced Engineering | 10.26562/ijirae.2025.v1206.01
+2025-05-20 | W4414881416 | c2 | Improving User Experience in Hybrid SATCOM with Deep Q-Learning | HAL | 
+2025-04-01 | W4409048385 | c6 | Methods for analyzing web application interfaces to increase interactivity | System technologies | 10.34185/1562-9945-2-157-2025-15
+2025-01-01 | W4410782752 | c0 | E-Commerce Logistics Warehouse Fire Monitoring Based on Deep Learning | E-Commerce Letters | 10.12677/ecl.2025.1451513
+2025-01-01 | W4414110788 | c3 | Optimizing Adaptive Video Streaming: Offline Reinforcement Learning and Meta-Learning in Diverse Networks | IEEE Transactions on Multimedia | 10.1109/tmm.2025.3604930
+2025-01-01 | W7208141284 | c0 | Využití "single stream" při nakládání s komunálním odpadem | DSpace VŠB-TUO (VŠB-TUO) | 
+2024-08-16 | W4392472215 | c18 | GreenABR+: Generalized Energy-Aware Adaptive Bitrate Streaming | ACM Transactions on Multimedia Computing Communications and Applications | 10.1145/3649898
+2024-07-01 | W4400147667 | c6 | Predictive-Cognitive Maintenance for Advanced Integrated railway Management | e-Journal of Nondestructive Testing | 10.58286/29605
+2024-06-24 | W4400490121 | c9 | An Adaptive Closed-Loop Encoding VNF for Virtual Reality Applications | IEEE International Conference on Network Softwarization (NetSoft) | 10.1109/netsoft60951.2024.10588880
+2024-01-01 | W4405996945 | c0 | A machine-learned approach for reducing airborne delays and environmental impact in terminal manoeuvring area using extended arrival management | DR-NTU (Nanyang Technological University) | 10.32657/10356/181851
+2023-09-14 | W4386729794 | c17 | STAN: Stage-Adaptive Network for Multi-Task Recommendation by Learning User Lifecycle-Based Representation | ACM Conference on Recommender Systems (RecSys) | 10.1145/3604915.3608796
+2022-12-09 | W4312676937 | c6 | Probabilistic Constrained Optimization for Predictive Video Streaming by Deep Learning | IEEE Transactions on Communications | 10.1109/tcomm.2022.3227932
+2022-10-01 | W4410709068 | c1 | AI-Powered Traffic Management Systems: Enhancing Efficiency and Reducing Congestion | International Journal of Research in Modern Engineering & Emerging Technology | 10.63345/ijrmeet.org.v10.i10.3
+2022-01-01 | W4293149836 | c2 | Reinforcement Learning-Based HTTP Adaptive Streaming Scheme in Edge Computing Environments | Procedia Computer Science | 10.1016/j.procs.2022.03.004
+2022-01-01 | W4293195325 | c0 | Preface | Procedia Computer Science | 10.1016/j.procs.2022.03.002
+2021-08-14 | W3166219725 | c17 | Neural Instant Search for Music and Podcast | ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | 10.1145/3447548.3467188
+=== P11 :: "learning to optimize" "time-varying" ===
+count=9
+2026-10-13 | W7221617173 | c0 | Causality-Enhanced Multi-Scale dynamic graph neural network for batch process soft sensing | Chemical Engineering Science | 10.1016/j.ces.2026.125369
+2026-09-24 | W7214227680 | c4 | Dynamic Feature Selection for Medical Predictive Monitoring Using Reinforcement Learning | Data Intelligence | 10.3724/2096-7004.di.2024.0063
+2026-05-12 | W7160901648 | c1 | Adaptive IRS configuration in LEO satellite communication systems: Integration of deep learning with beamforming | Computers & Electrical Engineering | 10.1016/j.compeleceng.2026.111228
+2025-08-04 | W4413823629 | c1 | Resource Trading for Vehicular Edge Computing Networks: A Trust-Based Double Auction Approach | International Conference on Computer Communications and Networks (ICCCN) | 10.1109/icccn65249.2025.11133774
+2025-03-31 | W4410357385 | c7 | Deep Reinforcement Learning for Context-Aware Online Service Function Chain Deployment and Migration over 6G Networks | ACM Symposium on Applied Computing | 10.1145/3672608.3707975
+2024-07-24 | W4400933800 | c3 | Q-learning based tracking control with novel finite-horizon performance index | Information Sciences | 10.1016/j.ins.2024.121212
+2022-11-24 | W4310041569 | c15 | A Novel Functional Electrical Stimulation-Induced Cycling Controller Using Reinforcement Learning to Optimize Online Muscle Activation Pattern | Sensors | 10.3390/s22239126
+2022-07-10 | W4293023476 | c10 | L-QoCo: learning to optimize cache capacity overloading in storage systems | ACM/IEEE Design Automation Conference (DAC) | 10.1145/3489517.3530466
+2022-06-21 | W4285139650 | c50 | Joint Offloading and Resource Allocation Using Deep Reinforcement Learning in Mobile Edge Computing | IEEE Transactions on Network Science and Engineering | 10.1109/tnse.2022.3184642
+=== P12 :: "unrolled" "online" "decentralized" "optimization" ===
+count=0
+=== P13 :: "unrolling" "online convex optimization" ===
+count=0
+=== P14 :: "learned optimizer" "regret" ===
+count=3
+2026-11-02 | W7225118390 | c0 | From Answering to Autonomous Research: Language Models for Research-Level Tasks | University of Notre Dame | 10.7274/34704978
+2026-09-19 | W7213657203 | c0 | RAVEN Abstraction Engine: Proof-Carrying Cognitive Order, Autonomous Abstraction-Level Genesis, and Certified Effective Depth | Zenodo (CERN European Organization for Nuclear Research) | 10.5281/zenodo.22846406
+2023-01-01 | W7133208860 | c31 | Discovering General Reinforcement Learning Algorithms with Adversarial Environment Design | neural information processing systems | 10.52202/075280-3503
+=== P15 :: "learning to optimize" "decentralized optimization" ===
+count=1
+2025-12-15 | W4417337833 | c5 | A Convergence-Motivated Learning-to-Optimize Framework for Decentralized Optimization | IEEE Transactions on Signal Processing | 10.1109/tsp.2025.3644008
+=== P16 :: "learning to optimize" "distributed optimization" ===
+count=7
+2026-11-16 | W7234773355 | c0 | Learning to Clear Peer-to-Peer Energy Markets | arXiv | 10.48550/arxiv.2611.21179
+2025-01-01 | W4406568057 | c0 | Learning to optimize via graph neural networks | Elsevier eBooks | 10.1016/b978-0-44-322073-9.00020-1
+2023-10-27 | W4388032368 | c8 | LOOP-MAC: Learning-Based Multi-Agent Coordination with Guaranteed Local Feasibility in a Virtual Power Plant | arXiv | 10.48550/arxiv.2310.17882
+2023-07-16 | W4387005970 | c14 | Learning to Optimize Distributed Optimization: ADMM-based DC-OPF Case Study | IEEE Power Engineering Society General Meeting | 10.1109/pesgm52003.2023.10253438
+2023-02-01 | W4318898854 | c7 | Real-time Distributed Optimization of Traffic Signal Timing | Deep Blue (University of Michigan) | 10.7302/6942
+2023-01-01 | W4385453555 | c296 | Machine Learning for Large-Scale Optimization in 6G Wireless Networks | IEEE Communications Surveys & Tutorials | 10.1109/comst.2023.3300664
+2021-01-01 | W7233667209 | c0 | Real‐time Distributed Optimization of Traffic Signal Timing | ROSA P | 
+=== P17 :: "deep unfolding" "decentralized optimization" ===
+count=0
+=== P18 :: "learning-augmented" "decentralized" "online" ===
+count=4
+2026-01-09 | W7122405810 | c0 | Learning-Augmented Online Decision Making: Algorithms, Analysis, and Applications | ACM SIGMETRICS Performance Evaluation Review | 10.1145/3788882.3788896
+2025-06-16 | W4411411472 | c0 | Learning-Augmented Decentralized Online Convex Optimization in Networks | ACM SIGMETRICS Performance Evaluation Review | 10.1145/3744970.3727293
+2025-06-09 | W4411019966 | c2 | Learning-Augmented Decentralized Online Convex Optimization in Networks | ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems (SIGMETRICS) | 10.1145/3726854.3727293
+2024-12-10 | W4405364507 | c9 | Learning-Augmented Decentralized Online Convex Optimization in Networks | Proceedings of the ACM on Measurement and Analysis of Computing Systems | 10.1145/3700420
+=== P19 :: "smoothed online convex optimization" "decentralized" ===
+count=1
+2026-09-30 | W4404407344 | c2 | Communication Efficient Decentralization for Smoothed Online Convex Optimization | IISE Annual Conference & Expo | 10.21872/annual2025_6070
+=== P20 :: "online convex optimization" "switching cost" "distributed" "learning" ===
+count=0

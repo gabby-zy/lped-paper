@@ -1,0 +1,29 @@
+mean normalized regret divided by that of the constant re-tuned on the test set of the cell (all slots / slots from 500 on); box 0.05, 3 training runs per cell
+
+bursts, level differences (main family): re-tuned constant 0.217 (all slots), 0.217 (slots from 500 on); best constant per instance 0.864 / 0.854
+  L-PED, seed 7001: all slots 0.74700 (wins 60/60), slots from 500 on 0.73535 (wins 60/60)
+  L-PED, seed 7101: all slots 0.74718 (wins 60/60), slots from 500 on 0.73617 (wins 60/60)
+  L-PED, seed 7201: all slots 0.74666 (wins 60/60), slots from 500 on 0.73578 (wins 60/60)
+  3 runs: all slots mean 0.74694 (0.74666..0.74718); slots from 500 on mean 0.73577 (0.73535..0.73617)
+  constant at the box lower bound 0.05: slots from 500 on 2.59486
+
+no bursts, level differences: re-tuned constant 0.086 (all slots), 0.079 (slots from 500 on); best constant per instance 0.899 / 0.844
+  L-PED, seed 7001: all slots 0.84016 (wins 56/60), slots from 500 on 0.86472 (wins 52/60)
+  L-PED, seed 7101: all slots 0.83700 (wins 57/60), slots from 500 on 0.86004 (wins 54/60)
+  L-PED, seed 7201: all slots 0.83759 (wins 56/60), slots from 500 on 0.86112 (wins 53/60)
+  3 runs: all slots mean 0.83825 (0.83700..0.84016); slots from 500 on mean 0.86196 (0.86004..0.86472)
+  constant at the box lower bound 0.05: slots from 500 on 1.13941
+
+bursts, no level differences: re-tuned constant 0.180 (all slots), 0.177 (slots from 500 on); best constant per instance 0.939 / 0.938
+  L-PED, seed 7001: all slots 0.76684 (wins 60/60), slots from 500 on 0.76072 (wins 60/60)
+  L-PED, seed 7101: all slots 0.76543 (wins 60/60), slots from 500 on 0.76014 (wins 60/60)
+  L-PED, seed 7201: all slots 0.77025 (wins 60/60), slots from 500 on 0.76216 (wins 60/60)
+  3 runs: all slots mean 0.76751 (0.76543..0.77025); slots from 500 on mean 0.76101 (0.76014..0.76216)
+  constant at the box lower bound 0.05: slots from 500 on 2.12681
+
+no bursts, no level differences: re-tuned constant 0.055 (all slots), 0.042 (slots from 500 on); best constant per instance 0.991 / 0.995
+  L-PED, seed 7001: all slots 0.84100 (wins 60/60), slots from 500 on 1.02330 (wins 5/60)
+  L-PED, seed 7101: all slots 0.84110 (wins 60/60), slots from 500 on 1.02330 (wins 5/60)
+  L-PED, seed 7201: all slots 0.84096 (wins 60/60), slots from 500 on 1.02330 (wins 5/60)
+  3 runs: all slots mean 0.84102 (0.84096..0.84110); slots from 500 on mean 1.02330 (1.02330..1.02330)
+  constant at the box lower bound 0.05: slots from 500 on 1.02330

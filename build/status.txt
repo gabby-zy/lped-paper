@@ -1,0 +1,28 @@
+﻿ID: W4406859215 (2024-12-03) c2
+TITLE: Deep Unfolding Aided Parameter Optimization for Multi-task Diffusion LMS Algorithm
+AUTHORS: Xiaoqing Tong, Kazunori Hayashi
+INST: Kyoto University
+SOURCE: Asia-Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC) | https://doi.org/10.1109/apsipaasc63619.2025.10849149
+ABSTRACT: The paper proposes a novel algorithm termed TMDLMS (Trainable Multi-task Diffusion Least Mean Squares) to collaboratively estimate multiple vectors, which are assumed to have certain correlations, from observations obtained at multiple nodes in the network. Adopting the concept of deep unfolding, the proposed algorithm is obtained by unfolding iterative process of the conventional MDLMS (Multi-task Diffusion Least Mean Squares) algorithm, resulting in a multi-layered signal flow graph reminiscent of neural networks. In this structure, the parameters in the algorithm such as the step size of each layer are considered as trainable parameters, allowing for optimization via machine learning techniques, such as stochastic gradient descent (SGD). Numerical experimental results indicate that, compared to the conventional MDLMS using fixed parameters, the proposed algorithm can boast the convergence rates and achieve lower steady-state errors at the same time. The results demonstrate the validity of the proposed approach under various conditions.
+
+ID: W3216928289 (2021-07-07) c1
+TITLE: Deep-Unfolding Aided Optimization of Edge Weights and Step Sizes for Diffusion LMS Algorithm
+AUTHORS: Yuto Nishihata, Koji Ishii
+INST: 
+SOURCE: IEICE Technical Report; IEICE Tech. Rep. | 
+ABSTRACT: (none)
+
+--- box tail:
+[box 0.05, noise x3] generation 20: train best 0.0534, validation mean-point 0.0477 best-point 0.0446, sigma 0.262
+[box 0.05, noise x3] generation 40: train best 0.0500, validation mean-point 0.0435 best-point 0.0430, sigma 0.292
+[box 0.05, noise x3] generation 60: train best 0.0484, validation mean-point 0.0417 best-point 0.0420, sigma 0.299
+--- nq tail:
+[non-quadratic, fine-tuned] generation 40: train best 0.1718, validation mean-point 0.1916 best-point 0.1916, sigma 0.096
+[non-quadratic, fine-tuned] generation 60: train best 0.1713, validation mean-point 0.1912 best-point 0.1911, sigma 0.104
+[non-quadratic, fine-tuned] generation 80: train best 0.1707, validation mean-point 0.1903 best-point 0.1907, sigma 0.097
+--- azure files:
+dol_azure_s2.txt 1640 14:27:49
+dol_azure_s3.txt 1641 14:29:06
+dol_azure_s4.txt 1644 14:30:26
+dol_azure_s5.txt 1641 14:31:41
+14:32:06

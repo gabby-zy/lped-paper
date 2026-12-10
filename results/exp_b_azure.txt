@@ -1,0 +1,26 @@
+﻿== service 'code': 7 days; first 4 days for tuning, last 3 for testing; mean 1272 requests/minute; minute-to-minute change (std) = 12.7% of the mean
+-- one agent; numbers are cost / hindsight optimum on the 3 test days
+alpha  | lambda*          | one tuned lambda       | rule on rho                    | rule on multi-scale statistic
+0.2    | 1.642 (0.358)    | 1.384 (lambda= 0.793) | 1.385 (a=-0.50, b=-0.67)    | 1.382 (a=-0.10, b=-0.05, b2=-0.38)
+1.0    | 1.382 (0.618)    | 1.266 (lambda= 1.111) | 1.266 (a=-0.01, b=-0.35)    | 1.265 (a=+0.08, b=+0.23, b2=-0.08)
+5.0    | 1.146 (0.854)    | 1.117 (lambda= 1.316) | 1.117 (a=+0.30, b=+0.16)    | 1.116 (a=+0.21, b=+0.20, b2=-0.04)
+-- 20 pools on a ring (10 with 9% of the requests each, 10 with 1% each), alpha = 1; 8 tuning and 6 test day-instances
+beta  | OPT cost: hit/switch/dissim | lambda* | one tuned lambda       | rule on rho                    | rule on multi-scale statistic
+0     |  67% /  33% /   0%         | 1.382   | 1.193 (lambda= 1.316) | 1.193 (a=+0.24, b=-0.10)    | 1.193 (a=+0.30, b=+0.22, b2=-0.19)
+1     |  75% /  15% /   9%         | 1.134   | 1.077 (lambda= 1.316) | 1.076 (a=+0.21, b=-0.07)    | 1.076 (a=+0.27, b=+0.16, b2=-0.22)
+10    |  88% /   8% /   4%         | 1.069   | 1.044 (lambda= 1.111) | 1.044 (a=-0.05, b=-0.50)    | 1.044 (a=+0.19, b=+0.20, b2=-0.18)
+
+== service 'conversation': 7 days; first 4 days for tuning, last 3 for testing; mean 2825 requests/minute; minute-to-minute change (std) = 7.5% of the mean
+-- one agent; numbers are cost / hindsight optimum on the 3 test days
+alpha  | lambda*          | one tuned lambda       | rule on rho                    | rule on multi-scale statistic
+0.2    | 1.642 (0.358)    | 1.341 (lambda= 0.793) | 1.340 (a=-0.34, b=-0.34)    | 1.342 (a=-0.17, b=+0.02, b2=-0.17)
+1.0    | 1.382 (0.618)    | 1.244 (lambda= 1.111) | 1.243 (a=+0.04, b=-0.27)    | 1.244 (a=+0.11, b=+0.17, b2=+0.00)
+5.0    | 1.146 (0.854)    | 1.110 (lambda= 1.316) | 1.110 (a=+0.31, b=+0.11)    | 1.110 (a=+0.22, b=+0.19, b2=+0.06)
+-- 20 pools on a ring (10 with 9% of the requests each, 10 with 1% each), alpha = 1; 8 tuning and 6 test day-instances
+beta  | OPT cost: hit/switch/dissim | lambda* | one tuned lambda       | rule on rho                    | rule on multi-scale statistic
+0     |  67% /  33% /   0%         | 1.382   | 1.183 (lambda= 1.316) | 1.183 (a=+0.28, b=-0.05)    | 1.183 (a=+0.30, b=+0.28, b2=-0.19)
+1     |  76% /  14% /  10%         | 1.121   | 1.063 (lambda= 1.316) | 1.063 (a=+0.26, b=-0.02)    | 1.063 (a=+0.28, b=+0.20, b2=-0.21)
+10    |  89% /   6% /   5%         | 1.056   | 1.032 (lambda= 1.316) | 1.032 (a=+0.05, b=-0.35)    | 1.032 (a=+0.21, b=+0.15, b2=-0.11)
+
+== bound check over 42 test runs of the multi-scale rule: violations = 0; largest (cost ratio / certified bound) = 0.653; certified bound: mean 23.8, max 93.7
+elapsed 87.1 s

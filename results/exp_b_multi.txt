@@ -1,0 +1,49 @@
+﻿self-test: gradient residual at the hindsight optimum (ring 20, beta 10) = 4.71e-14
+self-test: single agent, white-noise target, lambda*: cost/OPT = 1.3819 (theory 1.3820)
+
+== family 0 (independent targets), fixed agent types: ring of 20, T = 300, 16 training / 40 test instances; numbers are cost / hindsight optimum
+beta  | OPT cost: hit/switch/dissim | lambda* | one tuned lambda     | rule on rho, slow statistic    | rule on rho, fast statistic    | rule on multi-scale statistic            | per-agent oracle vs rho rule vs multi-scale (10 inst.)
+0     |  65% /  35% /   0%         | 1.381   | 1.234 (lambda=1.111) | 1.183 (a=-0.21, b=-1.13)    | 1.198 (a=+0.03, b=-0.70)    | 1.182 (a=+0.29, b=-0.76, b2=-0.08)    | 1.177 vs 1.182 vs 1.181
+1     |  70% /   1% /  29%         | 1.011   | 1.006 (lambda=1.316) | 1.006 (a=+0.05, b=-0.61)    | 1.006 (a=+0.15, b=-0.39)    | 1.006 (a=+0.33, b=-0.35, b2=-0.05)    | 1.005 vs 1.005 vs 1.005
+10    |  91% /   0% /   8%         | 1.002   | 1.001 (lambda=1.316) | 1.001 (a=+0.17, b=-0.30)    | 1.001 (a=+0.19, b=-0.22)    | 1.001 (a=+0.31, b=-0.19, b2=+0.02)    | 1.001 vs 1.001 vs 1.001
+
+== family 0 (independent targets), agents switch type about every 100 rounds: ring of 20, T = 600, 16 training / 40 test instances; numbers are cost / hindsight optimum
+beta  | OPT cost: hit/switch/dissim | lambda* | one tuned lambda     | rule on rho, slow statistic    | rule on rho, fast statistic    | rule on multi-scale statistic            | per-agent oracle vs rho rule vs multi-scale (10 inst.)
+0     |  65% /  35% /   0%         | 1.382   | 1.227 (lambda=1.111) | 1.221 (a=-0.05, b=-0.58)    | 1.208 (a=+0.07, b=-0.53)    | 1.211 (a=+0.27, b=-0.65, b2=+0.11)    | 1.224 vs 1.218 vs 1.209
+1     |  70% /   1% /  30%         | 1.004   | 1.002 (lambda=1.316) | 1.002 (a=+0.12, b=-0.29)    | 1.002 (a=+0.17, b=-0.28)    | 1.002 (a=+0.29, b=-0.35, b2=+0.05)    | 1.002 vs 1.002 vs 1.002
+10    |  91% /   0% /   9%         | 1.001   | 1.001 (lambda=1.316) | 1.001 (a=+0.14, b=-0.17)    | 1.001 (a=+0.18, b=-0.19)    | 1.001 (a=+0.26, b=-0.23, b2=+0.05)    | 1.001 vs 1.001 vs 1.001
+
+== family 1 (shared signal + private noise), fixed agent types: ring of 20, T = 300, 16 training / 40 test instances; numbers are cost / hindsight optimum
+beta  | OPT cost: hit/switch/dissim | lambda* | one tuned lambda     | rule on rho, slow statistic    | rule on rho, fast statistic    | rule on multi-scale statistic            | per-agent oracle vs rho rule vs multi-scale (10 inst.)
+0     |  62% /  38% /   0%         | 1.381   | 1.266 (lambda=1.111) | 1.245 (a=-0.32, b=-0.98)    | 1.256 (a=-0.05, b=-0.39)    | 1.238 (a=+0.26, b=-0.55, b2=-0.07)    | 1.233 vs 1.245 vs 1.238
+1     |  74% /  16% /  10%         | 1.105   | 1.096 (lambda=0.793) | 1.086 (a=-0.67, b=-1.44)    | 1.091 (a=-0.34, b=-0.64)    | 1.084 (a=+0.17, b=-0.59, b2=-0.20)    | 1.086 vs 1.086 vs 1.084
+10    |  88% /   7% /   5%         | 1.039   | 1.039 (lambda=0.565) | 1.037 (a=-0.92, b=-1.32)    | 1.037 (a=-0.74, b=-0.85)    | 1.037 (a=-0.16, b=-0.35, b2=-0.32)    | 1.037 vs 1.038 vs 1.038
+
+== family 1 (shared signal + private noise), agents switch type about every 100 rounds: ring of 20, T = 600, 16 training / 40 test instances; numbers are cost / hindsight optimum
+beta  | OPT cost: hit/switch/dissim | lambda* | one tuned lambda     | rule on rho, slow statistic    | rule on rho, fast statistic    | rule on multi-scale statistic            | per-agent oracle vs rho rule vs multi-scale (10 inst.)
+0     |  63% /  37% /   0%         | 1.382   | 1.256 (lambda=1.111) | 1.254 (a=-0.12, b=-0.45)    | 1.252 (a=-0.01, b=-0.28)    | 1.247 (a=+0.24, b=-0.31, b2=-0.22)    | 1.255 vs 1.254 vs 1.247
+1     |  74% /  15% /  10%         | 1.103   | 1.092 (lambda=0.793) | 1.091 (a=-0.43, b=-0.63)    | 1.089 (a=-0.31, b=-0.52)    | 1.087 (a=+0.15, b=-0.61, b2=-0.21)    | 1.092 vs 1.091 vs 1.087
+10    |  88% /   7% /   5%         | 1.037   | 1.037 (lambda=0.565) | 1.037 (a=-0.78, b=-0.59)    | 1.036 (a=-0.78, b=-0.85)    | 1.036 (a=-0.25, b=-0.27, b2=-0.39)    | 1.037 vs 1.037 vs 1.037
+
+== family 2 (travelling wave + private noise), fixed agent types: ring of 20, T = 300, 16 training / 40 test instances; numbers are cost / hindsight optimum
+beta  | OPT cost: hit/switch/dissim | lambda* | one tuned lambda     | rule on rho, slow statistic    | rule on rho, fast statistic    | rule on multi-scale statistic            | per-agent oracle vs rho rule vs multi-scale (10 inst.)
+0     |  63% /  37% /   0%         | 1.381   | 1.265 (lambda=1.111) | 1.246 (a=-0.22, b=-0.78)    | 1.257 (a=+0.02, b=-0.27)    | 1.238 (a=+0.25, b=-0.49, b2=-0.07)    | 1.234 vs 1.250 vs 1.240
+1     |  33% /   6% /  61%         | 1.037   | 1.032 (lambda=0.939) | 1.029 (a=-0.45, b=-1.05)    | 1.031 (a=-0.17, b=-0.40)    | 1.029 (a=+0.18, b=-0.56, b2=-0.07)    | 1.027 vs 1.028 vs 1.027
+10    |  54% /   0% /  45%         | 1.003   | 1.002 (lambda=1.111) | 1.002 (a=-0.13, b=-0.53)    | 1.002 (a=-0.06, b=-0.40)    | 1.002 (a=+0.18, b=-0.13, b2=-0.15)    | 1.002 vs 1.002 vs 1.002
+
+== family 2 (travelling wave + private noise), agents switch type about every 100 rounds: ring of 20, T = 600, 16 training / 40 test instances; numbers are cost / hindsight optimum
+beta  | OPT cost: hit/switch/dissim | lambda* | one tuned lambda     | rule on rho, slow statistic    | rule on rho, fast statistic    | rule on multi-scale statistic            | per-agent oracle vs rho rule vs multi-scale (10 inst.)
+0     |  63% /  37% /   0%         | 1.381   | 1.252 (lambda=1.111) | 1.252 (a=-0.18, b=-0.56)    | 1.250 (a=-0.03, b=-0.32)    | 1.246 (a=+0.29, b=-0.23, b2=-0.40)    | 1.252 vs 1.252 vs 1.246
+1     |  37% /   6% /  56%         | 1.042   | 1.035 (lambda=0.939) | 1.035 (a=-0.52, b=-0.98)    | 1.034 (a=-0.25, b=-0.52)    | 1.033 (a=+0.23, b=-0.43, b2=-0.40)    | 1.034 vs 1.035 vs 1.033
+10    |  55% /   1% /  44%         | 1.003   | 1.002 (lambda=0.939) | 1.002 (a=-0.29, b=-0.72)    | 1.002 (a=-0.15, b=-0.53)    | 1.002 (a=+0.20, b=-0.04, b2=-0.41)    | 1.002 vs 1.002 vs 1.002
+
+== transfer without retuning (parameters from family 1, fixed types, beta = 1, ring of 20, half noisy)
+target setting                   | lambda* | global, transferred | global, retuned | rule, transferred | rule, retuned
+ring of 60                       | 1.100   | 1.088               | 1.088           | 1.082             | 1.082
+40 agents, degree 4              | 1.053   | 1.053               | 1.052           | 1.051             | 1.049
+ring of 20, 80% noisy agents     | 1.096   | 1.080               | 1.077           | 1.077             | 1.076
+ring of 20, 20% noisy agents     | 1.115   | 1.116               | 1.114           | 1.096             | 1.094
+ring of 20, signal 4x slower     | 1.088   | 1.065               | 1.046           | 1.054             | 1.046
+
+== bound check over 2280 runs of the shared rule: violations of the inequality = 0; largest (cost ratio / certified bound) = 0.351; certified bound: mean 70.5, max 1284.0
+elapsed 281.0 s

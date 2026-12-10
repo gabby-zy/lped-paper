@@ -1,0 +1,44 @@
+﻿== A Convergence-Motivated Learning-to-Optimize Framework for Decentralized Optimization : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== Learning-Augmented Decentralized Online Convex Optimization in Networks : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== Autoscaling via Online Optimization With Switching Cost Constraints : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== A survey on distributed online optimization and online games : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== Distributed Online Optimization in Dynamic Environments Using Mirror Descent : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== GTAdam: Gradient Tracking With Adaptive Momentum for Distributed Online Optimization
+   GTAdam: Gradient Tracking With Adaptive Momentum for Distributed Online Optimization | IEEE Transactions on Control of Network Systems | vol 10 no 3 pp 1436-1448 art  | 2023-9 | journal-article | 10.1109/tcns.2022.3232519
+      Carnevale Guido; Farina Francesco; Notarnicola Ivano; Notarstefano Giuseppe
+   Incorporating Nesterov’s Momentum into Distributed Adaptive Gradient Method for Online Optimization | 2021 China Automation Congress (CAC) | vol  no  pp 7338-7343 art  | 2021-10-22 | proceedings-article | 10.1109/cac53003.2021.9727247
+      Li Sumu; Li Dequan; Zhang Yuheng
+== Optimized Gradient Tracking for Decentralized Online Learning : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== Exact Diffusion for Distributed Optimization and Learning Part I: Algorithm Development : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== A Decentralized Proximal-Gradient Method With Network Independent Step-Sizes and Separated Convergence Rates : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== EXTRA: An Exact First-Order Algorithm for Decentralized Consensus Optimization : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== Achieving Geometric Convergence for Distributed Optimization Over Time-Varying Graphs : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== Learning to Optimize: A Primer and A Benchmark : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== Expert-Calibrated Learning for Online Optimization with Switching Costs
+   Expert-Calibrated Learning for Online Optimization with Switching Costs | ACM SIGMETRICS Performance Evaluation Review | vol 50 no 1 pp 85-86 art  | 2022-6-20 | journal-article | 10.1145/3547353.3530961
+      Li Pengfei; Yang Jianyi; Ren Shaolei
+   Expert-Calibrated Learning for Online Optimization with Switching Costs | Abstract Proceedings of the 2022 ACM SIGMETRICS/IFIP PERFORMANCE Joint International Conference on Measurement and Modeling of Computer Systems | vol  no  pp 85-86 art  | 2022-6-6 | proceedings-article | 10.1145/3489048.3530961
+      Li Pengfei; Yang Jianyi; Ren Shaolei
+== Learning-Assisted Algorithm Unrolling for Online Optimization with Budget Constraints
+   Learning-Assisted Algorithm Unrolling for Online Optimization with Budget Constraints | Proceedings of the AAAI Conference on Artificial Intelligence | vol 37 no 9 pp 10771-10779 art  | 2023-6-26 | journal-article | 10.1609/aaai.v37i9.26278
+      Yang Jianyi; Ren Shaolei
+   Budget Constraints and Optimization in Sponsored Search Auctions | Budget Constraints and Optimization in Sponsored Search Auctions | vol  no  pp i art  | 2014 | book-chapter | 10.1016/b978-0-12-411457-9.00016-1
+       
+== Safeguarded Learned Convex Optimization
+   Safeguarded Learned Convex Optimization | Proceedings of the AAAI Conference on Artificial Intelligence | vol 37 no 6 pp 7848-7855 art  | 2023-6-26 | journal-article | 10.1609/aaai.v37i6.25950
+      Heaton Howard; Chen Xiaohan; Wang Zhangyang; Yin Wotao
+   An adaptive proximal safeguarded augmented Lagrangian method for nonsmooth DC problems with convex constraints | Journal of Nonsmooth Analysis and Optimization | vol Volume 6 no Original research articles pp  art 15731 | 2026-3-31 | journal-article | 10.46298/jnsao-2026-15731
+      Kanzow Christian; Neder Tanja
+== A Convergence-Guaranteed Learning-to-Optimize Method for Distributed LASSO
+   A Convergence-Guaranteed Learning-to-Optimize Method for Distributed LASSO | 2026 IEEE International Conference on Real-time Computing and Robotics (RCAR) | vol  no  pp 186-191 art  | 2026-8 | proceedings-article | 10.1109/rcar70436.2026.11765156
+      Dong Zhiyuan; Hu Ruixu; Xu Wenying
+== A Convergence-Guaranteed Learning-to-Optimize Method for Distributed LASSO : ERROR 无法对 Null 数组进行索引。
+== Time-Varying Convex Optimization: Time-Structured Algorithms and Applications : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== Online optimization in dynamic environments: Improved regret rates for strongly convex problems : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== Completely Derandomized Self-Adaptation in Evolution Strategies : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== On the Influence of Bias-Correction on Distributed Stochastic Optimization : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== Decentralized Proximal Gradient Algorithms With Linear Convergence Rates : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== Learning Fast Approximations of Sparse Coding : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== Online Learning With Inexact Proximal Online Gradient Descent Algorithms : ERROR 远程服务器返回错误: (429) Too Many Requests。
+== Distributed Online Optimization with Switching Costs : ERROR 远程服务器返回错误: (429) Too Many Requests。

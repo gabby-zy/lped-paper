@@ -1,0 +1,43 @@
+test set: 40 instances, T 1200; mean log10(cond) 3.93, muRel 0.202, sigmaL 0.057, certified eta 0.0103, certified rhoBar^2 0.9944
+
+Table 1: dynamic regret per instance relative to PED-C (mean of the per-instance ratios); track err = same for the tracking error
+  method                                regret       se      wins  track err    theta
+  DOGD (best step per instance)        18.0830   2.7916     0/40     18.4708    0.000
+  GT (best step per instance)          21.3406   3.4619     0/40     21.9467    0.000
+  ED (best step per instance)          13.2154   2.0947     0/40     13.5434    0.000
+  GTAdam (best step per instance)       1.6947   0.1049     7/40      1.6947    0.000
+  PED-tied (constant from training)     1.6419   0.0298     0/40      1.6431    0.161
+  PED-C (constant from training)        1.0000   0.0000     0/40      1.0000    0.208
+  PED-C (best constant per instance)    0.8326   0.0287    40/40      0.8334    0.172
+  PED-H (hand-designed, certified)      0.8741   0.0261    27/40      0.8736    0.143
+  L-PED without neighbour feature       0.7639   0.0148    39/40      0.7638    0.144
+  L-PED (certified)                     0.7323   0.0150    40/40      0.7320    0.142
+  L-PED-free (no release limit)         0.6879   0.0163    39/40      0.6882    0.117
+  Oracle two-level (certified)          0.7112   0.0218    39/40      0.7121    0.143
+  Oracle two-level (no limit)           0.6478   0.0239    39/40      0.6498    0.114
+  PED-C absolute values: mean regret per slot 2.477, mean squared tracking error (normalized units) 0.4668
+  L-PED relative to other methods (mean per-instance regret ratio, standard error, instances with ratio < 1):
+    vs GTAdam (best step per instance)    0.5049 +- 0.0324, 39/40
+    vs PED-tied (constant from training)  0.4544 +- 0.0143, 40/40
+    vs PED-C (constant from training)     0.7323 +- 0.0150, 40/40
+    vs PED-C (best constant per instance) 0.9189 +- 0.0335, 32/40
+    vs PED-H (hand-designed, certified)   0.8516 +- 0.0146, 37/40
+    vs L-PED without neighbour feature    0.9577 +- 0.0025, 40/40
+    vs L-PED-free (no release limit)      1.0680 +- 0.0073, 2/40
+    vs Oracle two-level (certified)       1.0456 +- 0.0189, 11/40
+    vs Oracle two-level (no limit)        1.1593 +- 0.0254, 8/40
+  per-instance ratio range: PED-H 0.485..1.130, L-PED 0.487..0.974, L-PED-free 0.456..1.032 (results\fig_cdf.csv)
+
+scalar-step baselines with ONE step for all instances, tuned on the training set (T = 1200):
+  DOGD     unstable (ratio > 1e6 or overflow) on 2/40 instances; mean ratio on the others 19.709
+  GT       unstable (ratio > 1e6 or overflow) on 1/40 instances; mean ratio on the others 24.389
+  ED       unstable (ratio > 1e6 or overflow) on 0/40 instances; mean ratio on the others 14.678
+  GTAdam   unstable (ratio > 1e6 or overflow) on 0/40 instances; mean ratio on the others 2.153
+
+release limit sensitivity (rule trained with the certified limit; mean per-instance ratio to PED-C)
+  eta =  0.25 x certified: 0.9250 +- 0.0140 (mean theta 0.214)
+  eta =  0.50 x certified: 0.8087 +- 0.0129 (mean theta 0.174)
+  eta =  1.00 x certified: 0.7323 +- 0.0150 (mean theta 0.142)
+  eta =  2.00 x certified: 0.7012 +- 0.0171 (mean theta 0.123)
+  eta =  4.00 x certified: 0.7004 +- 0.0190 (mean theta 0.114)
+  eta = 16.00 x certified: 0.7290 +- 0.0227 (mean theta 0.106)

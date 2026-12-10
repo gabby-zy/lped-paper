@@ -1,0 +1,47 @@
+% Figure 1: one test instance around a burst. Data: results\fig_trace.csv (written by "exp_dol trace").
+\documentclass[border=2pt]{standalone}
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\usepackage{xeCJK}
+\setmainfont{Times New Roman}
+\setmathfont{XITSMath-Regular.otf}
+\setCJKmainfont{SimSun}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\pgfplotsset{
+  paper/.style={
+    width=7.4cm, height=5.2cm,
+    font=\fontsize{9pt}{11pt}\selectfont,
+    tick label style={font=\fontsize{8pt}{10pt}\selectfont},
+    xmin=-100, xmax=400, xtick={-100,0,100,200,300,400},
+    xlabel={相对时隙 $t$},
+    tick align=inside, axis line style={line width=0.5pt}, major tick length=2.5pt,
+    legend cell align=left, legend columns=2,
+    legend style={draw=none, fill=none, font=\fontsize{8pt}{10pt}\selectfont, at={(0.5,1.02)}, anchor=south, /tikz/every even column/.append style={column sep=6pt}},
+  },
+}
+\newcommand{\bursts}[2]{%
+  \fill[black!12] (axis cs:0,#1) rectangle (axis cs:118,#2);
+  \fill[black!12] (axis cs:276,#1) rectangle (axis cs:291,#2);
+  \fill[black!12] (axis cs:321,#1) rectangle (axis cs:350,#2);}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[paper, name=left, ymode=log, ymin=0.1, ymax=10, ylabel={瞬时遗憾（21时隙滑动平均）},
+  title style={at={(0.5,-0.36)}, anchor=north, font=\fontsize{9pt}{11pt}\selectfont}, title={(a) 全网瞬时遗憾}]
+\bursts{0.1}{10}
+\addplot[black, densely dashed, line width=0.7pt] table[col sep=comma, x=t, y=regC, restrict x to domain=-100:400]{../results/fig_trace.csv};
+\addlegendentry{PED-C（常数步长）}
+\addplot[black, line width=0.8pt] table[col sep=comma, x=t, y=regL, restrict x to domain=-100:400]{../results/fig_trace.csv};
+\addlegendentry{L-PED}
+\end{axis}
+\begin{axis}[paper, at={(left.outer east)}, anchor=outer west, xshift=4pt, ymin=0, ymax=1, ytick={0,0.2,0.4,0.6,0.8,1.0},
+  ylabel={归一化步长 $\theta$},
+  title style={at={(0.5,-0.36)}, anchor=north, font=\fontsize{9pt}{11pt}\selectfont}, title={(b) 某节点一个坐标的步长}]
+\bursts{0}{1}
+\addplot[black, line width=0.8pt] table[col sep=comma, x=t, y=thetaL, restrict x to domain=-100:400]{../results/fig_trace.csv};
+\addlegendentry{L-PED}
+\addplot[black!55, densely dotted, line width=0.9pt] table[col sep=comma, x=t, y=thetaF, restrict x to domain=-100:400]{../results/fig_trace.csv};
+\addlegendentry{L-PED-free（无回落限制）}
+\end{axis}
+\end{tikzpicture}
+\end{document}

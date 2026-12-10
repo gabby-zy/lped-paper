@@ -1,0 +1,26 @@
+mean normalized regret divided by that of PED-C* (constant re-tuned on the scenario); scenario sets as in 'gen'
+
+scenario in-distribution: best constant theta* 0.217; certified eta 0.0101 (box 0.1), 0.0050 (box 0.05)
+  PED-C (constant of the main training set)          1.001   wins 40/60   mean theta 0.208
+  L-PED, box 0.1, trained on the main family         0.716   wins 60/60   mean theta 0.140
+  L-PED, box 0.05, trained on the main family        0.747   wins 60/60   mean theta 0.134
+    same rule, release limit of the box 0.1          0.731   wins 60/60   mean theta 0.102
+    same rule, no release limit                      0.895   wins 51/60   mean theta 0.058
+
+scenario noise x3: best constant theta* 0.077; certified eta 0.0100 (box 0.1), 0.0049 (box 0.05)
+  PED-C (constant of the main training set)          1.954   wins 0/60   mean theta 0.208
+  L-PED, box 0.1, trained on the main family         1.122   wins 13/60   mean theta 0.117
+  L-PED, box 0.05, trained on the main family        1.000   wins 19/60   mean theta 0.101
+    same rule, release limit of the box 0.1          0.856   wins 57/60   mean theta 0.076
+    same rule, no release limit                      0.809   wins 60/60   mean theta 0.052
+  (rule of this family: training started from the constant 0.091 tuned on its training set)
+  L-PED, box 0.05, trained on this family            0.851   wins 60/60   mean theta 0.064
+
+scenario no bursts: best constant theta* 0.086; certified eta 0.0104 (box 0.1), 0.0051 (box 0.05)
+  PED-C (constant of the main training set)          1.713   wins 3/60   mean theta 0.208
+  L-PED, box 0.1, trained on the main family         1.029   wins 20/60   mean theta 0.117
+  L-PED, box 0.05, trained on the main family        0.943   wins 27/60   mean theta 0.101
+    same rule, release limit of the box 0.1          0.856   wins 58/60   mean theta 0.078
+    same rule, no release limit                      0.908   wins 46/60   mean theta 0.053
+  (rule of this family: training started from the constant 0.096 tuned on its training set)
+  L-PED, box 0.05, trained on this family            0.840   wins 56/60   mean theta 0.066

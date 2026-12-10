@@ -1,0 +1,84 @@
+﻿== Convergence-Motivated Learning-to-Optimize Framework for Decentralized Optimization  (hits 1)
+   A Convergence-Motivated Learning-to-Optimize Framework for Decentralized Optimization | IEEE Transactions on Signal Processing | vol 74 no  pp 340-354 | 2025-12-15 | article | https://doi.org/10.1109/tsp.2025.3644008
+      Yutong He; Qiulin Shang; Xinmeng Huang; Jialin Liu; Kun Yuan
+== Learning-Augmented Decentralized Online Convex Optimization in Networks  (hits 3)
+   Learning-Augmented Decentralized Online Convex Optimization in Networks | Proceedings of the ACM on Measurement and Analysis of Computing Systems | vol 8 no 3 pp 1-42 | 2024-12-10 | article | https://doi.org/10.1145/3700420
+      Pengfei Li; Jianyi Yang; Adam Wierman; Shaolei Ren
+   Learning-Augmented Decentralized Online Convex Optimization in Networks | ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems (SIGMETRICS) | vol  no  pp 163-165 | 2025-06-09 | conference-paper | https://doi.org/10.1145/3726854.3727293
+      Pengfei Li; Jianyi Yang; Adam Wierman; Shaolei Ren
+   Learning-Augmented Decentralized Online Convex Optimization in Networks | ACM SIGMETRICS Performance Evaluation Review | vol 53 no 1 pp 163-165 | 2025-06-16 | article | https://doi.org/10.1145/3744970.3727293
+      Pengfei Li; Jianyi Yang; Adam Wierman; Shaolei Ren
+== Autoscaling via Online Optimization With Switching Cost Constraints  (hits 1)
+   Autoscaling via Online Optimization With Switching Cost Constraints | IEEE Transactions on Networking | vol 33 no 3 pp 954-965 | 2025-01-03 | article | https://doi.org/10.1109/ton.2024.3523506
+      Zai Shi; Jian Rong Tan
+== survey on distributed online optimization and online games  (hits 1)
+   A survey on distributed online optimization and online games | Annual Reviews in Control | vol 56 no  pp 100904-100904 | 2023-01-01 | review | https://doi.org/10.1016/j.arcontrol.2023.100904
+      Xiuxian Li; Lihua Xie; Na Li
+== Distributed Online Optimization in Dynamic Environments Using Mirror Descent  (hits 1)
+   Distributed Online Optimization in Dynamic Environments Using Mirror Descent | IEEE Transactions on Automatic Control | vol 63 no 3 pp 714-725 | 2017-08-23 | article | https://doi.org/10.1109/tac.2017.2743462
+      Shahin Shahrampour; Ali Jadbabaie
+== Optimized Gradient Tracking for Decentralized Online Learning  (hits 1)
+   Optimized Gradient Tracking for Decentralized Online Learning | IEEE Transactions on Signal Processing | vol 72 no  pp 1443-1459 | 2024-01-01 | article | https://doi.org/10.1109/tsp.2024.3366437
+      Shivangi Dubey Sharma; Ketan Rajawat
+== Exact Diffusion for Distributed Optimization and Learning Part I Algorithm Development  (hits 1)
+   Exact Diffusion for Distributed Optimization and Learning—Part I: Algorithm Development | IEEE Transactions on Signal Processing | vol 67 no 3 pp 708-723 | 2018-10-15 | article | https://doi.org/10.1109/tsp.2018.2875898
+      Kun Yuan; Bicheng Ying; Xiaochuan Zhao; Ali H. Sayed
+== Decentralized Proximal-Gradient Method With Network Independent Step-Sizes and Separated Convergence Rates  (hits 1)
+   A Decentralized Proximal-Gradient Method With Network Independent Step-Sizes and Separated Convergence Rates | IEEE Transactions on Signal Processing | vol 67 no 17 pp 4494-4506 | 2019-07-09 | article | https://doi.org/10.1109/tsp.2019.2926022
+      Zhi Li; Wei Shi; Ming Yan
+== EXTRA: An Exact First-Order Algorithm for Decentralized Consensus Optimization  (hits 1)
+   EXTRA: An Exact First-Order Algorithm for Decentralized Consensus Optimization | SIAM Journal on Optimization | vol 25 no 2 pp 944-966 | 2015-01-01 | article | https://doi.org/10.1137/14096668x
+      Wei Shi; Qing Hua Ling; Gang Wu; Wotao Yin
+== Achieving Geometric Convergence for Distributed Optimization Over Time-Varying Graphs  (hits 1)
+   Achieving Geometric Convergence for Distributed Optimization Over Time-Varying Graphs | SIAM Journal on Optimization | vol 27 no 4 pp 2597-2633 | 2017-01-01 | article | https://doi.org/10.1137/16m1084316
+      Angelia Nedić; Alex Olshevsky; Wei Shi
+== Learning to Optimize: A Primer and A Benchmark  (hits 1)
+   Learning to Optimize: A Primer and A Benchmark | arXiv | vol  no  pp - | 2021-03-23 | preprint | https://doi.org/10.48550/arxiv.2103.12828
+      Tianlong Chen; Xiaohan Chen; Wuyang Chen; Howard Heaton; Jialin Liu; Zhangyang Wang; Wotao Yin
+== Expert-Calibrated Learning for Online Optimization with Switching Costs  (hits 3)
+   Expert-Calibrated Learning for Online Optimization with Switching Costs | Proceedings of the ACM on Measurement and Analysis of Computing Systems | vol 6 no 2 pp 1-35 | 2022-05-26 | article | https://doi.org/10.1145/3530894
+      Pengfei Li; Jianyi Yang; Shaolei Ren
+   Expert-Calibrated Learning for Online Optimization with Switching Costs | ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems (SIGMETRICS) | vol  no  pp 85-86 | 2022-06-06 | conference-paper | https://doi.org/10.1145/3489048.3530961
+      Pengfei Li; Jianyi Yang; Shaolei Ren
+   Expert-Calibrated Learning for Online Optimization with Switching Costs | ACM SIGMETRICS Performance Evaluation Review | vol 50 no 1 pp 85-86 | 2022-06-20 | article | https://doi.org/10.1145/3547353.3530961
+      Pengfei Li; Jianyi Yang; Shaolei Ren
+== Time-Varying Convex Optimization: Time-Structured Algorithms and Applications  (hits 1)
+   Time-Varying Convex Optimization: Time-Structured Algorithms and Applications | Proceedings of the IEEE | vol 108 no 11 pp 2032-2048 | 2020-07-03 | article | https://doi.org/10.1109/jproc.2020.3003156
+      Andrea Simonetto; Emiliano Dall’Anese; Santiago Paternain; Geert J. T. Leus; Georgios B. Giannakis
+== Online optimization in dynamic environments: Improved regret rates for strongly convex problems  (hits 1)
+   Online optimization in dynamic environments: Improved regret rates for strongly convex problems | IEEE Conference on Decision and Control (CDC) | vol 2016 no  pp 7195-7201 | 2016-12-01 | conference-paper | https://doi.org/10.1109/cdc.2016.7799379
+      Aryan Mokhtari; Shahin Shahrampour; Ali Jadbabaie; Alejandro Ribeiro
+== Completely Derandomized Self-Adaptation in Evolution Strategies  (hits 1)
+   Completely Derandomized Self-Adaptation in Evolution Strategies | Evolutionary Computation | vol 9 no 2 pp 159-195 | 2001-06-01 | article | https://doi.org/10.1162/106365601750190398
+      Nikolaus Hansen; Andreas Ostermeier
+== DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency  (hits 1)
+   DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency | IEEE International Symposium on High-Performance Computer Architecture (HPCA) | vol  no  pp 1348-1362 | 2025-03-01 | conference-paper | https://doi.org/10.1109/hpca61900.2025.00102
+      Jovan Stojkovic; Chaojie Zhang; Íñigo Goiri; Josep Torrellas; Esha Choukse
+== On the Influence of Bias-Correction on Distributed Stochastic Optimization  (hits 1)
+   On the Influence of Bias-Correction on Distributed Stochastic Optimization | IEEE Transactions on Signal Processing | vol 68 no  pp 4352-4367 | 2020-01-01 | article | https://doi.org/10.1109/tsp.2020.3008605
+      Kun Yuan; Sulaiman A. Alghunaim; Bicheng Ying; Ali H. Sayed
+== Learning Fast Approximations of Sparse Coding  (hits 1)
+   Learning Fast Approximations of Sparse Coding | International Conference on Machine Learning | vol  no  pp 399-406 | 2010-06-21 | conference-paper | 
+      Karol Gregor; Yann LeCun
+== Online Learning With Inexact Proximal Online Gradient Descent Algorithms  (hits 1)
+   Online Learning With Inexact Proximal Online Gradient Descent Algorithms | IEEE Transactions on Signal Processing | vol 67 no 5 pp 1338-1352 | 2019-01-01 | article | https://doi.org/10.1109/tsp.2018.2890368
+      Rishabh Dixit; Amrit Singh Bedi; Ruchi Tripathi; Ketan Rajawat
+== Learning to learn by gradient descent by gradient descent  (hits 9)
+   Learning to learn by gradient descent by gradient descent | neural information processing systems | vol 29 no  pp - | 2016-12-05 | conference-paper | https://doi.org/10.48550/arxiv.1606.04474
+      Marcin Andrychowicz; Misha Denil; Gomez, Sergio; Matthew W. Hoffman; David Pfau; Tom Schaul; Brendan Shillingford; Nando de Freitas
+   Learning to Learn without Gradient Descent by Gradient Descent | International Conference on Machine Learning | vol  no  pp - | 2017-07-17 | conference-paper | https://doi.org/10.48550/arxiv.1611.03824
+      Yutian Chen; Matthew W. Hoffman; Sergio Gómez Colmenarejo; Misha Denil; Timothy Lillicrap; Matthew Botvinick; Nando de Freitas
+   Learning to Learn Using Gradient Descent | Lecture notes in computer science | vol  no  pp 87-94 | 2001-08-17 | conference-paper | https://doi.org/10.1007/3-540-44668-0_13
+      Sepp Hochreiter; A. Steven Younger; Peter R. Conwell
+   WNGrad: Learn the Learning Rate in Gradient Descent | arXiv | vol  no  pp - | 2018-03-07 | preprint | https://doi.org/10.48550/arxiv.1803.02865
+      Xiaoxia Wu; Rachel Ward; Léon Bottou
+== Adaptive Stepsizes With Certified Convergence in Distributed Gradient Tracking With Quadratic Costs  (hits 1)
+   Adaptive Stepsizes With Certified Convergence in Distributed Gradient Tracking With Quadratic Costs | arXiv | vol  no  pp - | 2026-08-04 | preprint | https://doi.org/10.48550/arxiv.2608.03548
+      Yifan Wang; Luca Ballotta; Ruggero Carli; Andrea Iannelli; Xianghui Cao; Luca Schenato
+== Distributed Online Optimization with Switching Costs  (hits 1)
+   Distributed Online Optimization with Switching Costs | Journal of Systems Science and Complexity | vol 39 no 2 pp 677-696 | 2026-04-01 | article | https://doi.org/10.1007/s11424-026-5394-2
+      Yang Yu; Xiuxian Li; Li Li; Lihua Xie
+== Learning to accelerate distributed ADMM using graph neural networks  (hits 0)
+== Cooperative Learning of Shared Latent Dynamics for Distributed Online Optimization  (hits 1)
+   Cooperative Learning of Shared Latent Dynamics for Distributed Online Optimization | arXiv | vol  no  pp - | 2026-11-11 | preprint | https://doi.org/10.48550/arxiv.2611.15953
+      Shivanshu Tripathi; Maziar Raissi

@@ -1,0 +1,82 @@
+% Layout for the manuscript (single column, sizes follow the journal template of 2026-02-27).
+% Formatting lives here so that main.tex stays semantic and can also be read by pandoc for the .docx version.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{seupaper}[2026/12/08 manuscript layout]
+\RequirePackage[a4paper,top=2.5cm,bottom=2.4cm,left=2.5cm,right=2.5cm]{geometry}
+\RequirePackage{amsmath}
+\RequirePackage[bold-style=ISO]{unicode-math}
+\RequirePackage{xeCJK}
+\setmainfont{Times New Roman}
+\setmathfont{XITSMath-Regular.otf}
+\setmathfont{XITSMath-Regular.otf}[range={\mathcal,\mathbfcal},StylisticSet=1]
+\setCJKmainfont[AutoFakeBold=2.2,ItalicFont=KaiTi]{SimSun}
+\newCJKfontfamily\heiti{SimHei}
+\newCJKfontfamily\fangsong{FangSong}
+\newCJKfontfamily\kaishu{KaiTi}
+% bold italic for vectors and matrices (ISO style: bold italic letters, bold upright digits)
+\providecommand{\bm}[1]{\symbf{#1}}
+\RequirePackage{graphicx,array,booktabs}
+\RequirePackage{titlesec}
+\RequirePackage{enumitem}
+\RequirePackage{environ}
+\RequirePackage{float}
+\RequirePackage{indentfirst}
+
+\renewcommand{\normalsize}{\fontsize{10.5pt}{17pt}\selectfont}
+\newcommand{\xiaowu}{\fontsize{9pt}{14pt}\selectfont}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\setlength{\abovedisplayskip}{5pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{5pt plus 2pt minus 2pt}
+\linespread{1.0}
+\pagestyle{plain}
+
+\titleformat{\section}{\fontsize{12pt}{18pt}\selectfont\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalsize\kaishu}{\thesubsubsection}{1em}{}
+\titlespacing*{\section}{0pt}{10pt}{6pt}
+\titlespacing*{\subsection}{0pt}{6pt}{4pt}
+\titlespacing*{\subsubsection}{0pt}{4pt}{2pt}
+
+% ---- front matter
+% the title is set in a box as wide as the text area of the Word version (18 characters of this size per line),
+% so that both versions break it at the same place
+\newenvironment{cntitle}{\begin{center}\heiti\fontsize{22pt}{32pt}\selectfont\begin{minipage}{400pt}\centering}{\end{minipage}\end{center}}
+\newenvironment{cnauthors}{\begin{center}\fangsong\fontsize{12pt}{18pt}\selectfont}{\end{center}\vspace{-8pt}}
+\newenvironment{cnaffil}{\begin{center}\normalsize}{\end{center}}
+\newenvironment{cnabstract}{\par\noindent\ignorespaces}{\par}
+\newenvironment{cnkeywords}{\par\noindent\ignorespaces}{\par}
+\newenvironment{clcline}{\par\noindent\ignorespaces}{\par\vspace{6pt}}
+\newenvironment{entitle}{\begin{center}\bfseries\fontsize{18pt}{26pt}\selectfont}{\end{center}}
+\newenvironment{enauthors}{\begin{center}\fontsize{12pt}{18pt}\selectfont}{\end{center}\vspace{-8pt}}
+\newenvironment{enaffil}{\begin{center}\normalsize}{\end{center}}
+\newenvironment{enabstract}{\par\noindent\ignorespaces}{\par}
+\newenvironment{enkeywords}{\par\noindent\ignorespaces}{\par\vspace{8pt}}
+\NewEnviron{firstpagenote}{\begingroup\renewcommand{\thefootnote}{}\footnotetext{\xiaowu\BODY}\endgroup}
+
+% ---- floats with manually numbered, bilingual captions
+\newenvironment{figbox}{\begin{figure}[!htbp]\centering}{\end{figure}}
+\newenvironment{tabbox}{\begin{table}[!htbp]\centering\xiaowu\setlength{\tabcolsep}{5pt}}{\end{table}}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.85}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{3}
+\setcounter{totalnumber}{5}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\newenvironment{figcap}{\par\centering\xiaowu\ignorespaces}{\par}
+\newenvironment{tabcap}{\par\centering\xiaowu\ignorespaces}{\par\vspace{2pt}}
+\newenvironment{tabnote}{\par\vspace{4pt}\raggedright\xiaowu\ignorespaces}{\par}
+
+% ---- statements and lists
+\newenvironment{statement}{\par\vspace{2pt}}{\par\vspace{2pt}}
+\newenvironment{algobox}{\par\vspace{4pt}\noindent\rule{\linewidth}{0.6pt}\par\xiaowu}{\par\noindent\rule{\linewidth}{0.6pt}\par\vspace{4pt}}
+\setlist[enumerate]{leftmargin=2.2em,itemsep=0pt,topsep=2pt,parsep=0pt,label=\arabic*)}
+\newenvironment{reflist}{\xiaowu\setlist[enumerate]{leftmargin=2.4em,itemsep=0pt,topsep=2pt,parsep=0pt,label={[\arabic*]}}}{}
+\newcommand{\refheading}{\par\vspace{10pt}\noindent{\fontsize{12pt}{18pt}\selectfont\bfseries 参考文献（References）}\par\vspace{4pt}}
+% \ucite is defined in main.tex (for pandoc); here the superscript mark is closed with a zero kern so that
+% xeCJK does not put its Chinese-Western glue between the mark and a Chinese character that follows it
+\AtBeginDocument{\let\seu@ucite\ucite\renewcommand{\ucite}[1]{\seu@ucite{#1}\kern0pt}}
+\endinput

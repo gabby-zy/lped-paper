@@ -1,0 +1,18 @@
+Table 2: mean normalized regret of each method divided by that of PED-C* (the constant step re-tuned on the scenario, i.e. the best constant
+         for this measure); normalization per instance = regret of theta = 1. PED-C, PED-H and the rules use the settings found on the training
+         family; GTAdam* is re-tuned on each scenario. wins = instances on which L-PED has lower regret than PED-C*.
+  scenario                          inst |  theta*   PED-C |  GTAdam GTAdam* |   PED-H   L-PED  L-free | wins
+  in-distribution                     60 |   0.217   1.001 |   2.254   2.182 |   0.906   0.716   0.673 | 60/60
+  horizon x50 (T=60000)               12 |   0.220   1.002 |   2.347   2.193 |   0.908   0.707   0.652 | 12/12
+  n=50 random graph                   30 |   0.213   1.000 |   2.096   2.049 |   0.949   0.749   0.699 | 30/30
+  n=20 ring                           60 |   0.206   1.000 |   2.734   2.713 |   0.887   0.745   0.731 | 60/60
+  n=36 grid                           30 |   0.235   1.011 |   2.961   2.472 |   0.965   0.755   0.703 | 30/30
+  d=40                                30 |   0.241   1.015 |   2.500   2.374 |   0.927   0.722   0.663 | 30/30
+  drift: sinusoids + jumps            60 |   0.361   1.358 |   3.048   2.302 |   1.310   1.003   1.104 | 27/60
+  drift: ramps                        60 |   0.338   1.326 |  19.215   3.501 |   0.830   0.540   0.448 | 60/60
+  noise x3                            60 |   0.077   1.954 |   1.919   1.917 |   1.142   1.122   1.056 | 13/60
+  noise /3                            60 |   0.447   1.386 |   3.341   3.229 |   1.043   0.858   0.804 | 54/60
+  bursts 3x more frequent             60 |   0.287   1.071 |   3.008   2.508 |   1.033   0.824   0.778 | 60/60
+  no bursts                           60 |   0.086   1.713 |   2.757   1.795 |   1.080   1.029   1.014 | 20/60
+  node heterogeneity x2.7             60 |   0.191   1.006 |   2.648   2.620 |   0.813   0.695   0.646 | 60/60
+  partition noise, realized costs     60 |   0.245   1.019 |   2.251   2.049 |   0.989   0.755   0.709 | 60/60

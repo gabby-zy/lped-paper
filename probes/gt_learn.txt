@@ -1,0 +1,8 @@
+﻿tuned constant c = 0.450 (draft: 0.477); box [0.225, 0.900]; mean training regret 91.263
+linear rule: 250 accepted steps of 1200; coefficients [bias, log s_local, log s_global, cons(0.5), cons(0.9), cons mean, log energy] = [-2.643, 0.936, -1.231, 3.002, 6.287, 4.592, 1.343]
+consistency rule: eta = 0.270 * (1 + 1 * cons); AdaGrad scale = 2.939
+test: mean regret of tuned constant = 88.000
+test: consistency rule (2 constants)   reduction vs constant =   0.95% (2 SE = 0.17), better on 60/64 streams
+test: linear rule (7 parameters)       reduction vs constant =   3.73% (2 SE = 0.48), better on 63/64 streams
+test: AdaGrad                          reduction vs constant = -10.48% (2 SE = 1.52), better on 1/64 streams
+

@@ -1,0 +1,16 @@
+cell 3: 8 test instances, T 3000. Best common constant: all slots 0.057, slots from 500 on 0.042
+  normalized regret per slot (reference: theta = 1 over all slots) in time windows; training-set constant 0.074
+  slots           const all   const late        L-PED L-PED/const all
+     0..49          0.59235      0.73467      0.32168        0.543
+    50..199         0.02678      0.04058      0.02623        0.980
+   200..499         0.02072      0.01932      0.01985        0.958
+   500..1499        0.02103      0.01986      0.02017        0.959
+  1500..2999        0.02066      0.01929      0.01974        0.955
+  L-PED / PED-C*: all slots 0.825; slots from 500 on (constant re-tuned for these slots) 1.020
+  hindsight step tables, slots from 500 on, relative to the best common constant for these slots:
+    one constant per instance                0.997
+    per instance and coordinate              0.986
+    per instance, node and coordinate        0.979
+    per instance and 250 slots               0.989
+    per instance and 50 slots                0.970
+    per instance, 250 slots and coordinate   0.909

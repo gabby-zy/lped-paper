@@ -1,0 +1,62 @@
+\documentclass[a4paper]{article}
+\usepackage{seupaper}
+% Math macros are defined here (not in seupaper.sty) so that pandoc can expand them for the .docx version.
+\newcommand{\T}{\mathrm{T}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\col}{\operatorname{col}}
+\newcommand{\ucite}[1]{\textsuperscript{[#1]}}
+\begin{document}
+
+\begin{cntitle}
+分布式在线优化的学习型预条件算法及其动态遗憾保证
+\end{cntitle}
+
+\begin{cnauthors}
+×××\textsuperscript{1}，×××\textsuperscript{1}
+\end{cnauthors}
+
+\begin{cnaffil}
+（1. 东南大学××学院，南京 211189）
+\end{cnaffil}
+
+\begin{cnabstract}
+\textbf{摘要：}测试。
+\end{cnabstract}
+
+节点 $i$ 的更新为
+\begin{equation}\label{eq:z}
+\bm{z}_{i,t}=\bm{x}_{i,t}-\bm{p}_{i,t}\odot(\bm{g}_{i,t}+\bm{y}_{i,t}),\quad \bm{p}_{i,t}=\bm{\theta}_{i,t}\oslash\bm{h}_i
+\end{equation}
+\begin{equation}\label{eq:v}
+V_t(\bm{u},\bm{v})=\lVert\bm{u}\rVert^2_{\bm{P}_t^{-1}}+(1+\eta)\lVert\bm{v}\rVert^2_{\bm{L}^{\dagger}},\qquad
+\bar\rho^{\,2}=\max\{1-(1-\zeta)\mu\theta_{\min},\,1-\theta_{\min}\sigma_L\}
+\end{equation}
+由式\eqref{eq:z}可知 $\bm{L}\preceq\tilde{\bm{L}}_t\preceq\bm{P}_t^{-1}$，$\bm{x}^{\T}\bm{M}\bm{x}$，$\diag(\bm{h}_i)$，$\bm{\vartheta}_{i,t}$。
+
+\section{问题描述}
+\subsection{分布式在线优化问题}
+正文测试\ucite{1-2}。\textbf{假设1}\quad 存在。
+
+\begin{tabbox}
+\begin{tabcap}表1\quad 测试集上的动态遗憾\end{tabcap}
+\begin{tabcap}Table 1\quad Dynamic regret on the test set\end{tabcap}
+\begin{tabular}{lcc}
+\toprule
+算法 & 遗憾 & 比值\\
+\midrule
+A & 1.0 & 2.0\\
+\bottomrule
+\end{tabular}
+\end{tabbox}
+
+\begin{firstpagenote}
+\textbf{作者简介：}×××（19××—），男，硕士生；×××（联系人），男，博士，教授，×××@seu.edu.cn。
+\end{firstpagenote}
+
+\refheading
+\begin{reflist}
+\begin{enumerate}
+\item LI X X, XIE L H, LI N. A survey on distributed online optimization and online games[J]. Annual Reviews in Control, 2023, 56: 100904.
+\end{enumerate}
+\end{reflist}
+\end{document}

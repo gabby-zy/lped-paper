@@ -1,0 +1,2 @@
+# Store every file byte for byte: result files are compared verbatim after a re-run.
+* -text

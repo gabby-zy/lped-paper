@@ -1,0 +1,86 @@
+mean normalized regret divided by that of PED-C* (constant re-tuned on the scenario); scenario sets as in 'gen'
+[box 0.05, in-distribution] generation 0: validation ratio 0.2017 (constant step)
+[box 0.05, in-distribution] generation 20: train best 0.1762, validation mean-point 0.1710 best-point 0.1687, sigma 0.250
+[box 0.05, in-distribution] generation 40: train best 0.1714, validation mean-point 0.1645 best-point 0.1627, sigma 0.257
+[box 0.05, in-distribution] generation 60: train best 0.1704, validation mean-point 0.1628 best-point 0.1623, sigma 0.287
+[box 0.05, in-distribution] generation 80: train best 0.1680, validation mean-point 0.1618 best-point 0.1598, sigma 0.294
+[box 0.05, in-distribution] generation 100: train best 0.1680, validation mean-point 0.1611 best-point 0.1592, sigma 0.265
+[box 0.05, in-distribution] generation 120: train best 0.1677, validation mean-point 0.1612 best-point 0.1597, sigma 0.235
+[box 0.05, in-distribution] generation 140: train best 0.1669, validation mean-point 0.1600 best-point 0.1591, sigma 0.230
+[box 0.05, in-distribution] generation 160: train best 0.1669, validation mean-point 0.1603 best-point 0.1591, sigma 0.209
+[box 0.05, in-distribution] generation 180: train best 0.1667, validation mean-point 0.1587 best-point 0.1587, sigma 0.217
+[box 0.05, in-distribution] generation 200: train best 0.1660, validation mean-point 0.1588 best-point 0.1577, sigma 0.188
+[box 0.05, in-distribution] generation 220: train best 0.1659, validation mean-point 0.1583 best-point 0.1579, sigma 0.168
+[box 0.05, in-distribution] generation 240: train best 0.1651, validation mean-point 0.1573 best-point 0.1572, sigma 0.155
+[box 0.05, in-distribution] generation 260: train best 0.1648, validation mean-point 0.1570 best-point 0.1568, sigma 0.119
+[box 0.05, in-distribution] generation 280: train best 0.1640, validation mean-point 0.1561 best-point 0.1564, sigma 0.109
+[box 0.05, in-distribution] generation 300: train best 0.1639, validation mean-point 0.1563 best-point 0.1560, sigma 0.100
+[box 0.05, in-distribution] generation 320: train best 0.1637, validation mean-point 0.1559 best-point 0.1559, sigma 0.111
+[box 0.05, in-distribution] generation 340: train best 0.1634, validation mean-point 0.1553 best-point 0.1554, sigma 0.109
+[box 0.05, in-distribution] generation 360: train best 0.1634, validation mean-point 0.1559 best-point 0.1554, sigma 0.100
+[box 0.05, in-distribution] generation 380: train best 0.1630, validation mean-point 0.1554 best-point 0.1551, sigma 0.089
+[box 0.05, in-distribution] generation 400: train best 0.1630, validation mean-point 0.1556 best-point 0.1551, sigma 0.077
+[box 0.05, in-distribution] selected validation ratio 0.1551
+
+scenario in-distribution: best constant theta* 0.217; certified eta 0.0101 (box 0.1), 0.0050 (box 0.05)
+  PED-C (constant of the main training set)          1.001   wins 40/60   mean theta 0.208
+  L-PED, box 0.1, trained on the main family         0.716   wins 60/60   mean theta 0.140
+  L-PED, box 0.05, trained on the main family        0.747   wins 60/60   mean theta 0.134
+[box 0.05, noise x3] generation 0: validation ratio 0.0474 (constant step)
+[box 0.05, noise x3] generation 20: train best 0.0534, validation mean-point 0.0477 best-point 0.0446, sigma 0.262
+[box 0.05, noise x3] generation 40: train best 0.0500, validation mean-point 0.0435 best-point 0.0430, sigma 0.292
+[box 0.05, noise x3] generation 60: train best 0.0484, validation mean-point 0.0417 best-point 0.0420, sigma 0.299
+[box 0.05, noise x3] generation 80: train best 0.0477, validation mean-point 0.0417 best-point 0.0416, sigma 0.276
+[box 0.05, noise x3] generation 100: train best 0.0469, validation mean-point 0.0408 best-point 0.0411, sigma 0.271
+[box 0.05, noise x3] generation 120: train best 0.0460, validation mean-point 0.0396 best-point 0.0399, sigma 0.264
+[box 0.05, noise x3] generation 140: train best 0.0458, validation mean-point 0.0402 best-point 0.0398, sigma 0.289
+[box 0.05, noise x3] generation 160: train best 0.0458, validation mean-point 0.0401 best-point 0.0398, sigma 0.262
+[box 0.05, noise x3] generation 180: train best 0.0458, validation mean-point 0.0398 best-point 0.0398, sigma 0.258
+[box 0.05, noise x3] generation 200: train best 0.0458, validation mean-point 0.0399 best-point 0.0398, sigma 0.237
+[box 0.05, noise x3] generation 220: train best 0.0458, validation mean-point 0.0399 best-point 0.0398, sigma 0.221
+[box 0.05, noise x3] generation 240: train best 0.0458, validation mean-point 0.0400 best-point 0.0400, sigma 0.228
+[box 0.05, noise x3] generation 260: train best 0.0458, validation mean-point 0.0397 best-point 0.0398, sigma 0.217
+[box 0.05, noise x3] generation 280: train best 0.0457, validation mean-point 0.0394 best-point 0.0396, sigma 0.197
+[box 0.05, noise x3] generation 300: train best 0.0455, validation mean-point 0.0397 best-point 0.0399, sigma 0.199
+[box 0.05, noise x3] generation 320: train best 0.0454, validation mean-point 0.0396 best-point 0.0394, sigma 0.204
+[box 0.05, noise x3] generation 340: train best 0.0454, validation mean-point 0.0398 best-point 0.0394, sigma 0.239
+[box 0.05, noise x3] generation 360: train best 0.0454, validation mean-point 0.0395 best-point 0.0394, sigma 0.209
+[box 0.05, noise x3] generation 380: train best 0.0454, validation mean-point 0.0396 best-point 0.0395, sigma 0.215
+[box 0.05, noise x3] generation 400: train best 0.0454, validation mean-point 0.0395 best-point 0.0395, sigma 0.219
+[box 0.05, noise x3] selected validation ratio 0.0394
+
+scenario noise x3: best constant theta* 0.077; certified eta 0.0100 (box 0.1), 0.0049 (box 0.05)
+  PED-C (constant of the main training set)          1.954   wins 0/60   mean theta 0.208
+  L-PED, box 0.1, trained on the main family         1.122   wins 13/60   mean theta 0.117
+  L-PED, box 0.05, trained on the main family        1.000   wins 19/60   mean theta 0.101
+  (rule of this family: training started from the constant 0.091 tuned on its training set)
+  L-PED, box 0.05, trained on this family            0.851   wins 60/60   mean theta 0.064
+[box 0.05, no bursts] generation 0: validation ratio 0.0789 (constant step)
+[box 0.05, no bursts] generation 20: train best 0.0590, validation mean-point 0.0799 best-point 0.0686, sigma 0.269
+[box 0.05, no bursts] generation 40: train best 0.0581, validation mean-point 0.0729 best-point 0.0742, sigma 0.314
+[box 0.05, no bursts] generation 60: train best 0.0565, validation mean-point 0.0738 best-point 0.0725, sigma 0.366
+[box 0.05, no bursts] generation 80: train best 0.0561, validation mean-point 0.0710 best-point 0.0713, sigma 0.334
+[box 0.05, no bursts] generation 100: train best 0.0556, validation mean-point 0.0714 best-point 0.0683, sigma 0.353
+[box 0.05, no bursts] generation 120: train best 0.0551, validation mean-point 0.0690 best-point 0.0681, sigma 0.305
+[box 0.05, no bursts] generation 140: train best 0.0538, validation mean-point 0.0680 best-point 0.0660, sigma 0.313
+[box 0.05, no bursts] generation 160: train best 0.0535, validation mean-point 0.0656 best-point 0.0650, sigma 0.293
+[box 0.05, no bursts] generation 180: train best 0.0535, validation mean-point 0.0652 best-point 0.0650, sigma 0.313
+[box 0.05, no bursts] generation 200: train best 0.0532, validation mean-point 0.0656 best-point 0.0653, sigma 0.270
+[box 0.05, no bursts] generation 220: train best 0.0531, validation mean-point 0.0648 best-point 0.0649, sigma 0.232
+[box 0.05, no bursts] generation 240: train best 0.0529, validation mean-point 0.0648 best-point 0.0642, sigma 0.237
+[box 0.05, no bursts] generation 260: train best 0.0526, validation mean-point 0.0638 best-point 0.0636, sigma 0.196
+[box 0.05, no bursts] generation 280: train best 0.0525, validation mean-point 0.0631 best-point 0.0631, sigma 0.168
+[box 0.05, no bursts] generation 300: train best 0.0522, validation mean-point 0.0634 best-point 0.0631, sigma 0.180
+[box 0.05, no bursts] generation 320: train best 0.0521, validation mean-point 0.0635 best-point 0.0627, sigma 0.187
+[box 0.05, no bursts] generation 340: train best 0.0520, validation mean-point 0.0629 best-point 0.0626, sigma 0.174
+[box 0.05, no bursts] generation 360: train best 0.0520, validation mean-point 0.0626 best-point 0.0628, sigma 0.143
+[box 0.05, no bursts] generation 380: train best 0.0520, validation mean-point 0.0630 best-point 0.0628, sigma 0.134
+[box 0.05, no bursts] generation 400: train best 0.0520, validation mean-point 0.0628 best-point 0.0628, sigma 0.123
+[box 0.05, no bursts] selected validation ratio 0.0626
+
+scenario no bursts: best constant theta* 0.086; certified eta 0.0104 (box 0.1), 0.0051 (box 0.05)
+  PED-C (constant of the main training set)          1.713   wins 3/60   mean theta 0.208
+  L-PED, box 0.1, trained on the main family         1.029   wins 20/60   mean theta 0.117
+  L-PED, box 0.05, trained on the main family        0.943   wins 27/60   mean theta 0.101
+  (rule of this family: training started from the constant 0.096 tuned on its training set)
+  L-PED, box 0.05, trained on this family            0.840   wins 56/60   mean theta 0.066

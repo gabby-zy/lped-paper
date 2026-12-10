@@ -1,0 +1,14 @@
+﻿{
+    "ItemId":  49,
+    "ColumnId":  11,
+    "Title":  "致投稿作者的重要提示！！！",
+    "SecondTitle":  null,
+    "DataType":  "Text",
+    "Body":  "\u003cspan style=\"font-size: 12pt\"\u003e\u003cstrong\u003e！！！！投稿作者重要通知！！！\u003c/strong\u003e \u003c/span\u003e\u003cspan style=\"color: rgba(0, 0, 255, 1)\"\u003e\u003cbr\u003e\n\u003cbr\u003e\n请\u003cb\u003e务必\u003c/b\u003e将“\u003cb\u003e课题组负责人姓名\u003c/b\u003e”和“\u003cb\u003e导师姓名\u003c/b\u003e”添加在个人信息中！以便稿件顺利送审！\u003c/span\u003e",
+    "FileName":  null,
+    "Url":  null,
+    "DateCreate":  "2012-05-02",
+    "Likes":  0,
+    "Hits":  283176,
+    "CanReview":  false
+}

@@ -1,0 +1,22 @@
+﻿\begin{cntitle}                                   89 +    6 =    95
+\begin{cnabstract}                               352 +   31 =   383
+\begin{enabstract}                               922 +  263 =  1185
+\section{问题描述与学习优化框架回顾}                           13 +    0 =    13
+\subsection{分布式在线优化问题}                           236 +    2 =   238
+\subsection{学习框架融入算法的方式}                         322 +    6 =   328
+\section{学习型预条件精确扩散算法}                            12 +    0 =    12
+\subsection{更新规则}                                421 +   16 =   437
+\subsection{保障层}                                 151 +    1 =   152
+\subsection{步长规则及其训练}                            474 +   11 =   485
+\section{跟踪性能分析}                                 727 +   20 =   747
+\section{数值实验}                                     4 +    0 =     4
+\subsection{实验设置}                                602 +   46 =   648
+\subsection{合成问题上的结果}                            573 +  145 =   718
+\subsection{增益的来源}                               476 +   48 =   524
+\subsection{泛化能力}                                609 +  118 =   727
+\subsection{非二次代价}                               268 +   23 =   291
+\subsection{真实负载轨迹上的结果}                          541 +   84 =   625
+\section{结论}                                     333 +    7 =   340
+\refheading                                        0 +    0 =     0
+\begin{reflist}                                    0 +  642 =   642
+before the first mark: 0;  total 8594

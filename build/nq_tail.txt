@@ -1,0 +1,18 @@
+[non-quadratic, fine-tuned] generation 120: train best 0.1703, validation mean-point 0.1905 best-point 0.1901, sigma 0.073
+[non-quadratic, fine-tuned] generation 140: train best 0.1703, validation mean-point 0.1902 best-point 0.1900, sigma 0.077
+[non-quadratic, fine-tuned] generation 150: train best 0.1703, validation mean-point 0.1904 best-point 0.1900, sigma 0.078
+[non-quadratic, fine-tuned] selected validation ratio 0.1900
+  test set: 100 instances, T 3000; mu 0.0599, certified eta 0.00301, certified rhoBar^2 0.99709
+
+dynamic regret per instance relative to PED-C tuned on these costs (mean of the per-instance ratios)
+  method                                regret       se      wins  track err    theta
+  ED (best step per instance)          15.6339   1.1849     0/100    16.4584    0.000
+  GTAdam (best step per instance)       1.7112   0.0496    10/100     1.7236    0.000
+  PED-C (tuned on these costs)          1.0000   0.0000     0/100     1.0000    0.205
+  PED-C (constant of quadratic set)     1.0055   0.0009    34/100     1.0054    0.208
+  PED-C (best constant per instance)    0.8820   0.0149   100/100     0.8812    0.179
+  PED-H (tuned on these costs)          0.9539   0.0127    53/100     0.9552    0.158
+  L-PED zero-shot (certified)           0.9248   0.0073    87/100     0.9223    0.208
+  L-PED zero-shot, eta of quadratic     0.7713   0.0083   100/100     0.7703    0.142
+  L-PED-free zero-shot                  0.7188   0.0090    98/100     0.7177    0.116
+  L-PED fine-tuned on these costs       0.8118   0.0094   100/100     0.8106    0.153

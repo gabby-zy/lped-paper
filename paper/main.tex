@@ -1,0 +1,338 @@
+\documentclass[a4paper]{article}
+\usepackage{seupaper}
+% Math macros are defined here (not in seupaper.sty) so that pandoc can expand them for the .docx version.
+\newcommand{\T}{\mathrm{T}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\col}{\operatorname{col}}
+\newcommand{\ucite}[1]{\nobreak\textsuperscript{[#1]}}
+\begin{document}
+
+\begin{cntitle}
+分布式在线优化的学习型预条件算法及其动态遗憾保证
+\end{cntitle}
+
+\begin{firstpagenote}
+\textbf{收稿日期：}2026-××-××；\textbf{网络出版日期：}××××-××-××. \textbf{作者简介：}×××（××××—），×，硕士生；×××（通信作者），×，博士，××，×××@seu.edu.cn. \textbf{基金项目：}×××资助项目（项目编号）.
+\end{firstpagenote}
+
+\begin{cnauthors}
+×××\textsuperscript{1}，×××\textsuperscript{1}
+\end{cnauthors}
+
+\begin{cnaffil}
+（1. 东南大学××学院，南京 211189）
+\end{cnaffil}
+
+\begin{cnabstract}
+\textbf{摘要：}为使学习优化框架在分布式在线优化中具有性能保证，提出了学习型预条件精确扩散算法。该算法把收敛启发式学习优化框架中的三组预条件量统一由归一化步长决定；步长由小型神经网络根据本地统计量给出，再经过盒约束和单侧回落速率限制构成的保障层。证明了通过保障层的任意步长序列都使跟踪误差线性收缩，并给出动态遗憾界。在含间歇性突变的合成问题上，动态遗憾比调优的常数步长低约26\%，比事后逐实例选取的最优常数低13\%，所学规则可直接用于50倍时域和5倍规模的网络，非二次代价下仍有增益。对照实验表明，增益来自对漂移强度变化和实例间漂移、噪声水平差异的适应；在两组真实数据上无增益，在真实轨迹驱动的仿真跟踪任务上微调后降低5\%～18\%。保障层的代价约为6\%，随强凸模减小而增大。
+\end{cnabstract}
+
+\begin{cnkeywords}
+\textbf{关键词：}分布式在线优化；学习优化；预条件；精确扩散；动态遗憾；保障机制
+\end{cnkeywords}
+
+\begin{clcline}
+\textbf{中图分类号：}TP301.6
+\end{clcline}
+
+\begin{entitle}
+Learned preconditioning algorithm for distributed online optimization and its dynamic regret guarantee
+\end{entitle}
+
+\begin{enauthors}
+XXX Xxx\textsuperscript{1}, XXX Xxx\textsuperscript{1}
+\end{enauthors}
+
+\begin{enaffil}
+(1. School of ××, Southeast University, Nanjing 211189, China)
+\end{enaffil}
+
+\begin{enabstract}
+\textbf{Abstract:} To give the learning-to-optimize (L2O) framework a performance guarantee in distributed online optimization, a learned preconditioned exact diffusion algorithm was proposed. The three groups of preconditioners of the convergence-motivated L2O framework are all determined by normalized step sizes, which a small neural network produces from local statistics and which then pass a safeguard layer (a box constraint and a one-sided limit on the release rate). Any step-size sequence passing the safeguard layer was proved to make the tracking error contract linearly, and a dynamic regret bound was given. On synthetic problems with intermittent bursts, the dynamic regret is about 26\% lower than with the tuned constant step size and 13\% lower than with the best constant chosen in hindsight per instance; the learned rule works directly on horizons 50 times longer and networks 5 times larger, and still gains on non-quadratic costs. Controlled experiments show that the gain comes from adapting the step size to changes of the drift intensity and to differences of the drift and noise levels between instances; two real data sets show no gain, and on a simulated tracking task driven by real trajectories fine-tuning lowers the regret by 5\%--18\%. The safeguard costs about 6\%, and more as the strong convexity modulus decreases.
+\end{enabstract}
+
+\begin{enkeywords}
+\textbf{Key words:} distributed online optimization; learning to optimize (L2O); preconditioning; exact diffusion; dynamic regret; safeguard
+\end{enkeywords}
+
+分布式在线优化研究网络中多个节点在代价函数随时间变化、只能与邻居通信的条件下逐时隙协同决策，应用于数据中心资源调度、传感器网络和智能电网\ucite{1}。算法性能通常用动态遗憾衡量，即实际决策与各时隙最优解的累计代价之差\ucite{2}。现有方法包括分布式在线梯度下降与镜像下降\ucite{3}、在线梯度跟踪\ucite{4}及其自适应动量变体\ucite{5}、带切换代价的分布式平滑在线凸优化\ucite{6}，以及按误差统计量调节步长的变步长扩散最小均方算法\ucite{7}。这些算法及其调参规则均由人工设计，难以利用一类问题的曲率结构和代价变化的统计特性。
+
+学习优化（learning to optimize, L2O）用数据训练算法本身，使其适应一类问题的共性结构\ucite{8}。在静态分布式优化中，He等\ucite{9}的MiLoDo框架先由收敛所需的条件推导出更新规则的结构，再只学习其中的对角预条件量，其实验中的收敛速度为手工算法的1.5～3倍；另有针对分布式LASSO问题的带收敛保证的学习优化方法\ucite{10}和按迭代展开后逐层学习步长的扩散最小均方算法\ucite{11}。但MiLoDo只保证“若收敛则极限点最优”，对预条件量随迭代的变化没有约束，给不出代价时变时的跟踪性能界。在线优化中，学习或由模型给出决策，再经相对专家算法的投影保证最坏情况性能\ucite{12}，或用预测模型提供未来信息\ucite{13}，都不学习多节点协同的迭代规则；静态二次问题梯度跟踪的可认证自适应步长\ucite{14}和基于代价参数动态辨识的在线跟踪\ucite{15}也是如此。据笔者所知，尚无工作把结构化的学习优化框架用于分布式在线优化并给出动态遗憾保证。
+
+这一迁移的困难在于：在线情形下每个时隙只迭代一次，预条件量逐时隙变化相当于不断改变度量，静态的不动点论证不再适用；学习模型的输出不可预知，性能保证须对其任意输出成立，且只能靠本地信息强制执行。为此，本文提出学习型预条件精确扩散（learned preconditioned exact diffusion, L-PED）算法：1）把MiLoDo结构化更新规则的三组预条件量统一由各节点、各坐标的归一化步长决定，保留对偶变量守恒；2）设计只依赖本地信息的保障层，证明任何通过保障层的步长序列都使跟踪误差线性收缩，并给出动态遗憾界；3）用全网共享的小型神经网络生成步长，以进化策略训练，并通过对照实验确定其增益的来源、适用范围和保障层的代价。
+
+\section{问题描述与学习优化框架回顾}
+\subsection{分布式在线优化问题}
+考虑由 $n$ 个节点组成的无向网络 $\mathcal{G}=(\mathcal{V},\mathcal{E})$，$\mathcal{N}_i$ 为节点 $i$ 的邻居集合，$|\mathcal{N}_i|$ 为其度。在时隙 $t=0,1,\cdots,T-1$，节点 $i$ 先给出决策 $\bm{x}_{i,t}\in\mathbb{R}^d$，随后得到本地代价函数 $f_{i,t}$ 在该点的梯度反馈 $\bm{g}_{i,t}=\nabla f_{i,t}(\bm{x}_{i,t})+\bm{\xi}_{i,t}$（$\bm{\xi}_{i,t}$ 为梯度误差），与邻居交换一次信息后更新决策。全网的目标是跟踪全局代价 $F_t(\bm{x})=\sum_{i=1}^{n}f_{i,t}(\bm{x})$ 的最小点 $\bm{x}_t^{\star}$。以全网平均的动态遗憾作为性能指标：
+\begin{equation}\label{eq:regret}
+R_T=\sum_{t=0}^{T-1}\frac{1}{n}\sum_{j=1}^{n}\bigl[F_t(\bm{x}_{j,t})-F_t(\bm{x}_t^{\star})\bigr]
+\end{equation}
+记 $\lVert\bm{v}\rVert_{\bm{M}}^2=\bm{v}^{\T}\bm{M}\bm{v}$，$\bm{A}\preceq\bm{B}$ 表示 $\bm{B}-\bm{A}$ 半正定，$\odot$ 和 $\oslash$ 分别表示逐元素相乘和相除。
+
+\textbf{假设1}　存在已知的正向量 $\bm{h}_i\in\mathbb{R}^d$ 和常数 $\mu\in(0,1]$，记 $\bm{D}_i=\diag(\bm{h}_i)$，使得对任意 $t,i$ 和 $\bm{u},\bm{v}\in\mathbb{R}^d$，梯度差 $\bm{\delta}=\nabla f_{i,t}(\bm{u})-\nabla f_{i,t}(\bm{v})$ 满足
+\begin{equation}\label{eq:assume}
+\bm{\delta}^{\T}(\bm{u}-\bm{v})\ge\max\bigl\{\lVert\bm{\delta}\rVert^2_{\bm{D}_i^{-1}},\ \mu\lVert\bm{u}-\bm{v}\rVert^2_{\bm{D}_i}\bigr\}
+\end{equation}
+
+\textbf{假设2}　图 $\mathcal{G}$ 连通。
+
+当 $f_{i,t}$ 二阶可微且 $\mu\bm{D}_i\preceq\nabla^2 f_{i,t}\preceq\bm{D}_i$ 时，式\eqref{eq:assume}成立；$\bm{h}_i$ 是各坐标曲率的上界。
+
+\subsection{已有学习框架融入算法的方式}
+MiLoDo\ucite{9}针对静态问题，先把原始-对偶迭代中3步的更新量设为待学习的一般映射，再证明：要使最优解是不动点且迭代收敛到一致的最优解，这些映射只能是预条件矩阵与其输入之积加上趋于零的偏置。为便于计算，再取预条件矩阵为对角阵、略去偏置并令对偶更新的权重对称，无正则项时得到
+\begin{equation}\label{eq:milodo}
+\begin{aligned}
+\bm{z}_i^{k+1}&=\bm{x}_i^{k}-\bm{p}_i^{k}\odot\bigl(\nabla f_i(\bm{x}_i^{k})+\bm{y}_i^{k}\bigr)\\
+\bm{y}_i^{k+1}&=\bm{y}_i^{k}+\sum_{j\in\mathcal{N}_i}\bm{p}_{ij}^{(1),k}\odot(\bm{z}_i^{k+1}-\bm{z}_j^{k+1})\\
+\bm{x}_i^{k+1}&=\bm{z}_i^{k+1}-\sum_{j\in\mathcal{N}_i}\bm{p}_{ij}^{(2),k}\odot(\bm{z}_i^{k+1}-\bm{z}_j^{k+1})
+\end{aligned}
+\end{equation}
+式中，$\bm{y}_i$ 为对偶变量；括号内为各映射的输入；$\bm{p}_i$、$\bm{p}_{ij}^{(1)}=\bm{p}_{ji}^{(1)}$ 和 $\bm{p}_{ij}^{(2)}$ 为对角预条件量，由逐坐标的长短期记忆网络生成。这样融入有3点好处：只需学习预条件量，搜索空间小；对称的 $\bm{p}_{ij}^{(1)}$ 使 $\sum_i\bm{y}_i$ 守恒，不动点必是一致的最优解；网络逐坐标共享，规则与问题维度无关。取 $\bm{p}_i$ 为常数、另两组为固定权重时，式\eqref{eq:milodo}即精确扩散算法\ucite{16}。
+
+LADO\ucite{12}则把学习模型输出的决策投影到相对专家算法定义的鲁棒集合内，对模型的任意输出保证竞争比。本文把这一思想用于式\eqref{eq:milodo}的预条件量：先确定哪些预条件量序列能保证跟踪误差收缩，再让网络只在这个可本地判定的集合内学习。
+
+\section{学习型预条件精确扩散算法}
+\subsection{更新规则}
+每个节点维护决策 $\bm{x}_{i,t}$、对偶变量 $\bm{y}_{i,t}$（$\bm{y}_{i,0}=\bm{0}$）和归一化步长 $\bm{\theta}_{i,t}\in[\theta_{\min},1]^d$。时隙 $t$ 的更新为
+\begin{equation}\label{eq:z}
+\bm{z}_{i,t}=\bm{x}_{i,t}-\bm{p}_{i,t}\odot(\bm{g}_{i,t}+\bm{y}_{i,t}),\qquad \bm{p}_{i,t}=\bm{\theta}_{i,t}\oslash\bm{h}_i
+\end{equation}
+\begin{equation}\label{eq:y}
+\bm{y}_{i,t+1}=\bm{y}_{i,t}+\sum_{j\in\mathcal{N}_i}\bm{c}_{ij}\odot(\bm{z}_{i,t}-\bm{z}_{j,t})
+\end{equation}
+\begin{equation}\label{eq:x}
+\bm{x}_{i,t+1}=\bm{z}_{i,t}-\bm{p}_{i,t}\odot\sum_{j\in\mathcal{N}_i}\tilde{\bm{c}}_{ij,t}\odot(\bm{z}_{i,t}-\bm{z}_{j,t})
+\end{equation}
+其中对偶权重 $\bm{c}_{ij}$ 固定，混合权重 $\tilde{\bm{c}}_{ij,t}$ 随步长变化：
+\begin{equation}\label{eq:weights}
+\bm{c}_{ij}=\frac{\min\{\bm{h}_i,\bm{h}_j\}}{2\max\{|\mathcal{N}_i|,|\mathcal{N}_j|\}},\qquad
+\tilde{\bm{c}}_{ij,t}=\bm{c}_{ij}\oslash\max\{\bm{\vartheta}_{i,t},\bm{\vartheta}_{j,t}\}
+\end{equation}
+式中，$\min$、$\max$ 逐元素计算；$\bm{\vartheta}_{i,t}$ 是把 $\bm{\theta}_{i,t}$ 在 $[\theta_{\min},1]$ 的对数均匀网格（每个坐标8 bit）上向上取整得到的步长码，随 $\bm{z}_{i,t}$ 一并发送。每个时隙每条边只交换一次 $\bm{z}$ 和步长码；$\bm{h}_j$ 和 $|\mathcal{N}_j|$ 只需在初始时交换一次。
+
+式\eqref{eq:z}～\eqref{eq:x}是式\eqref{eq:milodo}的特例：$\bm{p}_i=\bm{\theta}_i\oslash\bm{h}_i$，$\bm{p}_{ij}^{(1)}=\bm{c}_{ij}$，$\bm{p}_{ij}^{(2)}=\bm{p}_i\odot\tilde{\bm{c}}_{ij}$，三组预条件量都由 $\bm{\theta}$ 决定。由 $\bm{c}_{ij}=\bm{c}_{ji}$，将式\eqref{eq:y}对 $i$ 求和可知，对任意步长序列都有 $\sum_{i}\bm{y}_{i,t}=\bm{0}$，即MiLoDo结构的对偶变量守恒在步长和代价都时变时仍然成立。这样设计的原因是：1）$\bm{\theta}$ 是相对于本地曲率上界的无量纲步长，取值范围对所有问题相同，学到的规则与问题尺度无关；2）对偶权重固定，对偶误差的度量不随时间变化，这是第3节证明的关键；3）混合项系数 $\bm{p}_{i,t}\odot\tilde{\bm{c}}_{ij,t}$ 不随步长减小而减弱，小步长时仍有充分的一致性混合；4）式\eqref{eq:weights}使引理1的矩阵序关系自动成立，不需要全局信息。
+
+\subsection{保障层}
+设步长规则在时隙 $t$ 根据本地信息给出建议值 $\hat{\bm{\theta}}_{i,t}$，实际采用的步长为
+\begin{equation}\label{eq:safeguard}
+\bm{\theta}_{i,t}=\min\Bigl\{\bm{1},\ \max\Bigl\{\hat{\bm{\theta}}_{i,t},\ \theta_{\min}\bm{1},\ \frac{\bm{\theta}_{i,t-1}}{1+\eta}\Bigr\}\Bigr\},\qquad \eta=\frac{\zeta\mu\theta_{\min}}{1-\mu\theta_{\min}}
+\end{equation}
+式中，$\zeta\in(0,1)$ 为安全系数。式\eqref{eq:safeguard}把步长限制在盒 $[\theta_{\min},1]$ 内，每个时隙至多回落到原值的 $1/(1+\eta)$，增大不受限制（代价突变时可立即响应），且只用到节点自身的量。与静态学习优化中事后检验并回退的保障机制\ucite{17}不同，式\eqref{eq:safeguard}不需要计算全局判据。
+
+\subsection{步长规则及其训练}
+步长规则对每个节点的每个坐标独立作用，参数全网共享。记 $s$ 为归一化残差 $(\bm{g}_{i,t}+\bm{y}_{i,t})\oslash\bm{h}_i$ 的一个分量。规则维护指数滑动平均：$s$ 的均值 $m_1,m_2$（遗忘因子0.6和0.9），$s^2$ 的均值 $v_1,v_2,v_3$（遗忘因子0.6、0.9和0.98），相邻时隙残差之积的均值 $r$ 和式\eqref{eq:x}中混合修正量平方的均值 $q$（遗忘因子均为0.9），并构成7个无量纲特征：信噪比 $m_1^2/v_1$ 和 $m_2^2/v_2$，一阶自相关 $r/v_2$，能量比的对数 $\ln(v_1/v_3)/2$ 和 $\ln(q/v_2)/4$（绝对值截断到1.5），以及上一时隙的步长和收到的邻居步长码最大值在盒内的对数位置。最后一个特征使节点能感知邻居是否已检测到变化。特征向量经含8个双曲正切隐单元的单隐层网络得到标量输出 $o$，建议步长为
+\begin{equation}\label{eq:proposal}
+\hat{\theta}_{t}=\theta_{t-1}\exp(\ln 2\cdot\tanh o)
+\end{equation}
+即每个时隙至多加倍或减半。网络共73个参数。
+
+训练直接以动态遗憾为目标：
+\begin{equation}\label{eq:objective}
+J(\bm{\phi})=\frac{1}{E}\sum_{e=1}^{E}\frac{R^{(e)}(\bm{\phi})}{R^{(e)}_{\mathrm{ref}}}
+\end{equation}
+式中，$\bm{\phi}$ 为网络参数；$E$ 为训练实例数；$R^{(e)}(\bm{\phi})$ 是带保障层的算法在第 $e$ 个训练实例上的遗憾；$R^{(e)}_{\mathrm{ref}}$ 为 $\bm{\theta}\equiv\bm{1}$ 时的遗憾，用于消除实例间的尺度差异。由于时域长且保障层含截断运算，本文不沿时间反向传播，而用协方差矩阵自适应进化策略\ucite{18}直接搜索参数。输出层权重初始化为零，即从调优的常数步长出发。
+
+\section{跟踪性能分析}
+把各节点的量按节点堆叠，记
+\[
+\bm{x}_t=\col(\bm{x}_{1,t},\cdots,\bm{x}_{n,t}),\qquad \bm{P}_t=\diag(\bm{p}_{1,t},\cdots,\bm{p}_{n,t}),\qquad \bm{D}=\diag(\bm{h}_1,\cdots,\bm{h}_n)
+\]
+$\bm{y}_t,\bm{z}_t,\bm{g}_t,\bm{\xi}_t$ 与 $\bm{x}_t$ 类似；$\bm{L}$ 和 $\tilde{\bm{L}}_t$ 分别是以 $\bm{c}_{ij}$ 和 $\tilde{\bm{c}}_{ij,t}$ 为权重的逐坐标图拉普拉斯矩阵。式\eqref{eq:z}～\eqref{eq:x}可写成
+\begin{equation}\label{eq:stacked}
+\bm{z}_t=\bm{x}_t-\bm{P}_t(\bm{g}_t+\bm{y}_t),\qquad \bm{y}_{t+1}=\bm{y}_t+\bm{L}\bm{z}_t,\qquad \bm{x}_{t+1}=\bm{z}_t-\bm{P}_t\tilde{\bm{L}}_t\bm{z}_t
+\end{equation}
+记时隙 $t$ 的最优原始-对偶对为 $\bar{\bm{x}}_t=\col(\bm{x}_t^{\star},\cdots,\bm{x}_t^{\star})$ 和 $\bar{\bm{y}}_t=-\col(\nabla f_{1,t}(\bm{x}_t^{\star}),\cdots,\nabla f_{n,t}(\bm{x}_t^{\star}))$；$\sigma_L$ 为 $\bm{D}^{-1/2}\bm{L}\bm{D}^{-1/2}$ 的最小正特征值；$\bm{L}^{\dagger}$ 为 $\bm{L}$ 的伪逆。定义
+\begin{equation}\label{eq:lyap}
+V_t(\bm{u},\bm{v})=\lVert\bm{u}\rVert^2_{\bm{P}_t^{-1}}+(1+\eta)\lVert\bm{v}\rVert^2_{\bm{L}^{\dagger}},\qquad a_t=\bigl[V_t(\bm{x}_t-\bar{\bm{x}}_t,\ \bm{y}_t-\bar{\bm{y}}_t)\bigr]^{1/2}
+\end{equation}
+
+\textbf{引理1}　对任意 $\bm{\theta}_{i,t}\in[\theta_{\min},1]^d$，有 $\bm{P}_t\preceq\bm{D}^{-1}$ 和 $\bm{L}\preceq\tilde{\bm{L}}_t\preceq\bm{P}_t^{-1}$。
+
+\textbf{证明}　第一式由 $\bm{\theta}_{i,t}\le\bm{1}$ 得到。由 $\bm{\vartheta}_{i,t}\le\bm{1}$ 知 $\tilde{\bm{c}}_{ij,t}\ge\bm{c}_{ij}$，而拉普拉斯矩阵关于边权单调，故 $\bm{L}\preceq\tilde{\bm{L}}_t$。对任一坐标，记 $z_i,\tilde{c}_{ij},h_i,\theta_i$ 为相应分量，则
+\[
+\sum_{(i,j)\in\mathcal{E}}\tilde{c}_{ij}(z_i-z_j)^2\le\sum_{i}\Bigl(2\sum_{j\in\mathcal{N}_i}\tilde{c}_{ij}\Bigr)z_i^2
+\]
+由 $\bm{\vartheta}_{i,t}\ge\bm{\theta}_{i,t}$ 和式\eqref{eq:weights}，$2\sum_{j}\tilde{c}_{ij}\le h_i/\theta_i$，即 $\tilde{\bm{L}}_t\preceq\bm{P}_t^{-1}$。证毕。
+
+\textbf{定理1}　设假设1、2成立，$\bm{y}_{i,0}=\bm{0}$，步长由式\eqref{eq:safeguard}产生，其中建议值 $\hat{\bm{\theta}}_{i,t}$ 可为任意序列。则对所有 $t$ 有
+\begin{equation}\label{eq:track}
+a_{t+1}\le\bar{\rho}\,a_t+\Delta_t+\sqrt{1+\eta}\,\lVert\bm{\xi}_t\rVert_{\bm{D}^{-1}}
+\end{equation}
+其中
+\begin{equation}\label{eq:rate}
+\begin{aligned}
+\bar{\rho}^{\,2}&=\max\{1-(1-\zeta)\mu\theta_{\min},\ 1-\theta_{\min}\sigma_L\}<1\\
+\Delta_t&=\bigl[V_{t+1}(\bar{\bm{x}}_{t+1}-\bar{\bm{x}}_t,\ \bar{\bm{y}}_{t+1}-\bar{\bm{y}}_t)\bigr]^{1/2}
+\end{aligned}
+\end{equation}
+
+$\Delta_t$ 度量最优原始-对偶对在相邻时隙之间的漂移。
+
+\textbf{推论1}　在定理1的条件下，记 $\kappa$ 为 $\sum_j\bm{h}_j$ 与 $\bm{h}_i$ 的对应分量之比在所有节点和坐标上的最大值，则
+\begin{equation}\label{eq:regretbound}
+R_T\le\frac{\kappa}{n}\left[\frac{a_0^2}{1-\bar{\rho}^{\,2}}+\frac{1}{(1-\bar{\rho})^2}\sum_{t=0}^{T-2}\bigl(\Delta_t+\sqrt{1+\eta}\,\lVert\bm{\xi}_t\rVert_{\bm{D}^{-1}}\bigr)^2\right]
+\end{equation}
+
+\textbf{定理1的证明}　固定 $t$，省略 $\bm{P}_t,\tilde{\bm{L}}_t$ 的下标，记 $\tilde{\bm{x}}=\bm{x}_t-\bar{\bm{x}}_t$，$\tilde{\bm{y}}=\bm{y}_t-\bar{\bm{y}}_t$，$\tilde{\bm{g}}$ 为各节点在 $\bm{x}_{i,t}$ 与 $\bm{x}_t^{\star}$ 处的梯度之差的堆叠，并先设 $\bm{\xi}_t=\bm{0}$。$(\bar{\bm{x}}_t,\bar{\bm{y}}_t)$ 是式\eqref{eq:stacked}的不动点，故以它为参考点的下一时隙误差为
+\[
+\tilde{\bm{y}}^{+}=\tilde{\bm{y}}+\bm{L}\tilde{\bm{z}},\qquad \tilde{\bm{x}}^{+}=(\bm{I}-\bm{P}\tilde{\bm{L}})\tilde{\bm{z}},\qquad \tilde{\bm{z}}=\bm{u}-\bm{P}\tilde{\bm{y}},\qquad \bm{u}=\tilde{\bm{x}}-\bm{P}\tilde{\bm{g}}
+\]
+由对偶变量守恒和最优性条件，$\tilde{\bm{y}}$ 各节点分量之和为零，即 $\tilde{\bm{y}}$ 属于 $\bm{L}$ 的值域，故 $\bm{L}^{\dagger}\bm{L}\tilde{\bm{y}}=\tilde{\bm{y}}$。直接展开可得恒等式
+\begin{equation}\label{eq:identity}
+\lVert\tilde{\bm{x}}^{+}\rVert^2_{\bm{P}^{-1}}+\lVert\tilde{\bm{y}}^{+}\rVert^2_{\bm{L}^{\dagger}}
+=\lVert\bm{u}\rVert^2_{\bm{P}^{-1}}+\lVert\tilde{\bm{y}}\rVert^2_{\bm{L}^{\dagger}}-\lVert\tilde{\bm{y}}\rVert^2_{\bm{P}}
+-\tilde{\bm{z}}^{\T}(2\tilde{\bm{L}}-\tilde{\bm{L}}\bm{P}\tilde{\bm{L}}-\bm{L})\tilde{\bm{z}}
+\end{equation}
+由引理1，$\tilde{\bm{L}}\bm{P}\tilde{\bm{L}}\preceq\tilde{\bm{L}}$，故式\eqref{eq:identity}最后一项中的矩阵不小于 $\tilde{\bm{L}}-\bm{L}\succeq\bm{0}$，该项可以舍去。由假设1和 $\bm{P}\preceq\bm{D}^{-1}$，
+\[
+\lVert\bm{u}\rVert^2_{\bm{P}^{-1}}=\lVert\tilde{\bm{x}}\rVert^2_{\bm{P}^{-1}}-2\tilde{\bm{x}}^{\T}\tilde{\bm{g}}+\lVert\tilde{\bm{g}}\rVert^2_{\bm{P}}
+\le\lVert\tilde{\bm{x}}\rVert^2_{\bm{P}^{-1}}-\tilde{\bm{x}}^{\T}\tilde{\bm{g}}\le(1-\mu\theta_{\min})\lVert\tilde{\bm{x}}\rVert^2_{\bm{P}^{-1}}
+\]
+又由 $\sigma_L$ 的定义，对 $\bm{L}$ 值域中的 $\tilde{\bm{y}}$ 有 $\lVert\tilde{\bm{y}}\rVert^2_{\bm{L}^{\dagger}}\le\lVert\tilde{\bm{y}}\rVert^2_{\bm{D}^{-1}}/\sigma_L\le\lVert\tilde{\bm{y}}\rVert^2_{\bm{P}}/(\theta_{\min}\sigma_L)$。于是
+\begin{equation}\label{eq:onestep}
+\lVert\tilde{\bm{x}}^{+}\rVert^2_{\bm{P}_t^{-1}}+\lVert\tilde{\bm{y}}^{+}\rVert^2_{\bm{L}^{\dagger}}
+\le(1-\mu\theta_{\min})\lVert\tilde{\bm{x}}\rVert^2_{\bm{P}_t^{-1}}+(1-\theta_{\min}\sigma_L)\lVert\tilde{\bm{y}}\rVert^2_{\bm{L}^{\dagger}}
+\end{equation}
+保障层使 $\bm{P}_{t+1}^{-1}\preceq(1+\eta)\bm{P}_t^{-1}$，故 $V_{t+1}(\tilde{\bm{x}}^{+},\tilde{\bm{y}}^{+})$ 不超过式\eqref{eq:onestep}左端的 $1+\eta$ 倍；再由 $(1+\eta)(1-\mu\theta_{\min})=1-(1-\zeta)\mu\theta_{\min}$ 得 $V_{t+1}(\tilde{\bm{x}}^{+},\tilde{\bm{y}}^{+})\le\bar{\rho}^{\,2}V_t(\tilde{\bm{x}},\tilde{\bm{y}})$。$V_{t+1}^{1/2}$ 是范数，把参考点由 $(\bar{\bm{x}}_t,\bar{\bm{y}}_t)$ 换成 $(\bar{\bm{x}}_{t+1},\bar{\bm{y}}_{t+1})$ 至多使其增加 $\Delta_t$。梯度误差使 $\bm{x}_{t+1}$ 和 $\bm{y}_{t+1}$ 分别改变 $-(\bm{I}-\bm{P}\tilde{\bm{L}})\bm{P}\bm{\xi}_t$ 和 $-\bm{L}\bm{P}\bm{\xi}_t$，与式\eqref{eq:identity}同样的计算表明这一改变量的 $V_{t+1}$ 值不超过 $(1+\eta)\lVert\bm{\xi}_t\rVert^2_{\bm{P}}\le(1+\eta)\lVert\bm{\xi}_t\rVert^2_{\bm{D}^{-1}}$。三者合并即得式\eqref{eq:track}。证毕。
+
+\textbf{推论1的证明}　由假设1，$F_t(\bm{x}_{j,t})-F_t(\bm{x}_t^{\star})\le\frac{1}{2}\lVert\bm{x}_{j,t}-\bm{x}_t^{\star}\rVert^2_{\sum_i\bm{D}_i}\le\frac{\kappa}{2}\lVert\bm{x}_{j,t}-\bm{x}_t^{\star}\rVert^2_{\bm{D}_j}$。对 $j$ 求平均并利用 $\bm{P}_t^{-1}\succeq\bm{D}$ 得 $R_T\le\kappa/(2n)\sum_t a_t^2$；对式\eqref{eq:track}的递推应用柯西-施瓦茨不等式即得式\eqref{eq:regretbound}。证毕。
+
+定理1对建议值 $\hat{\bm{\theta}}_{i,t}$ 没有任何要求，式\eqref{eq:safeguard}相当于为算法参数构造了可本地判定的LADO式鲁棒集合。代价不随时间变化且无梯度误差时 $\Delta_t=0$，式\eqref{eq:track}给出任意可行步长序列下的线性收敛，而MiLoDo的结论是“若收敛则最优”（其假设更弱，不要求强凸）。
+
+在二次代价（Hessian矩阵时变）和非二次代价（4.5节的损失函数）下各取300个随机问题、每类共 $1.2\times10^5$ 步（含梯度误差），对式\eqref{eq:onestep}和式\eqref{eq:track}的逐步数值核对均无违反；$V_{t+1}$ 与其上界之比最大为0.9993。
+
+\section{数值实验}
+\subsection{实验设置}
+合成问题取 $f_{i,t}(\bm{x})=\frac{1}{2}(\bm{x}-\bm{w}_{i,t})^{\T}\bm{H}_i(\bm{x}-\bm{w}_{i,t})$，其中 $\bm{H}_i=\bm{A}_i^{\T}\bm{A}_i$，$\bm{A}_i\in\mathbb{R}^{60\times10}$ 的元素为方差1/60的独立高斯数乘以所在列的坐标尺度和节点因子，坐标尺度在 $[0.1,10]$ 内、节点因子在 $[10^{-0.15},10^{0.15}]$ 内对数均匀取值，各节点Hessian矩阵的条件数约为 $10^{4}$。$\bm{h}_i$ 取 $\bm{H}_i$ 的对角元乘以按对角元归一化后矩阵的最大特征值，故假设1成立，$\mu$ 在测试集上平均为0.198。局部最优点 $\bm{w}_{i,t}$ 是公共目标与节点固有偏差（按坐标尺度归一化后标准差为1）之和。公共目标作分段随机游走：平稳期各坐标每步的标准差为漂移水平（0.004～0.03）与坐标因子（0.3～3）之积；突变以每时隙1/250的概率开始、1/25的概率结束，其间约一半坐标的每步标准差增至突变水平（0.15～0.5）。梯度反馈含观测噪声 $\bm{\xi}_{i,t}=-\bm{A}_i^{\T}\bm{\nu}_{i,t}$，$\bm{\nu}_{i,t}$ 各分量的标准差为噪声水平（0.5～2），遗憾按无噪声的代价计算。三种水平和坐标因子均对数均匀取值。网络为10个节点、连边概率0.45的连通随机图。
+
+训练集含40个实例（$T=1\,200$），另取24个实例作模型选择；测试集为200个新实例（$T=3\,000$）。取 $\theta_{\min}=0.1$，$\zeta=0.5$，测试集上回落上限 $\eta$ 平均为0.010\,1，式\eqref{eq:rate}的 $\bar{\rho}^{\,2}$ 平均为0.994\,0。进化策略的种群规模为24，迭代400代。
+
+对比算法有两类。第1类用标量步长和Metropolis混合权重：在线梯度跟踪\ucite{4}（GT）、精确扩散\ucite{16}（ED）和GTAdam\ucite{5}，均对每个测试实例事后选取最优步长。第2类采用式\eqref{eq:z}～\eqref{eq:weights}的结构：PED-C用训练集上调优的常数步长（0.208）；PED-H沿用变步长最小均方算法的思路\ucite{19}，按残差一阶自相关与阈值之差的指数倍调整步长（两个参数在训练集上调优），并经过同样的保障层；L-PED-free在训练和运行时都不加回落限制，没有定理1的保证。
+
+\subsection{合成问题上的结果}
+表1为各算法的遗憾与PED-C之比在200个测试实例上的均值。GT和ED即使逐实例选取最优步长，遗憾仍为PED-C的41倍和22倍，GTAdam为1.83倍。这一差距来自对角预条件而不是学习：把各坐标的尺度改为相同后（条件数由约 $10^4$ 降为约12），PED类算法的结果不变，而ED、GT和GTAdam与PED-C之比变为0.82、1.01和1.05。
+
+\begin{tabbox}
+\begin{tabcap}表1 测试集上相对于PED-C的动态遗憾\end{tabcap}
+\begin{tabcap}Table 1 Dynamic regret relative to PED-C on the test set\end{tabcap}
+\begin{tabular}{lcc}
+\toprule
+算法 & 相对遗憾（均值±标准误） & 遗憾低于PED-C的实例数\\
+\midrule
+GT（逐实例最优步长） & 41.11±2.74 & 0\\
+ED（逐实例最优步长） & 21.52±1.47 & 0\\
+GTAdam（逐实例最优步长） & 1.827±0.040 & 14\\
+PED-C & 1 & —\\
+PED-C（逐实例最优常数） & 0.868±0.010 & 200\\
+PED-H & 0.894±0.010 & 148\\
+L-PED（无邻居步长码特征） & 0.774±0.006 & 198\\
+L-PED & 0.742±0.006 & 200\\
+L-PED-free & 0.696±0.007 & 198\\
+\bottomrule
+\end{tabular}
+\end{tabbox}
+
+在同一结构内，L-PED的遗憾比PED-C低25.8\%；去掉前500个时隙后为26.8\%，增益并非来自启动阶段。按逐实例配对比较，它比事后逐实例选出的最优常数步长平均低13.0\%（176个实例上更低），比PED-H低16.0\%。突变内外各取一个调优步长、且已知突变起止时刻的参考规则（同样经过保障层）为0.697，L-PED只比它高7.5\%。换用其他随机种子重复训练，L-PED的5次结果为0.729～0.744，L-PED-free的3次为0.695～0.704。按各次训练两两配对，L-PED的遗憾比L-PED-free平均高5.7\%，这是定理1保证的代价。图1为一个测试实例在突变前后的情况：平稳期L-PED的步长停在下界附近，瞬时遗憾约为PED-C的一半；突变开始30～40个时隙后步长成倍增大，突变结束后按保障层允许的速率缓慢回落。
+
+\begin{figbox}
+\includegraphics[width=0.98\linewidth]{fig1}
+\begin{figcap}图1 一次突变前后的瞬时遗憾与步长（阴影为该坐标的突变期）\end{figcap}
+\begin{figcap}Fig. 1 Instantaneous regret and step size around a burst (bursts of the coordinate are shaded)\end{figcap}
+\end{figbox}
+
+\subsection{增益的来源}
+从合成问题中分别去掉突变和水平差异（平稳期漂移水平、噪声水平和坐标因子在所有实例和坐标上取同一组固定值），得到4类问题，在每一类上用3个随机种子各训练一次规则（$\theta_{\min}=0.05$），并与在该类60个测试实例上重新调优的常数步长比较（表2为3次的均值，各次与均值相差不超过0.003）。无突变时启动阶段较长，前500个时隙占常数步长遗憾的29\%～41\%，故表2同时给出去掉前500个时隙的结果（常数步长也重新调优）。此时，只保留突变时相对遗憾为0.761，而逐实例最优常数只有0.938，增益来自步长随时间的调整；只保留水平差异时为0.862，接近逐实例最优常数（0.844），规则起到按实例自动调参的作用；两者都去掉后规则停在盒下界0.05（最优常数为0.042），与步长恒为0.05时同为1.023，不再有增益。可见稳态增益来自漂移强度随时间的变化以及漂移和噪声水平在实例、坐标间的差异；二者都不存在时，学习只能缩短启动阶段。
+
+\begin{tabbox}
+\begin{tabcap}表2 四类问题上L-PED相对于重新调优常数步长的动态遗憾\end{tabcap}
+\begin{tabcap}Table 2 Dynamic regret of L-PED relative to the re-tuned constant step size on four problem classes\end{tabcap}
+\begin{tabular}{lccc}
+\toprule
+问题类 & 全部时隙 & 第500个时隙以后 & 逐实例最优常数（第500个时隙以后）\\
+\midrule
+有突变，有水平差异 & 0.747 & 0.736 & 0.854\\
+有突变，无水平差异 & 0.768 & 0.761 & 0.938\\
+无突变，有水平差异 & 0.838 & 0.862 & 0.844\\
+无突变，无水平差异 & 0.841 & 1.023 & 0.995\\
+\bottomrule
+\end{tabular}
+\end{tabbox}
+
+\subsection{泛化能力}
+把训练所得的规则和训练集上调优的常数步长原样用于10个场景（表3）。表中以在每个场景上重新调优的常数步长（记为PED-C*）为基准。正弦漂移场景中目标各坐标为周期60～600时隙的正弦波并叠加偶发跳变；斜坡式突变场景中目标在突变期内匀速移动。
+
+\begin{tabbox}
+\begin{tabcap}表3 各场景下相对于重新调优常数步长的动态遗憾\end{tabcap}
+\begin{tabcap}Table 3 Dynamic regret relative to the re-tuned constant step size in each scenario\end{tabcap}
+\begin{tabular}{lccc}
+\toprule
+场景 & PED-C & L-PED & L-PED占优实例数\\
+\midrule
+与训练同分布 & 1.001 & 0.716 & 60/60\\
+时域扩大50倍（\textit{T}=60\,000） & 1.002 & 0.707 & 12/12\\
+50个节点的随机图 & 1.000 & 0.749 & 30/30\\
+20个节点的环 & 1.000 & 0.745 & 60/60\\
+维度40 & 1.015 & 0.722 & 30/30\\
+正弦漂移加跳变 & 1.358 & 1.003 & 27/60\\
+斜坡式突变 & 1.326 & 0.540 & 60/60\\
+噪声放大3倍 & 1.954 & 1.122 & 13/60\\
+噪声缩小3倍 & 1.386 & 0.858 & 54/60\\
+无突变 & 1.713 & 1.029 & 20/60\\
+\bottomrule
+\end{tabular}
+\begin{tabnote}注：数值为归一化遗憾的场景均值与PED-C*相应均值之比；最后一列为L-PED的遗憾低于PED-C*的实例数与场景实例数。\end{tabnote}
+\end{tabbox}
+
+在时域扩大50倍、节点数增至50、换用环形拓扑以及维度增至40时，L-PED的相对遗憾保持在0.71～0.75；未列入表3的36节点网格、节点因子差异放大和突变频率提高3倍的场景中为0.70～0.82，均在全部实例上占优。漂移形式改变时结果不一：斜坡式突变下增益更大（0.540），正弦漂移加跳变下与PED-C*持平（1.003）。噪声放大3倍和无突变两个场景中L-PED劣于PED-C*（1.122和1.029），其最优常数步长（0.077和0.086）低于盒下界0.1。把 $\theta_{\min}$ 降为0.05并在原训练集上重新训练后为1.000和0.943，改在各自场景的数据上训练则为0.851和0.840：这一劣势可通过降低盒下界并在相应分布上训练消除。但 $\theta_{\min}$ 减半使认证的回落上限减半，同分布场景的相对遗憾由0.716升至0.747，适用范围和回落速率需要折中。
+
+\subsection{非二次代价}
+把合成问题的代价换为伪Huber型损失
+\[
+f_{i,t}(\bm{x})=\sum_{l}\psi\bigl(\bm{a}_{il}^{\T}(\bm{x}-\bm{w}_{i,t})\bigr),\qquad \psi(u)=\frac{\gamma u^2}{2}+(1-\gamma)\tau^2\Bigl(\sqrt{1+u^2/\tau^2}-1\Bigr)
+\]
+其中 $\bm{a}_{il}^{\T}$ 为 $\bm{A}_i$ 的第 $l$ 行，$\gamma=0.3$，$\tau$ 取观测噪声标准差的1.5倍，并把5\%的噪声样本放大8倍作为野值。其Hessian矩阵随当前点在 $\gamma\bm{H}_i$ 与 $\bm{H}_i$ 之间变化，假设1对原来的 $\bm{h}_i$ 成立，但 $\mu$ 降为原来的0.3倍，认证的回落上限 $\eta$ 由0.010降为0.003。在100个测试实例上，以在该类代价上调优的PED-C为基准，二次问题上训练的L-PED不经调整时为0.925，按认证的回落上限微调150代后为0.812；若仍用二次问题的回落上限或不加限制，不经调整的规则达到0.771和0.719（无保证）。可见规则可以迁移到非二次代价，但 $\mu$ 较小时认证的回落速率变慢，保障层的代价由二次问题的约6\%增至约13\%。
+
+\subsection{真实数据上的结果}
+先考察Azure大模型推理负载轨迹\ucite{20}。取代码类和对话类两种服务在2024年5月重叠的5天（7\,200个1 min时隙），把每条请求按固定份额随机路由到10个站点。站点 $i$ 在时隙 $t$ 观测到达本站的两类服务的请求数、输入令牌数和输出令牌数，构成向量 $\bm{b}_{i,t}\in\mathbb{R}^6$。取 $f_{i,t}(\bm{x})=\frac{\pi_i}{2}\lVert\bm{x}-\bm{b}_{i,t}/\pi_i\rVert^2$，$\pi_i$ 为站点的名义份额，则全局最小点是全网总负载 $\sum_i\bm{b}_{i,t}$，且 $\bm{h}_i=\pi_i\bm{1}$，$\mu=1$。前2天用于调优各手工算法的参数，后3天用于测试；L-PED分别不经调整（零样本）和在前2天上微调150代后运行。实验对5组随机路由重复。
+
+以PED-C为基准，5组路由上ED、GT、GTAdam和PED-H的遗憾之比在0.95～1.08之间，L-PED零样本时为1.013～1.026，微调后为1.002～1.008：该任务的代价各向同性，对角预条件不起作用，学习步长也没有增益。在测试段上事后逐坐标、逐60个时隙选取最优步长，遗憾也只比PED-C低4.2\%～5.2\%，而同样按每60个时隙事后选取，合成问题上可降低43\%。把时隙改为10 s、5 min和15 min时，事后选取的余地仍不到9\%，零样本规则的遗憾高3\%～61\%，微调后高1\%～4\%。
+
+北京12个监测站的空气质量数据\ucite{21}（6种污染物的小时浓度，代价同上，分4段）上，调优的常数步长都取上界1，事后选取至多低3.5\%，L-PED微调后与PED-C持平，零样本时遗憾为其2.0～3.1倍。Geolife数据\ucite{22}上，以164段100 min真实GPS轨迹（时隙5 s，多为乘车）的二维位置为公共目标，观测和噪声仍按合成问题仿真；轨迹按用户分为微调、验证和测试（100段）3组。位置按事先取定的每单位3、10和30 m归一化时，调优的常数步长仍取上界1，微调后的L-PED为PED-C的0.954、0.898和0.815，与事后逐实例最优常数相当，比PED-H低2\%～8\%；零样本时则为1.235、1.154和1.046。事后把尺度增至100和300 m（噪声相对更大），微调后为0.645和0.590，零样本时为0.846和0.703。可见不含观测噪声的两组数据上没有增益；跟踪任务上的增益主要来自按实例调参，合成问题上训练的规则只在噪声较大时可直接使用。
+
+\section{结论}
+1）让学习只作用于结构化更新规则中可由本地条件认证的部分，就能把学习优化框架迁移到分布式在线优化：三组预条件量统一由归一化步长决定，再加上由盒约束和单侧回落速率限制构成的保障层，动态遗憾界对学习规则的任意输出都成立。
+
+2）在含间歇性突变的合成问题上，学习步长比调优的常数步长降低动态遗憾约26\%，比事后逐实例选取的最优常数低13\%，可直接用于更长的时域、更大的网络和更高的维度，在非二次代价下仍有增益。
+
+3）增益来自步长对漂移强度随时间变化以及漂移、噪声水平在实例和坐标间差异的适应；二者都不存在时学习只能缩短启动阶段。在不含观测噪声的负载和空气质量数据上学习没有增益；在真实GPS轨迹驱动、观测为仿真的跟踪任务上，微调后降低5\%～18\%，不微调时高5\%～23\%。
+
+4）保障层的代价在二次问题上约为6\%，并随强凸模的减小而增大；算法还需要已知曲率上界和强凸模下界。后续将研究更宽松的回落认证条件，并推广到带切换代价、以竞争比为指标的分布式在线优化。
+
+\refheading
+\begin{reflist}
+\begin{enumerate}
+\item LI X X, XIE L H, LI N. A survey on distributed online optimization and online games[J]. Annual Reviews in Control, 2023, 56: 100904.
+\item CHANG T J, SHAHRAMPOUR S. On online optimization: dynamic regret analysis of strongly convex and smooth problems[C]// Proceedings of the 35th AAAI Conference on Artificial Intelligence. Virtual, 2021: 6966-6973.
+\item SHAHRAMPOUR S, JADBABAIE A. Distributed online optimization in dynamic environments using mirror descent[J]. IEEE Transactions on Automatic Control, 2018, 63(3): 714-725.
+\item SHARMA S D, RAJAWAT K. Optimized gradient tracking for decentralized online learning[J]. IEEE Transactions on Signal Processing, 2024, 72: 1443-1459.
+\item CARNEVALE G, FARINA F, NOTARNICOLA I, et al. GTAdam: gradient tracking with adaptive momentum for distributed online optimization[J]. IEEE Transactions on Control of Network Systems, 2023, 10(3): 1436-1448.
+\item BHUYAN N, MUKHERJEE D, WIERMAN A. Optimal decentralized smoothed online convex optimization[EB/OL]. (2025-01-30)[2026-12-07]. https://arxiv.org/abs/2411.08355.
+\item LEE H S, KIM S E, LEE J W, et al. A variable step-size diffusion LMS algorithm for distributed estimation[J]. IEEE Transactions on Signal Processing, 2015, 63(7): 1808-1820.
+\item CHEN T L, CHEN X H, CHEN W Y, et al. Learning to optimize: a primer and a benchmark[J]. Journal of Machine Learning Research, 2022, 23(189): 1-59.
+\item HE Y T, SHANG Q L, HUANG X M, et al. A convergence-motivated learning-to-optimize framework for decentralized optimization[J]. IEEE Transactions on Signal Processing, 2026, 74: 340-354.
+\item DONG Z Y, HU R X, XU W Y. A convergence-guaranteed learning-to-optimize method for distributed LASSO[C]// 2026 IEEE International Conference on Real-time Computing and Robotics. Seychelles, 2026: 186-191.
+\item TONG X Q, HAYASHI K. Deep unfolding aided parameter optimization for multi-task diffusion LMS algorithm[C]// 2024 Asia Pacific Signal and Information Processing Association Annual Summit and Conference. Macau, China, 2024: 1-6.
+\item LI P F, YANG J Y, WIERMAN A, et al. Learning-augmented decentralized online convex optimization in networks[J]. Proceedings of the ACM on Measurement and Analysis of Computing Systems, 2024, 8(3): 1-42.
+\item SHI Z, TAN J R. Autoscaling via online optimization with switching cost constraints[J]. IEEE Transactions on Networking, 2025, 33(3): 954-965.
+\item WANG Y F, BALLOTTA L, CARLI R, et al. Adaptive stepsizes with certified convergence in distributed gradient tracking with quadratic costs[EB/OL]. (2026-08-04)[2026-12-07]. https://arxiv.org/abs/2608.03548.
+\item TRIPATHI S, RAISSI M. Cooperative learning of shared latent dynamics for distributed online optimization[EB/OL]. (2026-11-11)[2026-12-07]. https://arxiv.org/abs/2611.15953.
+\item YUAN K, YING B C, ZHAO X C, et al. Exact diffusion for distributed optimization and learning—Part I: algorithm development[J]. IEEE Transactions on Signal Processing, 2019, 67(3): 708-723.
+\item HEATON H, CHEN X H, WANG Z Y, et al. Safeguarded learned convex optimization[C]// Proceedings of the 37th AAAI Conference on Artificial Intelligence. Washington, DC, USA, 2023: 7848-7855.
+\item HANSEN N, OSTERMEIER A. Completely derandomized self-adaptation in evolution strategies[J]. Evolutionary Computation, 2001, 9(2): 159-195.
+\item ABOULNASR T, MAYYAS K. A robust variable step-size LMS-type algorithm: analysis and simulations[J]. IEEE Transactions on Signal Processing, 1997, 45(3): 631-639.
+\item STOJKOVIC J, ZHANG C J, GOIRI Í, et al. DynamoLLM: designing LLM inference clusters for performance and energy efficiency[C]// 2025 IEEE International Symposium on High Performance Computer Architecture. Las Vegas, NV, USA, 2025: 1348-1362.
+\item ZHANG S Y, GUO B, DONG A L, et al. Cautionary tales on air-quality improvement in Beijing[J]. Proceedings of the Royal Society A, 2017, 473(2205): 20170457.
+\item ZHENG Y, ZHANG L Z, XIE X, et al. Mining interesting locations and travel sequences from GPS trajectories[C]// Proceedings of the 18th International Conference on World Wide Web. Madrid, Spain, 2009: 791-800.
+\end{enumerate}
+\end{reflist}
+\end{document}

@@ -1,0 +1,10 @@
+Azure trace data\azure_sites_10s.csv (graph seed 4242, 6 slots per minute): PED-C tuned on the first two days, theta 0.063, regret per slot on the test window 0.14953 (as a table: 0.14953)
+hindsight step tables on the test window, regret relative to that PED-C:
+  one constant                                         0.9998   (theta 0.065)
+  one constant per coordinate                          0.9851   (theta 0.044..0.141)
+  one constant per node and coordinate                 0.9827   (theta 0.030..0.209)
+  one constant per 240 min                              0.9976   (theta 0.036..0.096)
+  one constant per  60 min                              0.9952   (theta 0.020..0.116)
+  one constant per  15 min                              0.9887   (theta 0.020..0.172)
+  one constant per 240 min and coordinate               0.9823   (theta 0.020..0.209)
+  one constant per  60 min and coordinate               0.9787   (theta 0.020..0.309)

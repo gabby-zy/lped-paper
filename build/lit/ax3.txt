@@ -1,0 +1,53 @@
+﻿=== B1 Bastianello :: au:Bastianello_N ===
+total=
+=== B2 Simonetto :: au:Simonetto_A ===
+total=
+2024-07-26 | 2407.18780v2 | Cross-Calibration and First Vertical ECE Measurement of Electron Energy Distribution in the TCV Tokamak | A. Tema Biwole, L. Porte, A. Fasoli +8
+2023-09-13 | 2309.07320v1 | A Microwave Blackbody Target for Cosmic Microwave Background Spectral Measurements in the 10-20GHz range | P. Alonso-Arias, F. Cuttaia, L. Terenzi +4
+2011-01-11 | 1101.2038v5 | Planck early results. III. First assessment of the Low Frequency Instrument in-flight performance | A. Mennella, M. Bersanelli, R. C. Butler +158
+2011-01-11 | 1101.2022v2 | Planck Early Results: The Planck mission |  Planck Collaboration, P. A. R. Ade, N. Aghanim +272
+2010-05-14 | 1005.2541v1 | Planck pre-launch status: calibration of the Low Frequency Instrument flight model radiometers | F. Villa, L. Terenzi, M. Sandri +71
+2010-01-26 | 1001.4711v1 | The Planck-LFI flight model composite waveguides | O. D'Arcangelo, L. Figini, A. Simonetto +13
+2010-01-26 | 1001.4686v1 | The PLANCK LFI flight model ortho-mode transducers | O. D'Arcangelo, A. Simonetto, L. Figini +10
+2010-01-26 | 1001.4633v1 | Planck LFI flight model feed horns | F. Villa, O. D'Arcangelo, M. Pecora +10
+2010-01-25 | 1001.4562v1 | Planck pre-launch status: Low Frequency Instrument calibration and expected scientific performance | A. Mennella, M. Bersanelli, R. C. Butler +83
+2010-01-19 | 1001.3321v1 | Planck pre-launch status: Design and description of the Low Frequency Instrument | M. Bersanelli, N. Mandolesi, R. C. Butler +109
+2010-01-15 | 1001.2657v1 | Planck pre-launch status: the Planck-LFI programme | N. Mandolesi, M. Bersanelli, R. C. Butler +140
+2003-10-02 | astro-ph/0310058v1 | The Low Frequency Instrument in the ESA Planck mission | A. Mennella, M. Bersanelli, B. Cappellini +8
+2003-07-16 | astro-ph/0307309v1 | High Performances Corrugated Feed Horns for Space Applications at Millimetre Wavelengths | F. Villa, M. Sandri, N. Mandolesi +11
+=== B3 :: abs:"online optimization" AND abs:"internal model" AND (abs:learned OR abs:learning OR abs:"data-driven") ===
+total=
+2025-11-25 | 2511.20411v1 | Self-Identifying Internal Model-Based Online Optimization | Wouter J. A. van Weerelt, Lantian Zhang, Silun Zhang +1
+2015-07-17 | 1507.04964v2 | Fast machine-learning online optimization of ultra-cold-atom experiments | P. B. Wigley, P. J. Everitt, A. van den Hengel +12
+=== B4 :: (abs:"learning to optimize" OR abs:"learned optimizer" OR abs:"unrolling") AND (abs:tracking OR abs:"time-varying") AND (abs:decentralized OR abs:distributed) AND abs:optimization AND abs:consensus ===
+total=
+2026-07-24 | 2607.21876v1 | Variance-Reduced Q-Learning over Static and Time-Varying Networks | Sreejeet Maity, Feng Zhu, Aritra Mitra +1
+2023-11-14 | 2311.07939v2 | Discretized Distributed Optimization over Dynamic Digraphs | Mohammadreza Doostmohammadian, Wei Jiang, Muwahida Liaquat +2
+2023-10-27 | 2310.17882v3 | LOOP-MAC: Learning-Based Multi-Agent Coordination with Guaranteed Local Feasibility in a Virtual Power Plant | Meiyi Li, Lucas Ruda, Javad Mohammadi
+=== B5 :: (abs:"deep unrolling" OR abs:"algorithm unrolling" OR abs:"deep unfolding") AND (abs:decentralized OR abs:"distributed optimization") AND (abs:"online" OR abs:"streaming" OR abs:"time-varying") ===
+total=
+=== B6 :: abs:"meta-learning" AND abs:"online" AND (abs:"decentralized optimization" OR abs:"distributed optimization") AND (abs:"update rule" OR abs:optimizer) ===
+total=
+=== B7 :: (ti:learned OR ti:learning OR ti:"data-driven") AND (ti:"online distributed optimization" OR ti:"distributed online optimization" OR ti:"decentralized online optimization" OR ti:"distributed online convex" OR ti:"decentralized online convex") ===
+total=
+2026-11-11 | 2611.15953v1 | Cooperative Learning of Shared Latent Dynamics for Distributed Online Optimization | Shivanshu Tripathi, Maziar Raissi
+2023-06-16 | 2306.10158v3 | Learning-Augmented Decentralized Online Convex Optimization in Networks | Pengfei Li, Jianyi Yang, Adam Wierman +1
+=== B8 :: abs:"gradient tracking" AND (abs:"time-varying cost" OR abs:"online optimization" OR abs:"dynamic regret") AND (abs:learned OR abs:"neural" OR abs:"data-driven" OR abs:"learning-based") ===
+total=
+2023-06-10 | 2306.06375v2 | Optimized Gradient Tracking for Decentralized Online Learning | Shivangi Dubey Sharma, Ketan Rajawat
+2020-09-03 | 2009.01745v3 | GTAdam: Gradient Tracking with Adaptive Momentum for Distributed Online Optimization | Guido Carnevale, Francesco Farina, Ivano Notarnicola +1
+=== B9 :: abs:"smoothed online convex optimization" ===
+total=
+2026-01-22 | 2601.15984v3 | Partially Lazy Gradient Descent for Smoothed Online Learning | Naram Mhaisen, George Iosifidis
+2025-12-11 | 2512.11131v1 | Fairness-Regularized Online Optimization with Switching Costs | Pengfei Li, Yuelin Han, Adam Wierman +1
+2024-11-13 | 2411.08355v2 | Optimal Decentralized Smoothed Online Convex Optimization | Neelkamal Bhuyan, Debankur Mukherjee, Adam Wierman
+2023-10-31 | 2310.20098v1 | Robust Learning for Smoothed Online Convex Optimization with Feedback Delay | Pengfei Li, Jianyi Yang, Adam Wierman +1
+2022-12-08 | 2212.04459v4 | Proximal Algorithms for Smoothed Online Convex Optimization with Predictions | Spandan Senapati, Ashwin Shenai, Ketan Rajawat
+2022-05-02 | 2205.00741v1 | Smoothed Online Convex Optimization Based on Discounted-Normal-Predictor | Lijun Zhang, Wei Jiang, Jinfeng Yi +1
+2021-08-21 | 2108.09489v1 | Implementation of Algorithms for Right-Sizing Data Centers | Jonas Hübotter
+2020-02-13 | 2002.05318v3 | Online Optimization with Memory and Competitive Control | Guanya Shi, Yiheng Lin, Soon-Jo Chung +2
+2019-10-21 | 1910.09396v2 | Efficient Projection-Free Online Methods with Stochastic Recursive Gradient | Jiahao Xie, Zebang Shen, Chao Zhang +2
+2018-03-28 | 1803.10366v2 | Smoothed Online Convex Optimization in High Dimensions via Online Balanced Descent | Niangjun Chen, Gautam Goel, Adam Wierman
+2015-08-15 | 1508.03769v1 | A Tale of Two Metrics: Simultaneous Bounds on Competitiveness and Regret | Lachlan L. H. Andrew, Siddharth Barman, Katrina Ligett +4
+=== B10 :: (abs:"decentralized online" OR abs:"distributed online") AND abs:"switching cost" ===
+total=

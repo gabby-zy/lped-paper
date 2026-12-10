@@ -1,0 +1,20 @@
+Azure LLM trace: 10 sites, 6 coordinates, 7200 slots (1 min); tuning window 0..2879, test window 2880..7199
+  graph edges 20, muRel 1.000, sigmaL 0.0668, certified eta 0.0556, certified rhoBar^2 0.9933
+  tuned on the trace: DOGD 0.145/L, GT 0.292/L, ED 0.417/L, GTAdam 0.034 (b1 0.5, b2 0.999), PED-C theta 0.177, PED-H (0.05, 0.10)
+  fine-tuning on the trace (150 generations): validation regret 0.076038 -> 0.075076
+
+Table 3: Azure trace, test window (3 days); regret per slot in normalized units, ratio to PED-C tuned on the trace
+  DOGD                       regret 0.10488   ratio 1.611   mean theta 0.000
+  GT                         regret 0.068455   ratio 1.052   mean theta 0.000
+  ED                         regret 0.063979   ratio 0.983   mean theta 0.000
+  GTAdam                     regret 0.069441   ratio 1.067   mean theta 0.000
+  PED-C (tuned on trace)     regret 0.065098   ratio 1.000   mean theta 0.177
+  PED-C (synthetic theta)    regret 0.065118   ratio 1.000   mean theta 0.208
+  PED-H (tuned on trace)     regret 0.065407   ratio 1.005   mean theta 0.150
+  L-PED (zero-shot)          regret 0.066616   ratio 1.023   mean theta 0.133
+  L-PED-free (zero-shot)     regret 0.068538   ratio 1.053   mean theta 0.165
+  L-PED (fine-tuned on trace) regret 0.0655   ratio 1.006   mean theta 0.135
+  central: last total        regret 0.081434   ratio 1.251
+  central: EWMA of totals    regret 0.059189   ratio 0.909   (alpha 0.281 tuned on the tuning window)
+  relative std of the one-minute change of the network total, per coordinate: 0.104 0.118 0.159 0.074 0.077 0.083
+  wrote results\fig_azure_s2.csv

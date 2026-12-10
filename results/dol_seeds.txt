@@ -1,0 +1,18 @@
+seeds: L-PED        seed 7001 (loaded): test ratio to PED-C 0.74226 +- 0.00592, wins 200/200
+seeds: L-PED-free   seed 7002 (loaded): test ratio to PED-C 0.69628 +- 0.00663, wins 198/200
+seeds: L-PED-6feat  seed 7001 (loaded): test ratio to PED-C 0.77404 +- 0.00613, wins 198/200
+seeds: L-PED        seed 7101 (loaded): test ratio to PED-C 0.73058 +- 0.00591, wins 200/200
+seeds: L-PED-free   seed 7102 (loaded): test ratio to PED-C 0.70402 +- 0.00664, wins 198/200
+seeds: L-PED-6feat  seed 7103 (loaded): test ratio to PED-C 0.77518 +- 0.00611, wins 198/200
+seeds: L-PED        seed 7201 (loaded): test ratio to PED-C 0.72937 +- 0.00590, wins 200/200
+seeds: L-PED-free   seed 7202 (loaded): test ratio to PED-C 0.69545 +- 0.00645, wins 198/200
+seeds: L-PED-6feat  seed 7203 (loaded): test ratio to PED-C 0.77477 +- 0.00611, wins 198/200
+seeds: L-PED        seed 7301 (loaded): test ratio to PED-C 0.74354 +- 0.00600, wins 198/200
+seeds: L-PED        seed 7401 (loaded): test ratio to PED-C 0.73713 +- 0.00602, wins 200/200
+
+test ratio to PED-C over the training runs (200 test instances, T 3000)
+  L-PED        5 runs: mean 0.73658, standard deviation 0.00650, range 0.72937..0.74354
+  L-PED-free   3 runs: mean 0.69858, standard deviation 0.00473, range 0.69545..0.70402
+  L-PED-6feat  3 runs: mean 0.77466, standard deviation 0.00058, range 0.77404..0.77518
+  L-PED relative to L-PED-free  : mean per-instance ratio 1.05726 over 15 pairs of runs (range 1.03885..1.07181)
+  L-PED relative to L-PED-6feat : mean per-instance ratio 0.95062 over 15 pairs of runs (range 0.94067..0.96047)
